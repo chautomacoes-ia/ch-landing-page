@@ -45,3 +45,15 @@ Uma linha por story. Séries fixas por dia: seg = bastidores + pergunta; ter = d
 
 
 A partir de 25/11/2026 (pedido do Caio) os stories não usam mais “Mande PALAVRA no direct”: a chamada é variada e natural (responda este story, link na bio, pergunta para o público).
+| 30/11 | 10h | 2026-11/stories_2026-11-30/seg1.jpg | Bastidores | Por que todo post com a Thays diz “criada com IA” | Pergunta: prefere saber quando fala com IA? Responda este story |
+| 30/11 | 18h | 2026-11/stories_2026-11-30/seg2.jpg | Sua vez | Em dezembro, o movimento aumenta ou diminui? (enquete) | enquete manual (Caio) |
+| 01/12 | 10h | 2026-11/stories_2026-11-30/ter1.jpg | Dica rápida | Perfil comercial do WhatsApp Business completo | Confira o seu hoje e conte o que faltava |
+| 01/12 | 18h | 2026-11/stories_2026-11-30/ter2.jpg | Mito ou verdade | “Cliente não lê mensagem longa” (verdade) | Textão ou mensagem curta? Responda este story |
+| 02/12 | 10h05 | 2026-11/stories_2026-11-30/qua1.jpg | Antes e depois | “Qual é o endereço? Tem onde estacionar?” | Veja a Thays em ação · link na bio |
+| 02/12 | 18h | 2026-11/stories_2026-11-30/qua2.jpg | Por dentro do sistema | Thays Copilot anota no histórico do cliente | O que você ainda anota no papel? Responda aqui |
+| 03/12 | 10h | 2026-11/stories_2026-11-30/qui1.jpg | Faz a conta | Conversão de quem já chamou: 60 conversas, 1 em 4 x 1 em 3 = R$ 1.400/mês (exemplo) | Quanto deu com os seus números? Conte aqui |
+| 03/12 | 18h | 2026-11/stories_2026-11-30/qui2.jpg | Sua vez | Em que horário chega mais mensagem? (enquete) | enquete manual (Caio) |
+| 04/12 | 10h05 | 2026-11/stories_2026-11-30/sex1.jpg | Atendimento na prática | Conversa ilustrativa estúdio de fotografia, ensaio de família (só Thays) | Trabalha com ensaios? Chame a gente no direct |
+| 04/12 | 18h | 2026-11/stories_2026-11-30/sex2.jpg | Oferta | Traga as perguntas que mais chegam: demonstração gratuita + 15 dias | Agende a demonstração · link na bio |
+| 05/12 | 11h | 2026-11/stories_2026-11-30/sab1.jpg | Thays | A Thays fala de preço quando o cliente pergunta | Você manda o preço logo de cara? Conte para a gente |
+| 06/12 | 18h | 2026-11/stories_2026-11-30/dom1.jpg | Dica de domingo | Avise o horário de fim de ano antes que perguntem (Google e stories) | Envie para quem cuida da agenda |

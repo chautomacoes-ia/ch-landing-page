@@ -70,3 +70,71 @@ Peça uma demonstração gratuita pelo link do canal ou em chautomacoes.com.br
 A Thays é uma personagem virtual criada com IA.
 
 #Shorts #atendimento #whatsapp #inteligenciaartificial #pequenosnegocios
+
+## Semana de 30/11/2026
+
+### Qui 03/12 20h · reels_thays_seguros.mp4
+TikTok:
+Pedido de cotação de seguro às 21h, com o escritório fechado.
+
+A Thays, atendente de IA da CH Automações, responde na hora e já pergunta modelo do carro, ano e CEP. Quando o cliente está pronto para fechar, ela avisa o corretor.
+
+Corretor, quer ver a Thays atendendo os seus pedidos de cotação? Teste grátis por 15 dias pelo link no perfil.
+
+A Thays é uma personagem virtual criada com IA (imagem e voz).
+
+#corretordeseguros #seguros #inteligenciaartificial #whatsapp #brasilia
+
+YouTube (Short):
+Título: Corretor de seguros: atendente de IA que responde cotação no WhatsApp
+Descrição:
+Pedido de cotação de seguro também chega à noite. A Thays, atendente de IA da CH Automações, responde na hora no WhatsApp, já pergunta modelo do carro, ano e CEP, e avisa o corretor quando o cliente está pronto para fechar.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA (imagem e voz).
+
+#Shorts #corretordeseguros #inteligenciaartificial #whatsapp #atendimento
+
+### Sex 04/12 20h · reels_salao_dezembro.mp4
+TikTok:
+Dezembro no salão: cliente na cadeira e a próxima querendo marcar pelo WhatsApp.
+
+A Thays, atendente de IA da CH Automações, responde na hora, mostra os horários livres e marca na sua agenda. Mensagens ilustrativas.
+
+Quer ver a Thays marcando horários no seu salão? São 15 dias grátis pelo link no perfil.
+
+A Thays é uma personagem virtual criada com IA.
+
+#salaodebeleza #cabeleireira #whatsapp #inteligenciaartificial #brasilia
+
+YouTube (Short):
+Título: Salão de beleza em dezembro: atendente de IA para o WhatsApp
+Descrição:
+Em dezembro, o salão atende na cadeira enquanto as mensagens chegam no WhatsApp. A Thays, atendente de IA da CH Automações, responde na hora, mostra os horários livres e marca na agenda. Mensagens ilustrativas.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+#Shorts #salaodebeleza #whatsapp #inteligenciaartificial #atendimento
+
+### Sáb 05/12 19h · reels_fim_de_semana.mp4 (texto animado, publicado no Instagram em 21/11; a Thays não aparece em imagem)
+Frames do vídeo: “Sábado. Você merece desligar o celular.” / “Mas o seu cliente não desliga.” (“Quanto custa?” “Tem horário hoje?”) / “A Thays responde por você: tira dúvidas frequentes, passa valores quando perguntam, mostra os horários e agenda” / “Descanse. O atendimento continua no seu WhatsApp. Fale com a CH · link na bio”.
+TikTok:
+Sábado: você merece desligar o celular. Mas o seu cliente continua mandando mensagem.
+
+A Thays, atendente de IA da CH Automações, tira dúvidas, passa valores quando perguntam, mostra os horários livres e agenda no WhatsApp do seu negócio.
+
+Folgue no sábado sem deixar ninguém sem resposta. Teste a Thays por 15 dias: link no perfil.
+
+#fimdesemana #pequenosnegocios #whatsapp #inteligenciaartificial #brasilia
+
+YouTube (Short):
+Título: Sábado de folga: a IA atende o WhatsApp do seu negócio
+Descrição:
+Você merece desligar o celular no sábado, mas o cliente continua mandando mensagem. A Thays, atendente de IA da CH Automações, tira dúvidas, passa valores quando o cliente pergunta, mostra os horários livres e agenda no WhatsApp do seu negócio.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+#Shorts #pequenosnegocios #whatsapp #inteligenciaartificial #atendimento
