@@ -14,3 +14,6 @@ Todo post com imagem ou vídeo segue o padrão "foto realista + marca": a Thays 
 - `reels_thays_foto.html`: reels 1080x1920 com fotos da Thays em zoom lento, cena de conversa ilustrativa e chamada final (node render_video.js reels_thays_foto.html saida.mp4).
 - `thays_salao_roxo.jpg`: Thays com blusa roxa em salão (gerada em 25/11/2026, aprovada pelo Caio).
 - Avisos obrigatórios: "Personagem virtual criada com IA" e, se houver conversa, "Conversa ilustrativa".
+
+## Reels “tour do sistema no celular” (desde 01/12/2026, pedido do Caio)
+- `modelos/reels_sistema_celular.html`: celular 3D animado mostrando telas ilustrativas do CH Intelligence (início, agenda, funil, clientes) com título palavra por palavra acima do aparelho, toque nas abas e fechamento com a marca. 24 s. Troque `NEGOCIO`, os títulos de `CENAS` e o conteúdo das funções em `TELAS` (só funções que existem hoje; telas ilustrativas, nomes e valores de exemplo). Render: `node render_video.js reels_sistema_celular.html saida.mp4` e, para a trilha, junte o áudio de `2026-11/comercial_thays.mp4` com ffmpeg (fade no fim).
