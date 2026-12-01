@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- MODELO: reels "os cards saem da tela" (CH Intelligence). Abertura tipográfica, depois capítulos 01-04:
+     o celular fica à direita, inclinado, e um cartão grande sai da tela dele para a esquerda (fácil de ler no feed).
+     Fechamento: os cartões se juntam numa grade e entra a chamada.
+     Troque NEGOCIO, CAPS (rótulo, título, legenda) e o conteúdo de CARTAO/MINI. Só funções que existem hoje.
+     Render: node render_video.js reels_sistema_cards.html saida.mp4 -->
+<style>
+  :root { --bg:#05010f; --roxo:#7c3aed; --roxo2:#9d4edd; --ciano:#00d4ff; --mut:#b7abd9; --card:#120a26; --linha:#2a1b4d; --verde:#34d399; --rosa:#ff7a93; --ambar:#fbbf24; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); font-family: 'Inter', 'Noto Color Emoji', sans-serif; color: #fff; position: relative; }
+  .fundo { position: absolute; inset: 0; background: radial-gradient(900px 900px at 100% 55%, rgba(124,58,237,.38), transparent 60%), radial-gradient(700px 700px at 0% 100%, rgba(0,212,255,.12), transparent 60%), var(--bg); }
+  .linhas { position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(157,78,221,.05) 0 2px, transparent 2px 46px); }
+  .top { position: absolute; top: 170px; left: 90px; display: flex; align-items: center; gap: 20px; font: 700 34px Poppins; z-index: 9; }
+  .logo { width: 72px; height: 72px; border-radius: 20px; display: grid; place-items: center; background: linear-gradient(140deg, var(--roxo), #2a0b5e); box-shadow: 0 0 0 2px rgba(0,212,255,.55); font: 800 30px Poppins; color: var(--ciano); }
+  .rot { position: absolute; top: 340px; left: 90px; font: 600 28px Poppins; letter-spacing: 4px; color: var(--ciano); z-index: 9; display: flex; align-items: center; gap: 16px; }
+  .rot b { font: 800 28px Poppins; color: #05010f; background: var(--ciano); border-radius: 10px; padding: 4px 12px; letter-spacing: 1px; }
+  .tit { position: absolute; top: 400px; left: 90px; right: 150px; font: 800 76px/1.06 Poppins; letter-spacing: -1.5px; z-index: 9; }
+  .tit em { font-style: normal; color: var(--ciano); }
+  .ln { display: block; overflow: hidden; padding-bottom: 6px; } .ln > span { display: inline-block; }
+  .seg { position: absolute; top: 300px; left: 90px; right: 150px; display: flex; gap: 10px; z-index: 9; }
+  .seg i { flex: 1; height: 6px; border-radius: 3px; background: rgba(255,255,255,.12); overflow: hidden; } .seg i b { display: block; height: 100%; background: linear-gradient(90deg, var(--roxo2), var(--ciano)); }
+  .nota { position: absolute; top: 1515px; left: 90px; right: 150px; font-size: 26px; color: #8b80ad; z-index: 9; }
+  .leg { position: absolute; top: 1400px; left: 90px; right: 150px; font-size: 40px; line-height: 1.3; color: var(--mut); z-index: 9; }
+  .leg b { color: #fff; font-weight: 600; }
+  /* celular à direita */
+  .fone { position: absolute; left: 600px; top: 680px; width: 340px; height: 680px; border-radius: 56px; background: linear-gradient(150deg, #2a2440, #0d0a18 40%, #1c1730); padding: 11px; box-shadow: 0 0 0 2px rgba(157,78,221,.35), 0 50px 110px rgba(0,0,0,.75), 0 0 80px rgba(124,58,237,.3); z-index: 3; }
+  .tela { width: 100%; height: 100%; border-radius: 46px; overflow: hidden; background: #07031a; position: relative; padding: 60px 18px 0; }
+  .tela .ilha { position: absolute; top: 14px; left: 50%; width: 100px; height: 28px; margin-left: -50px; border-radius: 16px; background: #000; }
+  .mcab { display: flex; gap: 8px; align-items: center; font: 700 17px Poppins; margin-bottom: 14px; } .mcab .m { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: linear-gradient(140deg, var(--roxo), #2a0b5e); font: 800 12px Poppins; color: var(--ciano); }
+  .mh { font: 700 26px Poppins; margin-bottom: 12px; }
+  .mr { height: 54px; border-radius: 12px; background: var(--card); border: 1px solid var(--linha); margin-bottom: 9px; display: flex; align-items: center; padding: 0 12px; font-size: 15px; color: var(--mut); gap: 8px; }
+  .mr.on { border-color: var(--ciano); box-shadow: 0 0 0 2px rgba(0,212,255,.35); color: #fff; }
+  .mbar { display: flex; align-items: flex-end; gap: 10px; height: 200px; padding: 10px; background: var(--card); border-radius: 14px; border: 1px solid var(--linha); }
+  .mbar i { flex: 1; border-radius: 6px 6px 0 0; }
+  /* cartão grande */
+  .cartao { position: absolute; z-index: 6; background: rgba(18,10,38,.97); border: 2px solid var(--linha); border-radius: 36px; padding: 36px 38px; width: 640px; box-shadow: 0 40px 100px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.03); }
+  .cartao .k { font: 600 24px Inter; color: var(--mut); text-transform: uppercase; letter-spacing: 2px; }
+  .cartao .g { font: 700 46px Poppins; margin-top: 10px; line-height: 1.12; }
+  .cartao .s { font-size: 30px; color: var(--mut); margin-top: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font: 600 26px Inter; color: var(--ciano); background: rgba(0,212,255,.12); border-radius: 999px; padding: 10px 20px; }
+  .ok { width: 64px; height: 64px; border-radius: 50%; background: rgba(52,211,153,.15); border: 3px solid var(--verde); display: grid; place-items: center; position: absolute; right: 34px; top: 34px; }
+  .etapas { display: flex; gap: 12px; margin-top: 26px; position: relative; height: 230px; }
+  .etapas .e { flex: 1; border-radius: 20px; border: 2px dashed var(--linha); padding: 14px; font: 600 22px Poppins; color: var(--mut); }
+  .etapas .e.on { border-style: solid; border-color: var(--verde); color: var(--verde); }
+  .mov { position: absolute; top: 70px; width: 176px; background: #1f1440; border-left: 6px solid var(--ambar); border-radius: 16px; padding: 14px; font: 700 26px Inter; box-shadow: 0 20px 40px rgba(0,0,0,.5); }
+  .mov small { display: block; font: 400 20px Inter; color: var(--mut); margin-top: 4px; }
+  .pill { display: inline-block; font: 700 26px Inter; border-radius: 999px; padding: 10px 20px; margin: 18px 12px 0 0; }
+  .barras { display: flex; align-items: flex-end; gap: 22px; height: 250px; margin-top: 26px; padding: 0 6px; border-bottom: 2px solid var(--linha); }
+  .barras .par { flex: 1; display: flex; gap: 8px; align-items: flex-end; height: 100%; }
+  .barras .par i { flex: 1; border-radius: 10px 10px 0 0; }
+  .eixo { display: flex; gap: 22px; padding: 10px 6px 0; font: 500 20px Inter; color: var(--mut); } .eixo span { flex: 1; text-align: center; }
+  .tot { display: flex; gap: 30px; margin-top: 20px; font: 600 26px Inter; } .tot b { font: 800 34px Poppins; display: block; }
+  /* grade final */
+  .mini { position: absolute; z-index: 6; width: 400px; height: 190px; background: rgba(18,10,38,.97); border: 2px solid var(--linha); border-radius: 28px; padding: 24px 26px; }
+  .mini .k { font: 600 20px Inter; color: var(--ciano); letter-spacing: 2px; } .mini .g { font: 700 34px Poppins; margin-top: 10px; line-height: 1.15; } .mini small { display: block; font: 400 22px Inter; color: var(--mut); margin-top: 6px; }
+  .cta { display: inline-block; background: linear-gradient(120deg, var(--roxo), var(--roxo2)); padding: 32px 52px; border-radius: 999px; font: 700 44px Poppins; box-shadow: 0 20px 60px rgba(124,58,237,.55); }
+  .abre { position: absolute; left: 90px; right: 150px; top: 640px; z-index: 9; font: 800 96px/1.04 Poppins; letter-spacing: -2px; }
+  .abre em { font-style: normal; color: var(--ciano); }
+</style></head>
+<body>
+<div class="fundo"></div><div class="linhas"></div>
+<div class="top"><div class="logo">CH</div>CH Automações</div>
+<div class="seg" id="seg"></div>
+<div id="cena"></div>
+<script>
+const FIM = 24;
+window.DURACAO = FIM;
+const NEGOCIO = 'Barbearia Vila Ipê';
+const cl = (x) => Math.min(1, Math.max(0, x));
+const ease = (x) => 1 - Math.pow(1 - cl(x), 3);
+const io = (x) => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = (x) => { x = cl(x); const c = 1.5; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+// capítulos: [início, fim, rótulo, [linha1, linha2], legenda, tela]
+const CAPS = [
+  [3.4, 7.8, 'AGENDA', ['A Thays marca.', '*A agenda mostra.*'], 'Horários marcados pelo WhatsApp, <b>até fora do expediente.</b>', 'agenda'],
+  [7.8, 12.0, 'FUNIL', ['Rafael avançou.', '*Você vê na hora.*'], 'Do primeiro contato <b>à proposta.</b>', 'funil'],
+  [12.0, 16.2, 'CLIENTES', ['Quem sumiu', '*vira alerta.*'], 'No plano Solo Pro, a fidelidade VIP <b>mostra os pontos.</b>', 'clientes'],
+  [16.2, 20.2, 'FINANCEIRO', ['Entradas e saídas', '*de cada mês.*'], 'Sem planilha <b>no fim do mês.</b>', 'fin'],
+];
+const linhas = (ls, k, d0) => ls.map((l, i) => {
+  const x = io((k - d0 - i * 0.12) / 0.5);
+  const em = l.startsWith('*'); const s = l.replace(/\*/g, '');
+  return `<span class="ln"><span style="transform:translateY(${(1 - x) * 110}%)">${em ? `<em>${s}</em>` : s}</span></span>`;
+}).join('');
+const mini = {
+  agenda: (k) => `<div class="mh">Agenda</div>${['09:00 Carlos', '10:00 Diego', '11:00 livre', '14:30 Renan', '16:00 Lucas'].map((r, i) => `<div class="mr ${i === 1 ? 'on' : ''}">${r}</div>`).join('')}`,
+  funil: (k) => `<div class="mh">Funil</div>${['Novo · 2', 'Em conversa · 2', 'Proposta · 1'].map((r, i) => `<div class="mr ${i === 2 ? 'on' : ''}">${r}</div>`).join('')}`,
+  clientes: (k) => `<div class="mh">Clientes</div>${['Paulo · alerta', 'André · VIP', 'João · alerta', 'Marcos · VIP'].map((r, i) => `<div class="mr ${i === 0 ? 'on' : ''}">${r}</div>`).join('')}`,
+  fin: (k) => `<div class="mh">Financeiro</div><div class="mbar">${[60, 80, 70, 95].map((h) => `<i style="height:${h * ease(k / 1.5)}%;background:linear-gradient(#00d4ff,#7c3aed)"></i>`).join('')}</div>`,
+};
+const check = (k) => { const p = ease((k - 1.6) / 0.5); return `<div class="ok" style="opacity:${p};transform:scale(${0.6 + 0.4 * back((k - 1.6) / 0.5)})"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#34d399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="26" stroke-dashoffset="${26 * (1 - p)}"/></svg></div>`; };
+const CARTAO = {
+  agenda: (k) => `${check(k)}<div class="k">Seg, 7/12 · 10:00</div><div class="g">Diego · corte e barba</div><div class="s">1 hora · ${NEGOCIO}</div><div class="chip">● marcado pela Thays às 23:12</div>`,
+  funil: (k) => { const m = io((k - 1.3) / 1.1); return `<div class="k">Funil de vendas</div><div class="g">Rafael · plano mensal</div>
+    <div class="etapas"><div class="e">Novo</div><div class="e">Em conversa</div><div class="e ${m > .95 ? 'on' : ''}">Proposta</div>
+    <div class="mov" style="left:${14 + 189 * (1 + m)}px;transform:rotate(${5 * Math.sin(Math.PI * m)}deg) translateY(${-14 * Math.sin(Math.PI * m)}px)">Rafael<small>plano mensal</small></div></div>`; },
+  clientes: (k) => { const p = 0.5 + 0.5 * Math.sin(k * 5); return `<div class="k" style="color:var(--rosa)">Alerta de cliente inativo</div><div class="g">Paulo · 42 dias sem vir</div><div class="s">Último serviço: corte e barba</div>
+    <div class="pill" style="color:var(--rosa);background:rgba(255,122,147,${0.10 + 0.08 * p})">● sem retorno há 30+ dias</div><div class="pill" style="color:var(--ambar);background:rgba(251,191,36,.12)">VIP · 320 pontos</div>`; },
+  fin: (k) => { const g = ease((k - 0.9) / 1.4); const E = [1520, 1710, 1480, 1770], S = [520, 610, 480, 540];
+    return `<div class="k">Novembro · por semana</div><div class="barras">${E.map((e, i) => `<div class="par"><i style="height:${g * e / 18}%;background:linear-gradient(#00d4ff,#0e7fa0)"></i><i style="height:${g * S[i] / 18}%;background:linear-gradient(#ff7a93,#9b3550)"></i></div>`).join('')}</div>
+    <div class="eixo"><span>sem 1</span><span>sem 2</span><span>sem 3</span><span>sem 4</span></div>
+    <div class="tot"><div style="color:var(--ciano)">Entradas<b>R$ ${Math.round(6480 * g).toLocaleString('pt-BR')}</b></div><div style="color:var(--rosa)">Saídas<b>R$ ${Math.round(2150 * g).toLocaleString('pt-BR')}</b></div></div>`; },
+};
+const MINIS = [['AGENDA', 'Diego · 10:00', 'marcado pela Thays'], ['FUNIL', 'Rafael → Proposta', 'plano mensal'], ['CLIENTES', 'Paulo · 42 dias', 'alerta de inativo'], ['FINANCEIRO', 'R$ 6.480', 'entradas em novembro']];
+window.render = (t) => {
+  let h = '';
+  // segmentos de progresso dos capítulos
+  document.getElementById('seg').innerHTML = t >= 3.4 && t < 20.2 ? CAPS.map(([a, b]) => `<i><b style="width:${100 * cl((t - a) / (b - a))}%"></b></i>`).join('') : '';
+  if (t < 3.4) {
+    const k = t; const sai = cl((3.4 - t) / 0.35);
+    h += `<div class="abre" style="opacity:${sai}">${linhas(['Você atende', 'quem está', 'na cadeira.'], k, 0.1)}<div style="height:40px"></div>${linhas(['*O sistema organiza*', '*o resto.*'], k, 1.3)}</div>`;
+  } else if (t < 20.2) {
+    const c = CAPS.find(([a, b]) => t >= a && t < b);
+    const [a, b, rot, tl, leg, tela] = c; const k = t - a; const i = CAPS.indexOf(c);
+    const sai = cl((b - t) / 0.3);
+    h += `<div class="rot" style="opacity:${ease(k / 0.3) * sai}"><b>0${i + 1}</b>${rot}</div>`;
+    h += `<div class="tit" style="opacity:${sai}">${linhas(tl, k, 0.05)}</div>`;
+    h += `<div class="leg" style="opacity:${ease((k - 0.9) / 0.4) * sai}">${leg}</div>`;
+    // celular: entra pela direita no primeiro capítulo, depois só balança
+    const ent = io((t - 3.4) / 0.9);
+    const ry = -22 + 3 * Math.sin(t * 0.8);
+    h += `<div class="fone" style="transform:perspective(1800px) translateX(${(1 - ent) * 500}px) rotateY(${ry}deg) rotateZ(${4 - 2 * Math.sin(t * 0.6)}deg)"><div class="tela"><div class="ilha"></div><div class="mcab"><div class="m">CH</div>CH Intelligence</div><div style="opacity:${.35 * ease(k / 0.3)};filter:blur(2px)">${mini[tela](k)}</div></div></div>`;
+    // cartão sai da tela do celular para a esquerda
+    const p = back((k - 0.35) / 0.75); const q = ease((k - 0.35) / 0.75);
+    const x0 = 640, y0 = 900, x1 = 90, y1 = 760;
+    h += `<div class="cartao" style="left:${x0 + (x1 - x0) * p}px;top:${y0 + (y1 - y0) * p}px;opacity:${q * sai};transform:scale(${0.45 + 0.55 * q}) rotate(${-3 * (1 - q)}deg);transform-origin:left top">${CARTAO[tela](k)}</div>`;
+  } else {
+    const k = t - 20.2;
+    const pos = [[90, 640], [520, 640], [90, 860], [520, 860]];
+    MINIS.forEach(([kk, g, s], i) => { const p = back((k - i * 0.1) / 0.6); const q = ease((k - i * 0.1) / 0.6);
+      h += `<div class="mini" style="left:${90 + (pos[i][0] - 90) * p}px;top:${760 + (pos[i][1] - 760) * p}px;opacity:${q};transform:scale(${0.8 + 0.2 * q})"><div class="k">${kk}</div><div class="g">${g}</div><small>${s}</small></div>`; });
+    const s = (d) => `opacity:${ease((k - d) / 0.45)};transform:translateY(${(1 - ease((k - d) / 0.45)) * 30}px)`;
+    h += `<div class="tit" style="top:360px">${linhas(['Quatro telas.', '*Um sistema só.*'], k, 0.3)}</div>`;
+    h += `<div style="position:absolute;left:90px;right:150px;top:1110px;z-index:9;display:flex;flex-direction:column;gap:28px"><div style="${s(1.0)};font-size:38px;line-height:1.3;color:var(--mut)">Do WhatsApp ao caixa, <b style="color:#fff">tudo no <span style="white-space:nowrap">CH Intelligence.</span></b></div><div style="${s(1.3)}"><span class="cta">Teste grátis por 15 dias</span></div><div style="${s(1.6)};font-size:32px;color:var(--mut)">Link na bio · chautomacoes.com.br</div></div>`;
+  }
+  if (t >= 3.4) h += `<div class="nota">Telas ilustrativas. Nomes e valores de exemplo.</div>`;
+  document.getElementById('cena').innerHTML = h;
+};
+render(0);
+</script>
+</body></html>
