@@ -138,3 +138,70 @@ Você merece desligar o celular no sábado, mas o cliente continua mandando mens
 Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
 
 #Shorts #pequenosnegocios #whatsapp #inteligenciaartificial #atendimento
+
+## Semana de 07/12/2026
+
+### Qua 09/12 20h · reels_sistema_cards.mp4 (Instagram em 05/12; frames em tiktok_sistema_cards_frames.jpg; sem imagem da Thays)
+TikTok:
+Você atende quem está na cadeira. O sistema organiza o resto.
+
+Agenda do dia, funil de clientes, alerta de quem sumiu e entradas e saídas no CH Intelligence, o sistema da CH Automações para barbearias e outros negócios de horário marcado.
+
+Quer ver no seu negócio? 15 dias grátis, link no perfil.
+
+Telas ilustrativas. Nomes e valores de exemplo.
+
+#barbearia #gestao #agendaonline #pequenosnegocios #brasilia
+
+YouTube (Short):
+Título: Sistema para barbearia: agenda, clientes e financeiro no celular
+Descrição:
+Você atende quem está na cadeira, e o CH Intelligence organiza o resto: agenda do dia, funil de clientes, alerta de clientes inativos e entradas e saídas. Telas ilustrativas, nomes e valores de exemplo.
+
+Conheça a CH: link do canal ou chautomacoes.com.br
+
+#Shorts #barbearia #gestao #agendaonline
+
+### Qui 10/12 20h · reels_recesso.mp4 (o mesmo reels do Instagram das 18h)
+TikTok:
+Fechou para o recesso? As perguntas sobre janeiro continuam chegando.
+
+A Thays, atendente de IA da CH Automações, responde no WhatsApp do seu negócio durante o recesso: avisa quando vocês voltam e já marca o horário de janeiro na agenda.
+
+15 dias de teste grátis: link no perfil.
+
+Mensagens ilustrativas. A Thays é uma personagem virtual criada com IA.
+
+#fimdeano #recesso #whatsapp #pequenosnegocios #brasilia
+
+YouTube (Short):
+Título: Recesso de fim de ano: atendente de IA responde o WhatsApp
+Descrição:
+Durante o recesso de fim de ano, as perguntas sobre janeiro continuam chegando. A Thays, atendente de IA da CH Automações, responde no WhatsApp do seu negócio, avisa quando vocês voltam e já marca o horário de janeiro na agenda. Mensagens ilustrativas.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+#Shorts #whatsapp #inteligenciaartificial #pequenosnegocios
+
+### Sex 11/12 20h · thays_turista_ingles.mp4 (Instagram em 12/11; conversa ilustrativa, sem imagem da Thays; frames em tiktok_turista_frames.jpg)
+TikTok:
+Seu cliente fala inglês? A Thays também.
+
+Uma turista pede horário de manicure para amanhã, em inglês. A Thays, atendente de IA da CH Automações, responde no idioma dela, passa o valor quando ela pergunta e marca na agenda do salão.
+
+Quer ver a Thays no seu WhatsApp? Link no perfil.
+
+Conversa ilustrativa. Nomes e valores de exemplo.
+
+#salaodebeleza #turismo #whatsapp #inteligenciaartificial #brasilia
+
+YouTube (Short):
+Título: Atendente de IA que responde turista em inglês no WhatsApp
+Descrição:
+Uma turista pede horário de manicure em inglês. A Thays, atendente de IA da CH Automações, responde no idioma dela, passa o valor quando ela pergunta e marca na agenda do salão. Conversa ilustrativa, nomes e valores de exemplo.
+
+Conheça a CH: link do canal ou chautomacoes.com.br
+
+#Shorts #salaodebeleza #whatsapp #inteligenciaartificial

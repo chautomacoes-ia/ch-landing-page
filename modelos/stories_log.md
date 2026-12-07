@@ -57,3 +57,15 @@ A partir de 25/11/2026 (pedido do Caio) os stories não usam mais “Mande PALAV
 | 04/12 | 18h | 2026-11/stories_2026-11-30/sex2.jpg | Oferta | Traga as perguntas que mais chegam: demonstração gratuita + 15 dias | Agende a demonstração · link na bio |
 | 05/12 | 11h | 2026-11/stories_2026-11-30/sab1.jpg | Thays | A Thays fala de preço quando o cliente pergunta | Você manda o preço logo de cara? Conte para a gente |
 | 06/12 | 18h | 2026-11/stories_2026-11-30/dom1.jpg | Dica de domingo | Avise o horário de fim de ano antes que perguntem (Google e stories) | Envie para quem cuida da agenda |
+| 07/12 | 10h | 2026-12/stories_2026-12-07/seg1.jpg | Bastidores | A Thays não fala do mesmo jeito em todo negócio (tom por nicho) | Mais formal ou mais leve? Responda este story |
+| 07/12 | 18h | 2026-12/stories_2026-12-07/seg2.jpg | Sua vez | O seu negócio fecha entre o Natal e o Ano Novo? (enquete) | enquete manual (Caio) |
+| 08/12 | 10h | 2026-12/stories_2026-12-07/ter1.jpg | Dica rápida | Link curto do WhatsApp Business com mensagem padrão | Fez o seu? Mande o link aqui que a gente testa |
+| 08/12 | 18h | 2026-12/stories_2026-12-07/ter2.jpg | Mito ou verdade | “Atendente de IA é coisa de empresa grande” (mito) | Você achava isso? Conte para a gente |
+| 09/12 | 10h05 | 2026-12/stories_2026-12-07/qua1.jpg | Antes e depois | “Qual a diferença entre progressiva e botox capilar?” | Quer ver no seu salão? Link na bio |
+| 09/12 | 18h | 2026-12/stories_2026-12-07/qua2.jpg | Por dentro do sistema | Prontuário e evolução de cada sessão (módulo clínicas e consultórios) | Onde ficam hoje as suas anotações de sessão? Responda aqui |
+| 10/12 | 10h | 2026-12/stories_2026-12-07/qui1.jpg | Faz a conta | Quanto custa um horário vago: 3 × R$ 60 × 4 = R$ 720/mês (exemplo) | Faça a conta com o seu preço e responda com o resultado |
+| 10/12 | 18h | 2026-12/stories_2026-12-07/qui2.jpg | Sua vez | Por onde o seu cliente mais marca horário? (enquete) | enquete manual (Caio) |
+| 11/12 | 10h05 | 2026-12/stories_2026-12-07/sex1.jpg | Atendimento na prática | Conversa ilustrativa imobiliária (Thays faz a primeira conversa e avisa o corretor) | Trabalha com imóveis? Responda este story |
+| 11/12 | 18h | 2026-12/stories_2026-12-07/sex2.jpg | Indique e Ganhe | Quem vai passar o fim de ano respondendo a clientes? + regras | Quer indicar? Chame no direct |
+| 12/12 | 11h | 2026-12/stories_2026-12-07/sab1.jpg | Thays | Responde no idioma do cliente (conversa em espanhol, clínica) | Veja a Thays · link na bio |
+| 13/12 | 18h | 2026-12/stories_2026-12-07/dom1.jpg | Dica de domingo | Celular novo no Natal? Faça o backup do WhatsApp antes | Envie para quem vai trocar de celular |

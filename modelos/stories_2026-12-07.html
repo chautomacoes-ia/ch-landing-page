@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+  :root { --bg:#05010f; --roxo:#7c3aed; --roxo2:#9d4edd; --ciano:#00d4ff; --fg:#ffffff; --mut:#b7abd9; --card:#120a26; --linha:#2a1b4d; --verde:#34d399; --verm:#ff7a93; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1920px; background: var(--bg); font-family: 'Inter', 'Noto Color Emoji', sans-serif; color: var(--fg); overflow: hidden; }
+  .story { position: relative; width: 1080px; height: 1920px; padding: 250px 90px 320px; display: flex; flex-direction: column; gap: 40px;
+    background: radial-gradient(1000px 800px at 90% 0%, rgba(124,58,237,.42), transparent 60%), radial-gradient(800px 700px at 0% 100%, rgba(0,212,255,.16), transparent 60%), var(--bg); }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(157,78,221,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(157,78,221,.07) 1px, transparent 1px); background-size: 60px 60px; -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 30%, transparent 75%); }
+  .top { position: relative; display: flex; justify-content: space-between; align-items: center; }
+  .marca { display: flex; align-items: center; gap: 20px; font-family: 'Poppins'; font-weight: 700; font-size: 34px; }
+  .logo { width: 72px; height: 72px; border-radius: 20px; display: grid; place-items: center; background: linear-gradient(140deg, var(--roxo), #2a0b5e); box-shadow: 0 0 0 2px rgba(0,212,255,.55); font-weight: 800; font-size: 30px; color: var(--ciano); }
+  .serie { font-family: 'Poppins'; font-weight: 600; font-size: 28px; letter-spacing: 3px; text-transform: uppercase; color: var(--ciano); padding: 12px 24px; border: 2px solid rgba(0,212,255,.45); border-radius: 999px; }
+  .meio { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 32px; }
+  h1 { font-family: 'Poppins'; font-weight: 800; font-size: 88px; line-height: 1.05; letter-spacing: -1.5px; }
+  h1 em, h2 em { font-style: normal; color: var(--ciano); }
+  h2 { font-family: 'Poppins'; font-weight: 700; font-size: 70px; line-height: 1.12; letter-spacing: -1px; }
+  .sub { font-size: 40px; line-height: 1.42; color: var(--mut); }
+  .sub b { color: var(--fg); font-weight: 600; }
+  .card { background: rgba(18,10,38,.92); border: 2px solid var(--linha); border-radius: 36px; padding: 38px 44px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .card .rot { font-family: 'Poppins'; font-weight: 700; font-size: 30px; letter-spacing: 2px; text-transform: uppercase; }
+  .card p { font-size: 40px; line-height: 1.4; }
+  .ruim .rot { color: var(--verm); } .bom .rot { color: var(--verde); }
+  .bom { border-color: rgba(52,211,153,.45); }
+  .passo { display: flex; gap: 22px; align-items: center; font-size: 40px; line-height: 1.3; }
+  .passo i { font-style: normal; flex: none; width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center; background: rgba(0,212,255,.16); color: var(--ciano); font-weight: 800; font-size: 32px; }
+  .seta { font-size: 40px; color: var(--mut); padding-left: 18px; line-height: 1; }
+  .opcoes { display: flex; flex-direction: column; gap: 24px; }
+  .opcoes div { font-size: 44px; font-weight: 600; padding: 34px 40px; border-radius: 28px; background: rgba(255,255,255,.06); border: 2px solid var(--linha); }
+  .opcoes div span { color: var(--ciano); font-family: 'Poppins'; font-weight: 800; margin-right: 22px; }
+  .cta { align-self: flex-start; background: linear-gradient(120deg, var(--roxo), var(--roxo2)); padding: 34px 52px; border-radius: 999px; font-family: 'Poppins'; font-weight: 700; font-size: 42px; box-shadow: 0 20px 60px rgba(124,58,237,.55); }
+  .nota { font-size: 30px; color: #8b80ad; }
+  .linha { display: flex; justify-content: space-between; align-items: center; font-size: 42px; padding: 18px 0; border-bottom: 2px dashed var(--linha); }
+  .linha:last-child { border-bottom: 0; }
+  .linha b { font-family: 'Poppins'; font-weight: 700; }
+  .total b { color: var(--ciano); font-size: 64px; }
+  .bolha { max-width: 86%; padding: 26px 32px 18px; border-radius: 30px; font-size: 40px; line-height: 1.38; }
+  .bolha small { display: block; text-align: right; font-size: 26px; opacity: .6; margin-top: 6px; }
+  .cli { align-self: flex-end; background: #005c4b; border-top-right-radius: 8px; }
+  .th { align-self: flex-start; background: #202c33; border-top-left-radius: 8px; }
+  .chat { display: flex; flex-direction: column; gap: 18px; background: #0b141a; border-radius: 36px; padding: 40px 34px; border: 2px solid #1f2c34; }
+  .chat .cab { display: flex; align-items: center; gap: 20px; padding-bottom: 22px; border-bottom: 2px solid #1f2c34; font-size: 36px; font-weight: 600; }
+  .chat .cab .av { width: 70px; height: 70px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(140deg, #8fb3ff, #4a6bd8); font-weight: 800; }
+  .chat .cab small { display: block; font-size: 26px; color: #8696a0; font-weight: 400; }
+  .crm { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .col { background: rgba(255,255,255,.04); border: 2px solid var(--linha); border-radius: 26px; padding: 22px 18px; display: flex; flex-direction: column; gap: 16px; min-height: 380px; }
+  .col h3 { font-family: 'Poppins'; font-size: 30px; color: var(--mut); font-weight: 600; }
+  .lead { background: #1a1032; border-radius: 18px; padding: 18px; font-size: 32px; line-height: 1.3; border-left: 6px solid var(--roxo2); }
+  .lead.q { border-left-color: #ff9f43; } .lead.f { border-left-color: var(--verde); }
+  .lead small { display: block; color: var(--mut); font-size: 27px; margin-top: 6px; }
+  .grande { font-family: 'Poppins'; font-weight: 800; font-size: 150px; line-height: .95; color: var(--ciano); letter-spacing: -3px; }
+</style></head>
+<body>
+<div id="raiz"></div>
+<script>
+const id = new URLSearchParams(location.search).get('id') || 'seg1';
+const topo = (serie) => `<div class="top"><div class="marca"><div class="logo">CH</div>CH Automações</div><div class="serie">${serie}</div></div>`;
+const S = {
+  // SEGUNDA 07/12
+  seg1: `${topo('Bastidores')}<div class="meio">
+    <h1>A Thays não fala do mesmo jeito <em>em todo negócio.</em></h1>
+    <p class="sub">Antes de a Thays responder, eu penso em quem está do outro lado da conversa.</p>
+    <div class="card"><div class="rot" style="color:var(--ciano)">Como eu ajusto o tom</div>
+      <div class="passo"><i>1</i>Mais formal num escritório de advocacia</div>
+      <div class="passo"><i>2</i>Mais acolhedora num consultório</div>
+      <div class="passo"><i>3</i>Mais leve numa barbearia</div></div>
+    <p class="sub"><b>E você, fala com o cliente de um jeito mais formal ou mais leve? Responda este story.</b></p></div>`,
+  seg2: `${topo('Sua vez')}<div class="meio">
+    <h2>O seu negócio fecha <em>entre o Natal e o Ano Novo?</em></h2>
+    <p class="sub">Vote na enquete aqui embaixo.</p>
+    <div style="height:560px"></div></div>`,
+  // TERÇA 08/12
+  ter1: `${topo('Dica rápida')}<div class="meio">
+    <h2>Um link que já abre <em>a conversa com você.</em></h2>
+    <p class="sub">O WhatsApp Business cria um link curto do seu número, com uma mensagem pronta.</p>
+    <div class="card"><div class="rot" style="color:var(--ciano)">Como fazer</div>
+      <div class="passo"><i>1</i>Abra Configurações › Ferramentas comerciais › Link curto</div>
+      <div class="passo"><i>2</i>Ative a mensagem padrão, como “Oi! Quero marcar um horário.”</div>
+      <div class="passo"><i>3</i>Copie o link e coloque na bio</div></div>
+    <p class="sub"><b>Fez o seu? Mande o link aqui que a gente testa.</b></p></div>`,
+  ter2: `${topo('Mito ou verdade')}<div class="meio">
+    <h1>“Atendente de IA é coisa <em>de empresa grande.</em>”</h1>
+    <div class="card ruim"><div class="rot">Mito</div><p>Quem mais precisa de ajuda no WhatsApp é o negócio pequeno, em que o dono atende o cliente e responde às mensagens ao mesmo tempo.</p><p>É para esse dono que <b>a Thays foi pensada.</b></p></div>
+    <p class="sub"><b>Você achava isso? Conte para a gente.</b></p></div>`,
+  // QUARTA 09/12
+  qua1: `${topo('Antes e depois')}<div class="meio">
+    <h2>“Qual a diferença entre <em>progressiva e botox capilar?</em>”</h2>
+    <div class="card ruim"><div class="rot">Antes</div>
+      <div class="passo"><i>✕</i>Você explica tudo de novo, entre uma cliente e outra</div>
+      <div class="passo"><i>✕</i>A resposta sai horas depois</div></div>
+    <div class="card bom"><div class="rot">Com a Thays</div>
+      <div class="passo"><i>✓</i>Ela explica na hora, com as informações que você cadastrou</div>
+      <div class="passo"><i>✓</i>Se a cliente quiser, já mostra os horários livres</div></div>
+    <div class="cta">Quer ver no seu salão? Link na bio</div>
+    <p class="nota">Situação ilustrativa.</p></div>`,
+  qua2: `${topo('Por dentro do sistema')}<div class="meio">
+    <h2>Cada sessão registrada <em>no prontuário.</em></h2>
+    <div class="card" style="gap:14px"><div class="rot" style="color:var(--ciano)">Prontuário · Ana Souza</div>
+      <div class="linha"><span>14/11 · Sessão 3</span><b style="color:var(--verde);font-size:34px">Evolução ✓</b></div>
+      <div class="linha"><span>21/11 · Sessão 4</span><b style="color:var(--verde);font-size:34px">Evolução ✓</b></div>
+      <div class="linha"><span>28/11 · Sessão 5</span><b style="color:var(--verde);font-size:34px">Evolução ✓</b></div></div>
+    <p class="sub">No módulo para clínicas e consultórios do CH Intelligence, <b>o prontuário e a evolução de cada sessão ficam no histórico do paciente.</b></p>
+    <p class="sub"><b>Onde ficam hoje as suas anotações de sessão? Responda aqui.</b></p>
+    <p class="nota">Tela ilustrativa. Nomes de exemplo.</p></div>`,
+  // QUINTA 10/12
+  qui1: `${topo('Faz a conta')}<div class="meio" style="gap:26px">
+    <h2>Quanto custa <em>um horário vago?</em></h2>
+    <div class="card">
+      <div class="linha"><span>Horários vagos por semana</span><b>3</b></div>
+      <div class="linha"><span>Valor do serviço</span><b>R$&nbsp;60</b></div>
+      <div class="linha"><span>Por semana</span><b>R$&nbsp;180</b></div>
+      <div class="linha total"><span>Por mês<br><small style="font-size:30px;color:var(--mut)">R$&nbsp;180 × 4 semanas</small></span><b>R$&nbsp;720</b></div></div>
+    <p class="sub">Parte disso volta quando quem pergunta recebe os horários livres na hora. <b>Faça a conta com o seu preço e responda com o resultado.</b></p>
+    <p class="nota">Valores de exemplo.</p></div>`,
+  qui2: `${topo('Sua vez')}<div class="meio">
+    <h2>Por onde o seu cliente <em>mais marca horário?</em></h2>
+    <p class="sub">Vote na enquete aqui embaixo.</p>
+    <div style="height:560px"></div></div>`,
+  // SEXTA 11/12
+  sex1: `${topo('Atendimento na prática')}<div class="meio" style="padding-bottom:40px;padding-top:30px">
+    <div class="chat"><div class="cab"><div class="av">V</div><div>Imobiliária Vista Serena<small>online</small></div></div>
+      <div class="bolha cli">Oi! O apartamento de 2 quartos do anúncio ainda está disponível?<small>20:52</small></div>
+      <div class="bolha th">Está, sim! 😊 É para morar ou investir? E qual faixa de valor?<small>20:52</small></div>
+      <div class="bolha cli">Para morar. Até R$ 450 mil.<small>20:54</small></div>
+      <div class="bolha th">Perfeito! Avisei o corretor Rafael, que vai te chamar para a visita.<small>20:54</small></div></div>
+    <p class="nota" style="font-size:32px;color:#b7abd9">Quem responde é a Thays, atendente de IA da CH.<br>Conversa ilustrativa. Nomes e valores de exemplo.<br><b style="color:#fff">Trabalha com imóveis? Responda este story.</b></p></div>`,
+  sex2: `${topo('Indique e Ganhe')}<div class="meio">
+    <h2>Quem você conhece que vai passar o fim de ano <em>respondendo a clientes?</em></h2>
+    <div class="card"><div class="rot" style="color:var(--ciano)">Indique a CH e ganhe</div>
+      <div class="passo"><i>1</i>R$ 50 se ele contratar só o sistema (CRM Solo ou CRM Solo Pro)</div>
+      <div class="passo"><i>2</i>10% da implantação se contratar a Thays ou um combo</div>
+      <div class="passo"><i>3</i>PIX em até 3 dias úteis depois que ele pagar a implantação</div></div>
+    <div class="cta">Quer indicar? Chame no direct</div></div>`,
+  // SÁBADO 12/12
+  sab1: `${topo('Thays')}<div class="meio">
+    <h2>A Thays responde <em>no idioma do cliente.</em></h2>
+    <p class="sub">Inglês, espanhol, francês: em Brasília, nem toda mensagem chega em português.</p>
+    <div class="card" style="gap:22px">
+      <div class="bolha cli">¡Hola! ¿Tienen turno para una limpieza dental esta semana?<small>19:31</small></div>
+      <div class="bolha th">¡Hola! Sí, tenemos el jueves a las 10 h o el viernes a las 15 h. ¿Cuál prefiere?<small>19:31</small></div></div>
+    <p class="nota">Conversa ilustrativa.</p>
+    <div class="cta">Veja a Thays · link na bio</div></div>`,
+  // DOMINGO 13/12
+  dom1: `${topo('Dica de domingo')}<div class="meio">
+    <h1>Celular novo no Natal? <em>Faça o backup do WhatsApp antes.</em></h1>
+    <p class="sub">É no WhatsApp Business que estão as conversas com os seus clientes.</p>
+    <div class="card"><div class="passo"><i>1</i>Configurações › Conversas › Backup de conversas</div><div class="passo"><i>2</i>Confira se a conta do Google ou do iCloud está certa</div><div class="passo"><i>3</i>Só depois troque de aparelho</div></div>
+    <div class="cta" style="font-size:36px">Envie para quem vai trocar de celular</div></div>`,
+};
+document.getElementById('raiz').innerHTML = `<section class="story"><div class="grid"></div>${S[id]}</section>`;
+</script>
+</body></html>
