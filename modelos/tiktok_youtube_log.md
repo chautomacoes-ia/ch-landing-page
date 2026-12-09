@@ -141,7 +141,7 @@ Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
 
 ## Semana de 07/12/2026
 
-### Qua 09/12 20h · reels_sistema_cards.mp4 (Instagram em 05/12; frames em tiktok_sistema_cards_frames.jpg; sem imagem da Thays)
+### Qua 09/12 20h · reels_sistema_cards.mp4 (Instagram em 05/12; sem imagem da Thays) · POSTADO pelo Caio no TikTok e no YouTube em 09/12
 TikTok:
 Você atende quem está na cadeira. O sistema organiza o resto.
 
