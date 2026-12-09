@@ -5,6 +5,8 @@ Decisão do Caio em 27/11/2026: TikTok e YouTube recebem os vídeos verticais da
 Ao postar:
 - TikTok: marcar "Conteúdo gerado por IA" quando a Thays aparecer. Link no perfil.
 - YouTube: colocar chautomacoes.com.br nos links do canal (link de Short não é clicável na descrição). Enviar como Short, "Não, não é conteúdo para crianças", e em "Conteúdo alterado ou sintético" marcar SIM quando a Thays aparecer.
+- YouTube: Visibilidade = Público (pedido do Caio em 09/12/2026). Todo lembrete de YouTube traz essa linha.
+- Instagram da CH na legenda (pedido do Caio em 09/12/2026): toda legenda do TikTok e toda descrição do YouTube trazem a linha "Siga a CH no Instagram: @chautomacoes" (antes das hashtags).
 
 ## Semana de 23/11/2026
 
@@ -172,6 +174,8 @@ A Thays, atendente de IA da CH Automações, responde no WhatsApp do seu negóci
 
 Mensagens ilustrativas. A Thays é uma personagem virtual criada com IA.
 
+Siga a CH no Instagram: @chautomacoes
+
 #fimdeano #recesso #whatsapp #pequenosnegocios #brasilia
 
 YouTube (Short):
@@ -182,6 +186,8 @@ Durante o recesso de fim de ano, as perguntas sobre janeiro continuam chegando. 
 Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
 
 A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
 
 #Shorts #whatsapp #inteligenciaartificial #pequenosnegocios
 
@@ -195,6 +201,8 @@ Quer ver a Thays no seu WhatsApp? Link no perfil.
 
 Conversa ilustrativa. Nomes e valores de exemplo.
 
+Siga a CH no Instagram: @chautomacoes
+
 #salaodebeleza #turismo #whatsapp #inteligenciaartificial #brasilia
 
 YouTube (Short):
@@ -203,5 +211,7 @@ Descrição:
 Uma turista pede horário de manicure em inglês. A Thays, atendente de IA da CH Automações, responde no idioma dela, passa o valor quando ela pergunta e marca na agenda do salão. Conversa ilustrativa, nomes e valores de exemplo.
 
 Conheça a CH: link do canal ou chautomacoes.com.br
+
+Siga a CH no Instagram: @chautomacoes
 
 #Shorts #salaodebeleza #whatsapp #inteligenciaartificial
