@@ -228,6 +228,38 @@
     .cf-step p  { font-size: .85rem; color: var(--muted); line-height: 1.65; }
     /* PRODUTOS */
     .produtos { background: var(--surface); }
+
+    /* ── WhatsApp em equipe (multiatendimento) ── */
+    .we { padding: 6rem 0; position: relative; }
+    .we-split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3.5rem; align-items: center; margin-top: 3rem; }
+    @media (max-width: 900px) { .we-split { grid-template-columns: 1fr; gap: 2.5rem; } }
+    .we-tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: .35rem .8rem; border-radius: 999px; background: rgba(250,204,21,.1); color: #facc15; border: 1px solid rgba(250,204,21,.3); margin-bottom: 1rem; }
+    .we-list { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .9rem; }
+    .we-list li { display: flex; gap: .8rem; align-items: flex-start; color: var(--muted); line-height: 1.5; }
+    .we-list li b { color: var(--white); display: block; }
+    .we-ic { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: rgba(124,58,237,.15); border: 1px solid rgba(124,58,237,.3); font-size: 16px; }
+    .we-mock { background: #0d0820; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 50px rgba(124,58,237,.12); }
+    .we-bar { display: flex; align-items: center; gap: .5rem; padding: .8rem 1rem; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    .we-bar i { width: 9px; height: 9px; border-radius: 50%; background: #2b1d52; display: inline-block; }
+    .we-body { display: grid; grid-template-columns: 36% 64%; min-height: 330px; }
+    .we-side { border-right: 1px solid var(--border); padding: .6rem; display: grid; gap: .4rem; align-content: start; }
+    .we-conv { padding: .6rem .7rem; border-radius: 10px; font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+    .we-conv b { color: var(--white); font-size: 13px; display: block; }
+    .we-conv.on { background: rgba(124,58,237,.18); border: 1px solid rgba(124,58,237,.35); }
+    .we-who { display: block; margin-top: .25rem; font-size: 11px; color: var(--cyan); }
+    @media (max-width: 600px) { .we-body { grid-template-columns: 1fr; } .we-side { display: none; } }
+    .we-chat { padding: 1rem; display: flex; flex-direction: column; gap: .6rem; }
+    .we-b { max-width: 85%; padding: .6rem .8rem; border-radius: 14px; font-size: 13px; line-height: 1.4; }
+    .we-in { align-self: flex-start; background: #1a1233; border: 1px solid #2a1d4f; color: #e8e3fb; }
+    .we-out { align-self: flex-end; background: #7c3aed; color: #fff; }
+    .we-out b { display: block; font-size: 11.5px; opacity: .85; }
+    .we-note { align-self: stretch; background: rgba(250,204,21,.08); border: 1px dashed rgba(250,204,21,.35); color: #fde68a; font-size: 12px; }
+    .we-sys { align-self: center; font-size: 11.5px; color: var(--muted); }
+    .we-cap { text-align: center; font-size: 12px; color: var(--muted); margin-top: .8rem; }
+    .we-price { margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
+    .we-price .num { font-size: 2.4rem; font-weight: 800; color: var(--white); }
+    .we-price .num em { font-size: 1rem; font-style: normal; color: var(--muted); font-weight: 500; }
+    .we-price small { display: block; color: var(--muted); font-size: 13px; }
     .prod-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; margin-top: 4rem; }
     @media (max-width: 900px) { .prod-grid { grid-template-columns: 1fr; } } @media (max-width: 600px) { .prod-grid { grid-template-columns: 1fr; } }
     .prod { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; }
@@ -716,6 +748,51 @@
   </div>
 </section>
 
+<!-- WHATSAPP EM EQUIPE (multiatendimento) -->
+<section class="we" id="whatsapp-equipe">
+  <div class="container">
+    <p class="s-lbl">Novo · WhatsApp em equipe</p>
+    <h2 class="s-title">Um número de WhatsApp.<br>A equipe toda atendendo.</h2>
+    <p class="s-sub">Chega de um celular só no balcão e cliente sem resposta porque cada um achou que o outro tinha respondido.</p>
+    <div class="we-split">
+      <div>
+        <span class="we-tag">Multiatendimento</span>
+        <ul class="we-list">
+          <li><span class="we-ic">👥</span><span><b>Cada atendente com o seu login</b>Todos atendem o mesmo número, do computador ou do celular, ao mesmo tempo.</span></li>
+          <li><span class="we-ic">🔁</span><span><b>Transfira a conversa</b>Passe para o colega certo com todo o histórico, sem pedir para o cliente repetir.</span></li>
+          <li><span class="we-ic">✍️</span><span><b>Nome de quem respondeu</b>O cliente vê "Ana: Bom dia!" e a equipe sabe quem atendeu cada conversa.</span></li>
+          <li><span class="we-ic">🏷️</span><span><b>Etiquetas, notas internas e respostas prontas</b>Organize por assunto e combine com o colega dentro da conversa, sem o cliente ver.</span></li>
+          <li><span class="we-ic">📊</span><span><b>Fila e relatórios</b>As conversas vão para quem está livre, e você vê quantas chegaram e quanto tempo levaram para ser respondidas.</span></li>
+        </ul>
+        <div class="we-price">
+          <div><div class="num">R$197<em>/mês</em></div><small>Até 3 atendentes e 1 número · Implantação R$300 · Atendente extra R$30/mês</small></div>
+          <a href="https://wa.me/5561998036626?text=Quero%20ver%20o%20WhatsApp%20em%20equipe%20funcionando" class="btn-p">Quero ver funcionando →</a>
+        </div>
+      </div>
+      <div>
+        <div class="we-mock" role="img" aria-label="Tela ilustrativa do atendimento em equipe">
+          <div class="we-bar"><i></i><i></i><i></i>&nbsp; Conversas · WhatsApp do escritório</div>
+          <div class="we-body">
+            <div class="we-side">
+              <div class="we-conv on"><b>Marcos Lima</b>Preciso da guia do DAS…<span class="we-who">Ana → Bruno</span></div>
+              <div class="we-conv"><b>Padaria Sol</b>Enviei as notas de novembro<span class="we-who">Carla</span></div>
+              <div class="we-conv"><b>Júlia Rocha</b>Qual o prazo do IR?<span class="we-who">Na fila</span></div>
+            </div>
+            <div class="we-chat">
+              <div class="we-b we-in">Bom dia! Preciso da 2ª via da guia do DAS deste mês.</div>
+              <div class="we-b we-out"><b>Ana:</b>Bom dia, Marcos! Vou verificar para você.</div>
+              <div class="we-b we-note">📝 Nota interna: @Bruno, a guia dele já foi gerada?</div>
+              <div class="we-sys">Ana transferiu a conversa para Bruno</div>
+              <div class="we-b we-out"><b>Bruno:</b>Prontinho, Marcos! Segue a guia em anexo.</div>
+            </div>
+          </div>
+        </div>
+        <p class="we-cap">Tela ilustrativa, com nomes fictícios.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- NICHOS -->
 <section id="nichos">
   <div class="container">
@@ -778,6 +855,7 @@
       <button class="tab on" onclick="switchTab('crm',this)">CRM</button>
       <button class="tab"    onclick="switchTab('ia',this)">Agente Thays I.A</button>
       <button class="tab"    onclick="switchTab('combo',this)">Combos</button>
+      <button class="tab"    onclick="switchTab('equipe',this)">WhatsApp em equipe</button>
     </div>
     <!-- CRM -->
     <div class="tab-pane on" id="tp-crm">
@@ -853,6 +931,29 @@
         </div>
       </div>
       <p class="price-trial">Demonstração gratuita disponível para todos os planos.</p>
+    </div>
+    <!-- WHATSAPP EM EQUIPE -->
+    <div class="tab-pane" id="tp-equipe">
+      <div class="price-note"><strong>Como funciona:</strong> Você vê funcionando numa demonstração → paga a implantação (conectamos o número da empresa e configuramos os atendentes) → a equipe começa a atender. No primeiro mês você paga só a implantação; a mensalidade começa a partir do mês seguinte.</div>
+      <div class="pg">
+        <div class="pc pop" style="grid-column:1/-1;max-width:30rem;width:100%;justify-self:center">
+          <div class="pop-chip">Multiatendimento</div>
+          <div class="pc-name">WhatsApp em equipe</div>
+          <p class="pc-impl">Implantação: <strong>R$ 300</strong></p>
+          <div class="pc-price"><span class="pc-r">R$</span><span class="pc-val">197</span><span class="pc-mo">/mês</span></div>
+          <p class="pc-desc">Um número de WhatsApp para até 3 atendentes, cada um com o seu login. Atendente extra: R$ 30/mês.</p>
+          <ul class="pc-feats">
+            <li>Todos atendem o mesmo número ao mesmo tempo</li>
+            <li>Transferência de conversa com histórico</li>
+            <li>Nome do atendente em cada mensagem</li>
+            <li>Etiquetas, notas internas e respostas prontas</li>
+            <li>Fila automática para quem está livre</li>
+            <li>Configuração, treinamento e suporte via WhatsApp</li>
+          </ul>
+          <a href="https://wa.me/5561998036626?text=Quero%20ver%20o%20WhatsApp%20em%20equipe%20funcionando" class="pc-btn">Quero ver funcionando</a>
+        </div>
+      </div>
+      <p class="price-trial">Quer que a IA responda fora do horário? Combine com a <strong>Thays I.A</strong>: fale com a gente.</p>
     </div>
     <!-- COMBOS -->
     <div class="tab-pane" id="tp-combo">
@@ -1063,6 +1164,7 @@
       <div class="faq-item"><button class="faq-q" aria-expanded="false">O que acontece quando os 15 dias de teste acabam?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Nossa equipe entra em contato antes do período acabar para apresentar as opções de plano. Se decidir contratar, agendamos a implantação e configuramos tudo. Se não quiser continuar, nenhum valor é cobrado.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o cancelamento?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">As condições de cancelamento são apresentadas no contrato antes de qualquer pagamento. Nossa equipe explica tudo na demonstração gratuita — sem letras miúdas.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">A Thays funciona no meu número do WhatsApp atual?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Existem duas opções: usar um número novo dedicado para a Thays (recomendado) ou integrar com um número existente. Nossa equipe avalia o melhor caminho durante a demonstração gratuita.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o WhatsApp em equipe?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Conectamos o número que a sua empresa já usa a uma tela de atendimento, que abre no navegador ou no celular. Cada atendente entra com o seu login, as conversas chegam numa fila, e quem estiver livre atende. Dá para transferir a conversa para um colega, deixar notas internas e usar etiquetas, e cada resposta sai com o nome de quem respondeu. As conversas antigas continuam no celular; na tela nova entram as mensagens a partir da ativação.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">O site integrado ao CRM funciona para qualquer nicho?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Sim. Desenvolvemos o site com a identidade visual do seu negócio, independente do nicho. A integração com o CRM funciona para qualquer segmento — barbearia, clínica, advocacia, corretor ou academia.</div></div></div>
     </div>
   </div>
