@@ -228,6 +228,10 @@
     .cf-step p  { font-size: .85rem; color: var(--muted); line-height: 1.65; }
     /* PRODUTOS */
     .produtos { background: var(--surface); }
+    .form-ok { display: flex; gap: .6rem; align-items: flex-start; font-size: .85rem; color: var(--muted); line-height: 1.5; margin: .25rem 0 .5rem; cursor: pointer; text-align: left; }
+    .form-ok input { margin-top: .2rem; width: 16px; height: 16px; accent-color: var(--purple); flex: none; }
+    .form-ok a { color: var(--cyan); }
+    .form-ok-erro { display: none; color: #f87171; font-size: .8rem; margin: -.25rem 0 .5rem; text-align: left; }
     .prod-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; margin-top: 4rem; }
     @media (max-width: 900px) { .prod-grid { grid-template-columns: 1fr; } } @media (max-width: 600px) { .prod-grid { grid-template-columns: 1fr; } }
     .prod { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; }
@@ -773,7 +777,7 @@
   <div class="container">
     <p class="s-lbl">Preços</p>
     <h2 class="s-title">Escolha o seu nível.</h2>
-    <p class="s-sub">Todos os planos incluem 15 dias de teste gratuito.</p>
+    <p class="s-sub">Todos os planos incluem 15 dias de teste gratuito. A mensalidade renova todo mês, sem fidelidade: cancele quando quiser, com 30 dias de aviso.</p>
     <div class="tabs">
       <button class="tab on" onclick="switchTab('crm',this)">CRM</button>
       <button class="tab"    onclick="switchTab('ia',this)">Agente Thays I.A</button>
@@ -1057,11 +1061,12 @@
       <div class="faq-item"><button class="faq-q" aria-expanded="false">O que é a taxa de implantação?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">É um pagamento único, cobrado no primeiro mês, que cobre toda a configuração inicial do sistema — personalização do CRM, setup do agente de IA, integração com WhatsApp e treinamento. No primeiro mês você paga só a implantação; a mensalidade começa a partir do mês seguinte.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Preciso de conhecimento técnico para usar?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Não. O sistema foi feito para donos de pequenas empresas sem nenhum conhecimento técnico. Nossa equipe cuida de toda a configuração na implantação e o suporte via WhatsApp está sempre disponível.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Posso migrar minha base de clientes de outro sistema?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Sim. O CH Intelligence aceita importação de contatos via planilha CSV. Basta exportar sua base atual e importar com alguns cliques. Nossa equipe auxilia em todo o processo.</div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o contrato?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Os detalhes do contrato são apresentados durante a demonstração, pois variam conforme o plano escolhido. O que garantimos: 15 dias de teste gratuito para você conhecer o sistema antes de qualquer compromisso.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o contrato? Tem fidelidade?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Não tem fidelidade. A mensalidade renova todo mês, e você pode cancelar quando quiser, avisando com 30 dias de antecedência. Os detalhes ficam nos <a href="/termos">Termos de Uso</a> e no contrato apresentado antes de qualquer pagamento.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">A Thays usa a API oficial do WhatsApp? Existe risco de banimento?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">A Thays I.A opera através de soluções de integração estabelecidas e confiáveis. O risco de banimento existe quando se usam ferramentas não homologadas — por isso trabalhamos apenas com parceiros certificados. Nossa equipe orienta sobre a melhor configuração durante a demonstração gratuita.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Meus dados e os dados dos meus clientes ficam seguros?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Sim. Todos os dados são armazenados em servidores com criptografia, e cada empresa tem acesso exclusivo às suas próprias informações. Seguimos as diretrizes da LGPD.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">O que acontece quando os 15 dias de teste acabam?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Nossa equipe entra em contato antes do período acabar para apresentar as opções de plano. Se decidir contratar, agendamos a implantação e configuramos tudo. Se não quiser continuar, nenhum valor é cobrado.</div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o cancelamento?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">As condições de cancelamento são apresentadas no contrato antes de qualquer pagamento. Nossa equipe explica tudo na demonstração gratuita — sem letras miúdas.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o cancelamento?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">É só avisar pelo WhatsApp ou por e-mail com 30 dias de antecedência. Nesse período o serviço continua funcionando normalmente. Não tem multa nem fidelidade. Depois do cancelamento, você tem 30 dias para pedir a exportação dos seus dados.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Tem reembolso?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Durante os 15 dias de teste nada é cobrado. Depois disso, a implantação e as mensalidades já pagas não são devolvidas, porque correspondem a um serviço já prestado. Se uma falha nossa impedir você de usar o serviço, fale com a gente que resolvemos juntos. Veja os <a href="/termos#reembolso">Termos de Uso</a>.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">A Thays funciona no meu número do WhatsApp atual?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Existem duas opções: usar um número novo dedicado para a Thays (recomendado) ou integrar com um número existente. Nossa equipe avalia o melhor caminho durante a demonstração gratuita.</div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">O site integrado ao CRM funciona para qualquer nicho?<span class="faq-ic">+</span></button><div class="faq-a"><div class="faq-ai">Sim. Desenvolvemos o site com a identidade visual do seu negócio, independente do nicho. A integração com o CRM funciona para qualquer segmento — barbearia, clínica, advocacia, corretor ou academia.</div></div></div>
     </div>
@@ -1103,6 +1108,8 @@
             <option value="outro segmento">Outro segmento</option>
           </select>
         </div>
+        <label class="form-ok"><input type="checkbox" id="f-ok" /> <span>Li e concordo com a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a> e os <a href="/termos" target="_blank" rel="noopener">Termos de Uso</a>, e aceito receber contato da CH Automações pelo WhatsApp.</span></label>
+        <p class="form-ok-erro" id="f-ok-erro">Para continuar, marque que você concorda com a Política de Privacidade.</p>
         <button class="form-submit" onclick="enviarWhatsApp()">Quero agendar minha demonstração →</button>
         <p class="form-note">Nossa equipe retorna em até 1h no horário comercial. <strong>A demonstração é gratuita.</strong></p>
       </div>
@@ -1150,7 +1157,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 CH Automações. Todos os direitos reservados.</p>
+      <p>© 2026 CH Automações · Brasília/DF · contato@chautomacoes.com.br. Todos os direitos reservados.</p>
       <div style="display:flex;gap:1.25rem;flex-wrap:wrap">
         <a href="/privacidade" style="font-size:.8rem;color:var(--muted);transition:color .2s" onmouseover="this.style.color='var(--white)'" onmouseout="this.style.color='var(--muted)'">Política de Privacidade</a>
         <a href="/termos" style="font-size:.8rem;color:var(--muted);transition:color .2s" onmouseover="this.style.color='var(--white)'" onmouseout="this.style.color='var(--muted)'">Termos de Uso</a>
@@ -1227,6 +1234,12 @@
     if (!nome) { document.getElementById('f-nome').focus(); return; }
     if (!wpp)  { document.getElementById('f-wpp').focus();  return; }
     if (!seg)  { document.getElementById('f-seg').focus();  return; }
+    if (!document.getElementById('f-ok').checked) {
+      document.getElementById('f-ok-erro').style.display = 'block';
+      document.getElementById('f-ok').focus();
+      return;
+    }
+    document.getElementById('f-ok-erro').style.display = 'none';
 
     // Valida se o WhatsApp tem DDD + número
     const digitos = wpp.replace(/\D/g, '');
