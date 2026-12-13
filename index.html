@@ -228,6 +228,11 @@
     .cf-step p  { font-size: .85rem; color: var(--muted); line-height: 1.65; }
     /* PRODUTOS */
     .produtos { background: var(--surface); }
+    .sob-medida { margin: 2.5rem auto 0; max-width: 860px; display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; padding: 1.5rem 1.75rem; border-radius: 18px; background: linear-gradient(135deg, rgba(124,58,237,.14), rgba(0,212,255,.08)); border: 1px solid rgba(124,58,237,.35); }
+    .sob-medida strong { display: block; font-size: 1.1rem; margin-bottom: .35rem; }
+    .sob-medida p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+    .sob-medida .pc-btn { flex: none; width: auto; margin: 0; white-space: nowrap; padding: .8rem 1.25rem; }
+    @media (max-width: 700px) { .sob-medida { flex-direction: column; align-items: stretch; text-align: center; } .sob-medida .pc-btn { white-space: normal; } }
     .form-ok { display: flex; gap: .6rem; align-items: flex-start; font-size: .85rem; color: var(--muted); line-height: 1.5; margin: .25rem 0 .5rem; cursor: pointer; text-align: left; }
     .form-ok input { margin-top: .2rem; width: 16px; height: 16px; accent-color: var(--purple); flex: none; }
     .form-ok a { color: var(--cyan); }
@@ -909,6 +914,13 @@
         </div>
       </div>
       <p class="price-trial">Demonstração gratuita disponível para todos os combos.</p>
+    </div>
+    <div class="sob-medida">
+      <div>
+        <strong>Feito para pequenos negócios. Os planos se adaptam ao seu.</strong>
+        <p>Cada negócio tem o seu tamanho e o seu momento. Se nenhum plano couber hoje, a gente monta uma proposta sob medida para você começar.</p>
+      </div>
+      <a href="https://wa.me/5561998036626?text=Ol%C3%A1!%20Quero%20uma%20proposta%20do%20tamanho%20do%20meu%20neg%C3%B3cio." class="pc-btn">Quero uma proposta sob medida</a>
     </div>
   </div>
 </section>
