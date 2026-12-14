@@ -13,7 +13,7 @@
   <meta property="og:title" content="CH Automações | CRM com IA para Pequenas Empresas" />
   <meta property="og:description" content="CRM com agente de IA Thays no WhatsApp. 15 dias grátis. Feito para barbearia, clínica, advocacia, corretor e fitness." />
   <meta property="og:locale" content="pt_BR" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CH Intelligence","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"CRM inteligente com agente de IA para WhatsApp. Módulos especializados por nicho.","offers":{"@type":"Offer","price":"197.00","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"CH Automações","url":"https://chautomacoes.com.br","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CH Intelligence","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"CRM inteligente com agente de IA para WhatsApp. Módulos especializados por nicho.","offers":{"@type":"Offer","price":"149.00","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"CH Automações","url":"https://chautomacoes.com.br","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"}}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -228,6 +228,8 @@
     .cf-step p  { font-size: .85rem; color: var(--muted); line-height: 1.65; }
     /* PRODUTOS */
     .produtos { background: var(--surface); }
+    .crm-pg { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 52rem; margin-left: auto; margin-right: auto; }
+    @media (max-width: 760px) { .crm-pg { grid-template-columns: 1fr; } }
     .sob-medida { margin: 2.5rem auto 0; max-width: 860px; display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; padding: 1.5rem 1.75rem; border-radius: 18px; background: linear-gradient(135deg, rgba(124,58,237,.14), rgba(0,212,255,.08)); border: 1px solid rgba(124,58,237,.35); }
     .sob-medida strong { display: block; font-size: 1.1rem; margin-bottom: .35rem; }
     .sob-medida p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
@@ -545,7 +547,7 @@
     <div class="stat"><div class="stat-val">15<em>d</em></div><div class="stat-lbl">teste gratuito</div></div>
     <div class="stat"><div class="stat-val">5<em>+</em></div><div class="stat-lbl">nichos especializados</div></div>
     <div class="stat"><div class="stat-val">24<em>h</em></div><div class="stat-lbl">IA ativa no WhatsApp</div></div>
-    <div class="stat"><div class="stat-val">R$<em>197</em></div><div class="stat-lbl">CRM com IA por mês</div></div>
+    <div class="stat"><div class="stat-val">R$<em>149</em></div><div class="stat-lbl">CRM com IA a partir de, por mês</div></div>
   </div>
 </div>
 
@@ -677,8 +679,8 @@
       <div class="prod hl">
         <span class="prod-tag t-crm">CRM com IA</span>
         <h3>CH Intelligence CRM + Thays Copilot</h3>
-        <div class="num">R$197<em>/mês</em></div>
-        <p class="impl">Implantação: R$300</p>
+        <div class="num"><small style="font-size:.5em;font-weight:500">a partir de</small> R$149<em>/mês</em></div>
+        <p class="impl">Sem implantação no Essencial (até 2 profissionais)</p>
         <p class="desc">Clientes, agenda, vendas e financeiro num lugar só, com o módulo do seu nicho e uma assistente de IA dentro do sistema. Você pede em português e ela faz: "o que tenho hoje?", "marca reunião com a Ana sexta às 10h".</p>
         <ul class="prod-list">
           <li>Pipeline Kanban e gestão de contatos</li>
@@ -790,14 +792,29 @@
     </div>
     <!-- CRM -->
     <div class="tab-pane on" id="tp-crm">
-      <div class="price-note"><strong>Como funciona:</strong> Você faz a demonstração gratuita → decide o plano → paga a implantação (configuração completa pela nossa equipe) → começa a usar. No primeiro mês você paga só a implantação; a mensalidade começa a partir do mês seguinte.</div>
-      <div class="pg">
-        <div class="pc pop" style="grid-column:1/-1;max-width:30rem;width:100%;justify-self:center">
-          <div class="pop-chip">IA inclusa</div>
-          <div class="pc-name">CRM com IA</div>
+      <div class="price-note"><strong>Como funciona:</strong> Você faz a demonstração gratuita → escolhe o plano → começa a usar. No Essencial não tem implantação: você manda a lista de serviços e clientes e a gente deixa tudo configurado. No Completo, a nossa equipe faz a implantação completa, paga uma vez só.</div>
+      <div class="pg crm-pg">
+        <div class="pc">
+          <div class="pc-name">CRM Essencial</div>
+          <p class="pc-impl">Implantação: <strong>grátis</strong></p>
+          <div class="pc-price"><span class="pc-r">R$</span><span class="pc-val">149</span><span class="pc-mo">/mês</span></div>
+          <p class="pc-desc">Para quem trabalha sozinho ou com mais uma pessoa: tudo do CRM com IA, para até 2 profissionais na agenda.</p>
+          <ul class="pc-feats">
+            <li>Até 2 profissionais na agenda</li>
+            <li>Agenda Pro com link de agendamento</li>
+            <li>Módulo especializado por nicho</li>
+            <li>Fidelidade VIP, despesas, receitas e relatórios</li>
+            <li>Thays Copilot dentro do sistema</li>
+            <li>Configuração inicial feita por nós, sem taxa</li>
+          </ul>
+          <a href="https://wa.me/5561998036626?text=Quero%20o%20CRM%20Essencial%20da%20CH%20Automa%C3%A7%C3%B5es" class="pc-btn sec">Quero o Essencial</a>
+        </div>
+        <div class="pc pop">
+          <div class="pop-chip">Para equipes</div>
+          <div class="pc-name">CRM Completo</div>
           <p class="pc-impl">Implantação: <strong>R$ 300</strong></p>
           <div class="pc-price"><span class="pc-r">R$</span><span class="pc-val">197</span><span class="pc-mo">/mês</span></div>
-          <p class="pc-desc">Um plano só, completo: organiza clientes, agenda e financeiro com o módulo do seu nicho, e já vem com a Thays Copilot dentro do sistema.</p>
+          <p class="pc-desc">Para equipes com 3 profissionais ou mais: organiza clientes, agenda e financeiro com o módulo do seu nicho, e já vem com a Thays Copilot dentro do sistema.</p>
           <ul class="pc-feats">
             <li>Pipeline e gestão de contatos</li>
             <li>Agenda Pro com link de agendamento</li>
@@ -813,7 +830,7 @@
     </div>
     <!-- IA -->
     <div class="tab-pane" id="tp-ia">
-      <div class="price-note"><strong>Como funciona:</strong> Você faz a demonstração gratuita → decide o plano → paga a implantação (configuramos a Thays I.A para o seu negócio) → começa a usar. No primeiro mês você paga só a implantação; a mensalidade começa a partir do mês seguinte.</div>
+      <div class="price-note"><strong>Como funciona:</strong> Você faz a demonstração gratuita → decide o plano → paga a implantação (configuramos a Thays I.A para o seu negócio) → começa a usar. <strong>A implantação pode ser parcelada em até 3x sem juros.</strong> A mensalidade começa a partir do mês seguinte. A Thays funciona sozinha: você não precisa do nosso CRM para usar, e ela também combina com o CRM nos combos.</div>
       <div class="pg">
         <div class="pc">
           <div class="pc-name">Start</div>
@@ -825,7 +842,7 @@
             <li>Respostas automáticas 24h</li>
             <li>Agendamento automático</li>
             <li>Qualificação de leads</li>
-            <li>Integração com CRM</li>
+            <li>Integra com o CRM (nos combos)</li>
           </ul>
           <a href="https://wa.me/5561998036626?text=Quero%20o%20plano%20Start%20da%20Thays%20IA" class="pc-btn sec">Falar com consultor</a>
         </div>
