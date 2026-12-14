@@ -215,3 +215,84 @@ Conheça a CH: link do canal ou chautomacoes.com.br
 Siga a CH no Instagram: @chautomacoes
 
 #Shorts #salaodebeleza #whatsapp #inteligenciaartificial
+
+## Semana de 14/12/2026
+
+### Qua 16/12 20h · carrossel_cpf_cnpj_video.mp4 (carrossel "Do CPF ao CNPJ" do Instagram de 16/12 em vídeo vertical; a Thays aparece na capa: marcar IA)
+TikTok:
+IA no atendimento é só para empresa grande? Não é.
+
+Segundo pesquisa do Sebrae divulgada pela CNN Brasil em junho de 2025, 44% dos pequenos negócios já usam IA: 65% das empresas de pequeno porte e 35% dos MEI.
+
+Do autônomo no CPF à empresa com equipe, a CH Automações tem a Thays, atendente de IA no WhatsApp, e o CH Intelligence, sistema de gestão. Veja o exemplo do seu tamanho.
+
+Teste grátis por 15 dias: link no perfil.
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#inteligenciaartificial #mei #empreendedorismo #automacao #brasilia
+
+YouTube (Short):
+Título: IA para MEI e pequena empresa: do CPF ao CNPJ
+Descrição:
+Pesquisa do Sebrae divulgada pela CNN Brasil em junho de 2025: 44% dos pequenos negócios já usam IA, com 65% das empresas de pequeno porte e 35% dos MEI. Veja como a Thays, atendente de IA no WhatsApp, e o CH Intelligence, sistema de gestão da CH Automações, funcionam do autônomo à empresa com equipe.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #inteligenciaartificial #mei #pequenosnegocios
+
+### Qui 17/12 20h · reels_corretor_2027.mp4 (o mesmo reels do Instagram das 18h; sem imagem da Thays)
+TikTok:
+Corretor, sua carteira de apólices ainda mora na planilha?
+
+No CH Intelligence, o Módulo Seguros guarda as apólices, avisa os vencimentos em 30, 60 e 90 dias e renova com 1 clique. A Thays Copilot marca a reunião com o cliente quando você pede em português.
+
+Telas ilustrativas. Teste grátis por 15 dias: link no perfil.
+
+Siga a CH no Instagram: @chautomacoes
+
+#corretordeseguros #seguros #automacao #crm #brasilia
+
+YouTube (Short):
+Título: Sistema para corretor de seguros: apólices e vencimentos no automático
+Descrição:
+Carteira de apólices, alertas de vencimento em 30, 60 e 90 dias, renovação com 1 clique e a Thays Copilot marcando reuniões: assim funciona o Módulo Seguros do CH Intelligence, o sistema da CH Automações para corretores de seguros. Telas ilustrativas.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #corretordeseguros #seguros #automacao
+
+### Sex 18/12 20h · reels_futuro_chegou.mp4 (o mesmo reels do Instagram das 10h; fotos da Thays: marcar IA)
+TikTok:
+A IA não é mais coisa do futuro. É coisa do seu negócio.
+
+Resposta na hora, horário marcado na agenda, conversa no idioma do cliente e aviso quando alguém está pronto para fechar: a Thays, atendente de IA da CH Automações, já faz isso no WhatsApp.
+
+Do primeiro cliente à equipe inteira. Teste grátis por 15 dias: link no perfil.
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#inteligenciaartificial #whatsapp #automacao #empreendedorismo #brasilia
+
+YouTube (Short):
+Título: Atendente de IA no WhatsApp: o que já é automático no seu negócio
+Descrição:
+A Thays, atendente de IA da CH Automações, responde na hora, marca o horário na agenda, conversa no idioma do cliente e avisa quando alguém está pronto para fechar. Do primeiro cliente à equipe inteira.
+
+Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #inteligenciaartificial #whatsapp #automacao

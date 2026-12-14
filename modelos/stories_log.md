@@ -69,3 +69,15 @@ A partir de 25/11/2026 (pedido do Caio) os stories não usam mais “Mande PALAV
 | 11/12 | 18h | 2026-12/stories_2026-12-07/sex2.jpg | Indique e Ganhe | Quem vai passar o fim de ano respondendo a clientes? + regras | Quer indicar? Chame no direct |
 | 12/12 | 11h | 2026-12/stories_2026-12-07/sab1.jpg | Thays | Responde no idioma do cliente (conversa em espanhol, clínica) | Veja a Thays · link na bio |
 | 13/12 | 18h | 2026-12/stories_2026-12-07/dom1.jpg | Dica de domingo | Celular novo no Natal? Faça o backup do WhatsApp antes | Envie para quem vai trocar de celular |
+| 14/12 | 10h | 2026-12/stories_2026-12-14/seg1.jpg | Bastidores | Neste fim de semana defini o rumo da CH para 2027 (mostrar o que a automação já faz, em qualquer negócio) | E o seu negócio, de que tamanho é? Responda este story |
+| 14/12 | 18h | 2026-12/stories_2026-12-14/seg2.jpg | Sua vez | Como você trabalha hoje? (CPF / MEI / pequena empresa / equipe) | enquete manual (Caio) |
+| 15/12 | 10h | 2026-12/stories_2026-12-14/ter1.jpg | Dica rápida | Fixar até 3 conversas no topo do WhatsApp | Quais 3 conversas você fixaria hoje? Conte aqui |
+| 15/12 | 18h | 2026-12/stories_2026-12-14/ter2.jpg | Mito ou verdade | “IA é complicada demais para o meu negócio” (mito; a configuração fica com a CH) | Qual era a sua maior dúvida sobre IA? Responda aqui |
+| 16/12 | 10h05 | 2026-12/stories_2026-12-14/qua1.jpg | Antes e depois | “Vocês atendem no sábado?” | Teste grátis por 15 dias · link na bio |
+| 16/12 | 18h | 2026-12/stories_2026-12-14/qua2.jpg | Por dentro do sistema | Prazos com alerta no módulo de advocacia | É advogado? Responda este story que a gente mostra |
+| 17/12 | 10h | 2026-12/stories_2026-12-14/qui1.jpg | Faz a conta | Mensagens depois que você fecha: 5 × 30 = 150 por mês (exemplo) | Quantas chegam no seu? Conte aqui |
+| 17/12 | 18h05 | 2026-12/stories_2026-12-14/qui2.jpg | Sua vez | Em 2027, o que você quer parar de fazer à mão? (enquete) | enquete manual (Caio) |
+| 18/12 | 10h05 | 2026-12/stories_2026-12-14/sex1.jpg | Atendimento na prática | Conversa ilustrativa nail designer autônoma em domicílio (só Thays) | Trabalha sozinha, no CPF? Responda este story |
+| 18/12 | 18h | 2026-12/stories_2026-12-14/sex2.jpg | Oferta | Comece 2027 do tamanho do seu negócio (só sistema, só Thays ou os dois) + demonstração | Demonstração grátis · link na bio |
+| 19/12 | 11h | 2026-12/stories_2026-12-14/sab1.jpg | CH Intelligence | Seu negócio é você? CRM Solo (e o que entra no Solo Pro) | Quer ver o sistema por dentro? Manda um oi aqui |
+| 20/12 | 18h | 2026-12/stories_2026-12-14/dom1.jpg | Dica de domingo | Antes do fim do ano, fale com quem não voltou (mensagem pessoal, ação manual) | Salve este story para fazer hoje |

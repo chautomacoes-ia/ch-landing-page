@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Carrossel "Do CPF ao CNPJ" (série da direção 2027). 7 slides 1080x1350, ?s=N.
+     Render: node render_carrossel.js carrossel_cpf_cnpj.html ../2026-12/cpf_cnpj 7 -->
+<style>
+  :root { --bg:#05010f; --roxo:#7c3aed; --roxo2:#9d4edd; --ciano:#00d4ff; --fg:#ffffff; --mut:#b7abd9; --card:#120a26; --linha:#2a1b4d; --verde:#34d399; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1350px; background: var(--bg); font-family: 'Inter', sans-serif; color: var(--fg); overflow: hidden; }
+  .slide { position: relative; width: 1080px; height: 1350px; padding: 96px 92px; display: flex; flex-direction: column;
+    background: radial-gradient(900px 600px at 85% -10%, rgba(124,58,237,.38), transparent 60%), radial-gradient(700px 500px at -10% 110%, rgba(0,212,255,.14), transparent 60%), var(--bg); }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(157,78,221,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(157,78,221,.07) 1px, transparent 1px); background-size: 54px 54px; mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent); }
+  .top { position: relative; display: flex; justify-content: space-between; align-items: center; z-index: 2; }
+  .marca { display: flex; align-items: center; gap: 18px; font-family: 'Poppins'; font-weight: 700; font-size: 30px; letter-spacing: .5px; }
+  .logo { width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center; background: linear-gradient(140deg, var(--roxo), #2a0b5e); box-shadow: 0 0 0 2px rgba(0,212,255,.55); font-family: 'Poppins'; font-weight: 800; font-size: 26px; color: var(--ciano); }
+  .kicker { font-family: 'Poppins'; font-weight: 600; font-size: 26px; letter-spacing: 3px; text-transform: uppercase; color: var(--ciano); }
+  .meio { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 36px; z-index: 2; }
+  h1 { font-family: 'Poppins'; font-weight: 800; font-size: 92px; line-height: 1.04; letter-spacing: -1.5px; }
+  h1 em, h2 em { font-style: normal; color: var(--ciano); }
+  h2 { font-family: 'Poppins'; font-weight: 700; font-size: 58px; line-height: 1.1; letter-spacing: -1px; }
+  .sub { font-size: 33px; line-height: 1.4; color: var(--mut); max-width: 880px; }
+  .rodape { position: relative; display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--mut); z-index: 2; }
+  .dots { display: flex; gap: 10px; } .dots i { width: 12px; height: 12px; border-radius: 6px; background: var(--linha); } .dots i.on { width: 36px; background: var(--ciano); }
+  .fonte { font-size: 23px; color: #8b80ad; line-height: 1.4; }
+  .nota { font-size: 23px; color: #8b80ad; line-height: 1.4; }
+  /* escala de tamanho */
+  .escala { display: flex; gap: 14px; align-items: flex-end; }
+  .escala div { flex: 1; border-radius: 14px; background: rgba(255,255,255,.06); border: 2px solid var(--linha); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 12px; font: 700 24px Poppins; color: var(--mut); }
+  .escala div.on { background: linear-gradient(180deg, rgba(0,212,255,.25), rgba(124,58,237,.35)); border-color: var(--ciano); color: #fff; box-shadow: 0 0 40px rgba(0,212,255,.25); }
+  .gigante { display:none; position: absolute; right: -20px; top: 150px; font: 800 300px/1 Poppins; letter-spacing: -10px; color: transparent; -webkit-text-stroke: 3px rgba(157,78,221,.35); z-index: 1; white-space: nowrap; }
+  .perfil { display: inline-flex; align-self: flex-start; gap: 14px; align-items: center; font: 700 28px Poppins; background: rgba(0,212,255,.12); color: var(--ciano); padding: 10px 24px; border-radius: 999px; }
+  .lista { display: flex; flex-direction: column; gap: 22px; }
+  .item { display: flex; gap: 22px; align-items: center; background: var(--card); border: 2px solid var(--linha); border-radius: 26px; padding: 20px 28px; font-size: 32px; line-height: 1.28; }
+  .tag { flex: none; width: 150px; text-align: center; font: 700 22px Inter; letter-spacing: 1px; text-transform: uppercase; padding: 10px 0; border-radius: 12px; }
+  .tag.t { background: rgba(0,212,255,.14); color: var(--ciano); }
+  .tag.s { background: rgba(157,78,221,.22); color: #d7b8ff; }
+  /* barras de dado */
+  .barra { display: flex; flex-direction: column; gap: 12px; }
+  .barra .l { display: flex; justify-content: space-between; font-size: 32px; }
+  .barra .l b { font: 800 46px Poppins; color: var(--ciano); }
+  .barra .tr { height: 34px; border-radius: 17px; background: rgba(255,255,255,.07); overflow: hidden; }
+  .barra .tr i { display: block; height: 100%; border-radius: 17px; background: linear-gradient(90deg, var(--roxo), var(--ciano)); }
+  .card { background: var(--card); border: 2px solid var(--linha); border-radius: 32px; padding: 38px 40px; display: flex; flex-direction: column; gap: 30px; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .num { font: 800 170px/0.9 Poppins; letter-spacing: -6px; background: linear-gradient(120deg, #fff, var(--ciano)); -webkit-background-clip: text; color: transparent; }
+  .cta { display: inline-flex; align-items: center; gap: 18px; align-self: flex-start; background: linear-gradient(120deg, var(--roxo), var(--roxo2)); padding: 30px 46px; border-radius: 999px; font-family: 'Poppins'; font-weight: 700; font-size: 40px; box-shadow: 0 20px 60px rgba(124,58,237,.55); }
+  .degraus { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .vid .degraus { margin-right: 120px; }
+  .degraus div { background: var(--card); border: 2px solid var(--linha); border-radius: 22px; padding: 20px 16px; font-size: 25px; line-height: 1.3; color: var(--mut); }
+  .degraus div b { display: block; font: 800 30px Poppins; color: #fff; margin-bottom: 6px; }
+
+  .capa { padding: 0 !important; }
+  .capa .foto { position:absolute; right:-170px; top:40px; width:1000px; height:1340px; background:url(thays_noite_brasilia.jpg) 60% top/cover; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%); }
+  .capa .esc { position:absolute; inset:0; background: linear-gradient(90deg, rgba(5,1,15,.98) 0%, rgba(5,1,15,.88) 36%, rgba(5,1,15,.25) 55%, transparent 66%), linear-gradient(0deg, rgba(5,1,15,.95) 0%, rgba(5,1,15,.5) 16%, transparent 30%), radial-gradient(600px 500px at 0% 100%, rgba(0,212,255,.14), transparent 60%); }
+  .capa .in { position:relative; height:100%; padding:96px 92px; display:flex; flex-direction:column; }
+  .capa h1 { font-size: 78px; max-width: 560px; }
+  .capa .sub { max-width: 500px; font-size: 31px; }
+  .capa .ia { font-size: 22px; color:#8b80ad; }
+  .capa .chips { display:flex; gap:12px; flex-wrap:wrap; max-width: 560px; }
+  .capa .chips span { font: 700 24px Poppins; padding: 8px 18px; border-radius: 999px; border: 2px solid rgba(0,212,255,.5); color: var(--ciano); background: rgba(5,1,15,.6); }
+</style></head>
+<body>
+<div id="raiz"></div>
+<script>
+const total = 7;
+const s = Number(new URLSearchParams(location.search).get('s') || 1);
+const VID = new URLSearchParams(location.search).get('v') === '1'; // versão para TikTok/YouTube: sem 'arraste', sem pontos, 'link no perfil'
+const dots = VID ? '' : Array.from({ length: total }, (_, i) => `<i class="${i + 1 === s ? 'on' : ''}"></i>`).join('');
+const topo = (k) => `<div class="top"><div class="marca"><div class="logo">CH</div>CH Automações</div><div class="kicker">${k}</div></div>`;
+const pe = (txt) => `<div class="rodape"><span>${txt}</span><div class="dots">${dots}</div></div>`;
+const escala = (n) => `<div class="escala">${['CPF', 'MEI', 'ME', 'Equipe'].map((t, i) => `<div class="${i === n ? 'on' : ''}" style="height:${70 + i * 26}px">${t}</div>`).join('')}</div>`;
+const item = (tag, txt) => `<div class="item"><span class="tag ${tag === 'Thays' ? 't' : 's'}">${tag}</span><span>${txt}</span></div>`;
+const NOTA = `<div class="nota">Exemplos de uso. A Thays (atendimento no WhatsApp) e o CH Intelligence (sistema) são produtos separados.</div>`;
+const S = {
+  1: `<div class="foto"></div><div class="esc"></div><div class="in">${topo('Do CPF ao CNPJ')}<div class="meio" style="justify-content:flex-end;padding-bottom:30px;gap:30px"><div class="chips"><span>CPF</span><span>MEI</span><span>ME</span><span>CNPJ com equipe</span></div><h1>IA no atendimento <em>tem o seu tamanho.</em></h1><p class="sub">Do profissional que atende sozinho à empresa com equipe. ${VID ? 'Veja cada um.' : 'Arraste e veja cada um.'}</p></div><div class="rodape"><span>@chautomacoes${VID ? '' : ' · arraste →'}<br><span class="ia">Personagem virtual criada com IA</span></span><div class="dots">${dots}</div></div></div>`,
+  2: `${topo('O cenário')}<div class="meio"><h2>A IA já chegou aos pequenos negócios. <em>Mas não chegou igual.</em></h2><div class="card"><div style="display:flex;align-items:flex-end;gap:26px"><div class="num">44%</div><div style="font-size:32px;line-height:1.3;color:var(--mut);padding-bottom:14px">dos pequenos negócios já usam inteligência artificial</div></div><div class="barra"><div class="l"><span>Empresas de pequeno porte</span><b>65%</b></div><div class="tr"><i style="width:65%"></i></div></div><div class="barra"><div class="l"><span>Microempreendedores (MEI)</span><b>35%</b></div><div class="tr"><i style="width:35%"></i></div></div></div><p class="sub">Entre os MEI, o uso cai para 35%. A CH existe para encurtar essa distância.</p><div class="fonte">Fonte: pesquisa do Sebrae divulgada pela CNN Brasil em 17/06/2025 (uso de IA declarado pelos empreendedores).</div></div>${pe('@chautomacoes')}`,
+  3: `<div class="gigante">CPF</div>${topo('Autônomo')}<div class="meio" style="gap:26px">${escala(0)}<span class="perfil">Ex.: psicóloga que atende sozinha</span><h2>Você está em sessão. <em>O WhatsApp não precisa esperar.</em></h2><div class="lista">${item('Thays', 'Explica como funciona a primeira sessão e passa o valor quando perguntam')}${item('Thays', 'Mostra os horários livres e marca na agenda')}${item('Sistema', 'Prontuário e evolução de cada sessão (Módulo Clínica)')}</div><div class="nota">Exemplos de uso. Thays (WhatsApp) e CH Intelligence (sistema) são produtos separados. Módulo Clínica no plano Solo Pro.</div></div>${pe('@chautomacoes')}`,
+  4: `<div class="gigante">MEI</div>${topo('MEI')}<div class="meio" style="gap:26px">${escala(1)}<span class="perfil">Ex.: barbearia de uma cadeira</span><h2>Uma cadeira só. <em>Agenda aberta o dia inteiro.</em></h2><div class="lista">${item('Sistema', 'Agenda Pro com link: o cliente escolhe o horário sozinho')}${item('Thays', 'Marca pelo WhatsApp enquanto você corta')}${item('Sistema', 'Fidelidade VIP com pontos para quem sempre volta')}</div><div class="nota">Agenda Pro, fidelidade VIP e módulos por nicho fazem parte do plano Solo Pro. A Thays é contratada à parte.</div></div>${pe('@chautomacoes')}`,
+  5: `<div class="gigante">ME</div>${topo('Pequena empresa')}<div class="meio" style="gap:26px">${escala(2)}<span class="perfil">Ex.: clínica de estética com recepção</span><h2>A recepção cuida de quem chega. <em>A Thays, de quem escreve.</em></h2><div class="lista">${item('Thays', 'Responde várias conversas ao mesmo tempo, no idioma do cliente')}${item('Thays', 'Avisa a equipe quando alguém está pronto para fechar')}${item('Sistema', 'Cada atendimento registrado no histórico do cliente')}</div>${NOTA}</div>${pe('@chautomacoes')}`,
+  6: `<div class="gigante">CNPJ</div>${topo('Empresa com equipe')}<div class="meio" style="gap:26px">${escala(3)}<span class="perfil">Ex.: imobiliária com corretores</span><h2>Vários atendentes. <em>Um funil só.</em></h2><div class="lista">${item('Thays', 'Faz a primeira conversa com o lead do anúncio, a qualquer hora')}${item('Sistema', 'Cada lead vira um card no funil, com o histórico da conversa')}${item('Sistema', 'Thays Copilot: você pergunta ao sistema “o que tenho hoje?”')}</div>${NOTA}</div>${pe('@chautomacoes')}`,
+  7: `${topo('Por onde começar')}<div class="meio" style="gap:34px"><h2>O futuro do atendimento não tem tamanho mínimo. <em>Comece pelo seu.</em></h2><div class="degraus"><div><b>CPF</b>Thays no WhatsApp</div><div><b>MEI</b>Agenda com link</div><div><b>ME</b>Thays + histórico</div><div><b>Equipe</b>Funil único da equipe</div></div><p class="sub">O sistema e a Thays são produtos separados: comece por um e some o outro quando fizer sentido.</p><div class="cta">Teste grátis por 15 dias · ${VID ? 'link no perfil' : 'link na bio'}</div><div class="nota">Combinações de exemplo. Cada negócio escolhe o que usar.</div></div>${pe('@chautomacoes')}`,
+};
+document.getElementById('raiz').innerHTML = `<section class="slide ${s===1?'capa':''} ${VID?'vid':''}">${s===1?'':'<div class="grid"></div>'}${S[s]}</section>`;
+</script>
+</body></html>
