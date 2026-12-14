@@ -228,6 +228,7 @@
     .cf-step p  { font-size: .85rem; color: var(--muted); line-height: 1.65; }
     /* PRODUTOS */
     .produtos { background: var(--surface); }
+    .sobre-foto { display: block; width: 100%; height: 320px; object-fit: cover; object-position: 50% 20%; border-radius: 14px; margin-bottom: 1.25rem; border: 1px solid rgba(124,58,237,.35); box-shadow: 0 10px 40px rgba(124,58,237,.18); }
     .crm-pg { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 52rem; margin-left: auto; margin-right: auto; }
     @media (max-width: 760px) { .crm-pg { grid-template-columns: 1fr; } }
     .sob-medida { margin: 2.5rem auto 0; max-width: 860px; display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; padding: 1.5rem 1.75rem; border-radius: 18px; background: linear-gradient(135deg, rgba(124,58,237,.14), rgba(0,212,255,.08)); border: 1px solid rgba(124,58,237,.35); }
@@ -1063,7 +1064,7 @@
     <h2 class="s-title">Construído por quem<br>entende o seu problema.</h2>
     <div class="sobre-grid">
       <div class="sobre-card">
-        <div class="sobre-avatar">C</div>
+        <img class="sobre-foto" src="/img/caio.jpg" alt="Caio, fundador da CH Automações" width="540" height="720" loading="lazy">
         <p class="sobre-name">Caio Lima</p>
         <p class="sobre-role">Fundador · CH Automações · Brasília, DF</p>
         <p class="sobre-text">Comecei a CH Automações porque via donos de pequenos negócios em Brasília perdendo cliente por não conseguir responder rápido. Não por falta de qualidade, mas por falta de ferramenta certa.<br><br>Construí o CH Intelligence e a Thays I.A para resolver exatamente isso: organizar o negócio, automatizar o atendimento e dar aos pequenos empreendedores as mesmas ferramentas que as grandes empresas têm, sem o preço das grandes empresas.</p>
