@@ -219,6 +219,7 @@ Siga a CH no Instagram: @chautomacoes
 ## Semana de 14/12/2026
 
 ### Qua 16/12 20h · carrossel_cpf_cnpj_video.mp4 (carrossel "Do CPF ao CNPJ" do Instagram de 16/12 em vídeo vertical; a Thays aparece na capa: marcar IA)
+(Lembrete enviado ao Caio com atraso, em 17/12 de manhã.)
 TikTok:
 IA no atendimento é só para empresa grande? Não é.
 
