@@ -1,5 +1,5 @@
 // Teste A v3 · Tipografia no beat (CH Automações). Pure function of time: window.seek(t) paints frame t.
-// 100 bpm grid, 54 story beats, S2 cut, plus reading holds = 59.1 beats (35.46 s). Every message is held long enough to read (2 s or more for the key lines).
+// 100 bpm grid, 54 story beats, S2 cut, plus reading holds = 63.2 beats (37.92 s). Every message is held long enough to read (2 s or more for the key lines).
 import * as M from './lib/motion.js';
 
 const { W, H, E, prog, lerp, clamp, springU, SPRING, wobble, shake, font, layout, glyph, text, fill, rrect, zoomAbout } = M;
@@ -12,7 +12,8 @@ const Y_NOTE = 1452;
 const HITS = [
   [0, '22:47 slam', 'impact'],
   [0, 'nova mensagem', 'blip', { pitch: 'E6' }],
-  [1.5, 'e você já fechou', 'type', { len: 0.5, n: 6 }],
+  [0.3, 'vibra', 'thud', { pitch: 70, to: 50 }],
+  [0.6, 'e você já fechou', 'type', { len: 0.5, n: 6 }],
   [5, 'OI,', 'pop', { pitch: 'A5' }],
   [5.5, 'TEM', 'pop', { pitch: 'C6' }],
   [5.75, 'HORÁRIO', 'pop', { pitch: 'D6' }],
@@ -39,7 +40,7 @@ const HITS = [
   [49.4, 'logo', 'bell', { pitch: 'E6' }],
 ];
 // S2 is cut (it repeated the notification); every key line gets a reading hold
-const HOLDS = [[4.5, 1.0], [5, -4], [19, 1.5], [25.5, 0.8], [30.5, 1.5], [33.6, 3.3], [37.5, 1.4], [48, -1], [50.5, 0.6]];
+const HOLDS = [[4.5, 1.0], [5, -4], [19, 1.5], [25.5, 1.6], [30.5, 1.5], [33.6, 3.3], [37.5, 1.4], [41.2, 1.0], [48, 0.3], [50.5, 1.6]];
 
 // ---------------------------------------------------------------- reading holds: real beats -> story beats
 // [storyBeat, extraBeats]: at storyBeat the picture holds still for extraBeats (text stays up to be read);
@@ -100,18 +101,20 @@ function s1(ctx, u) {
   const f = font(size, 900, D);
   const L = layout(ctx, '22:47', f, -0.04 * size);
   L.glyphs.forEach((g, j) => {
-    const k = springU(u, -0.7 + j * 0.05, SPRING.snappy);
+    const k = springU(u, -0.15 + j * 0.05, SPRING.snappy);
     glyph(ctx, g.ch, X0 + g.cx, 1000 - (1 - k) * 900, f, j < 3 ? C.branco : C.ciano, 1, lerp(1.3, 1, k));
   });
   ctx.restore();
   // the notification is already there on frame 0
   const p = springU(u, -0.45, SPRING.bouncy);
+  ctx.save(); shake(ctx, u, 0.3, 10, 5, 0.1);
   const y = lerp(200, 400, p), h = 160;
   rrect(ctx, X0, y, XW, h, 40); ctx.fillStyle = '#1c1433'; ctx.fill();
-  ctx.beginPath(); ctx.arc(X0 + 70, y + h / 2, 34, 0, M.TAU); ctx.fillStyle = C.ciano; ctx.fill();
-  text(ctx, 'Nova mensagem', X0 + 130, y + 68, font(46, 700, UI), C.branco);
+  ctx.beginPath(); ctx.arc(X0 + 70, y + h / 2, 34, 0, M.TAU); ctx.fillStyle = '#25d366'; ctx.fill();
+  text(ctx, 'WhatsApp · Nova mensagem', X0 + 130, y + 68, font(46, 700, UI), C.branco);
   text(ctx, 'Oi, tem horário amanhã?', X0 + 130, y + 124, font(42, 500, UI), '#d9d0f7');
-  line(ctx, 'E você já fechou.', X0, 1250, 92, C.branco, u, 1.5);
+  ctx.restore();
+  line(ctx, 'E você já fechou.', X0, 1250, 92, C.branco, u, 0.6);
   note(ctx, 'Mensagem ilustrativa.');
 }
 
@@ -135,7 +138,7 @@ function s3(ctx, u) {
   text(ctx, 'Oi, tem horário amanhã?', X0 + 56, 478, font(64, 700, UI), C.tinta);
   const v = springU(u, 9.15, SPRING.snappy);
   ctx.globalAlpha = clamp(v);
-  text(ctx, 'Enviada às 22:47', X0 + 10, 640, font(56, 600, UI), '#6b5f8a');
+  text(ctx, 'Recebida às 22:47 · não lida', X0 + 10, 640, font(56, 600, UI), '#6b5f8a');
   ctx.globalAlpha = 1;
   if (u >= 10.4) { const size = fitLines(ctx, ['…e nada.'], 780, 240); line(ctx, '…e nada.', X0, 1100, size, C.tinta, u, 10.5); }
   ctx.restore();
