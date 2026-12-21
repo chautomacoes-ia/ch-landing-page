@@ -93,3 +93,4 @@ A partir de 25/11/2026 (pedido do Caio) os stories não usam mais “Mande PALAV
 | 25/12 | 18h | 2026-12/stories_2026-12-21/sex2.jpg | Indique e Ganhe | Amigo secreto já foi: indique um amigo de verdade + regras | aguarda ok do Caio · Encaminhe este story para essa pessoa |
 | 26/12 | 11h | 2026-12/stories_2026-12-21/sab1.jpg | Sites | Seu negócio, com um site só dele | aguarda ok do Caio · Peça o seu orçamento · link na bio |
 | 27/12 | 18h | 2026-12/stories_2026-12-21/dom1.jpg | Dica de domingo | Faxina de fim de ano no WhatsApp Business | aguarda ok do Caio · Qual item você faz primeiro? Responda aqui |
+| 21/12 | 18h (logo após a enquete) | 2026-12/stories_2026-12-21/seg3.jpg | Sua vez (extra, pedido do Caio) | Já usou IA no seu negócio? Conte para a gente como foi | caixinha de perguntas manual (Caio) |
