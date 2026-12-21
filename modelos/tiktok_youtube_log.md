@@ -297,3 +297,85 @@ A Thays é uma personagem virtual criada com IA.
 Siga a CH no Instagram: @chautomacoes
 
 #Shorts #inteligenciaartificial #whatsapp #automacao
+
+## Semana de 21/12/2026
+(Revisão: 5 rodadas; na última, V2 TikTok nota 10 e os demais 8 ou 9, com as correções aplicadas depois. Postagem manual pelo Caio.)
+
+### Ter 22/12 20h · reels_thays_fora_do_horario.mp4 (o mesmo reels do Instagram das 18h; a Thays fala no vídeo: marcar IA)
+TikTok:
+Segunda tem horário? A pergunta chega às 20h15 de um sábado. Se ninguém responde, o cliente chama o concorrente.
+
+Mensagem no WhatsApp fora do expediente não precisa esperar até segunda. A Thays, atendente de IA da CH, responde na hora, tira dúvidas e marca o horário, enquanto a sua equipe descansa.
+
+Deixe a Thays de plantão nos seus fins de semana: link no perfil.
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#atendimento #whatsapp #inteligenciaartificial #agendamento #brasilia
+
+YouTube (Short):
+Título: Atendimento automático no WhatsApp fora do horário comercial
+Descrição:
+Sábado, 20h15: um cliente pergunta se você tem horário na segunda, e o negócio está fechado. A Thays, atendente de IA da CH Automações, responde na hora, tira dúvidas e marca o horário enquanto a equipe descansa.
+
+Teste a Thays grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #atendimento #whatsapp #inteligenciaartificial
+
+### Qua 23/12 20h · reels_thays_o_sistema.mp4 (o mesmo reels do Instagram das 18h; a Thays fala no vídeo: marcar IA)
+TikTok:
+Agenda no caderno, dinheiro na planilha e o resto na memória. Uma hora alguma coisa escapa.
+
+O CH Intelligence, sistema de gestão da CH Automações, junta clientes, histórico, agenda e financeiro, com módulos para barbearia, clínica, advocacia, imobiliária e outros negócios.
+
+Comece com 15 dias grátis: link no perfil.
+
+A Thays, que apresenta o vídeo, é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#gestao #crm #organizacao #empreendedorismo #brasilia
+
+YouTube (Short):
+Título: CRM para pequenos negócios: troque o caderno e a planilha
+Descrição:
+Quanto entrou e quanto saiu este mês? Quem controla tudo no caderno e na planilha nem sempre sabe responder. No vídeo, a Thays apresenta o CH Intelligence, sistema de gestão da CH Automações. Ele junta clientes, histórico, agenda e financeiro, com módulos para barbearia, clínica, advocacia, imobiliária e outros negócios.
+
+Quer o seu negócio inteiro num lugar só? Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #gestao #crm #empreendedorismo
+
+### Sáb 26/12 19h · thays_oficina_freio.mp4 (Instagram em 19/11; conversa ilustrativa de oficina, nicho sem módulo no sistema: só o atendimento da Thays; a Thays não aparece em imagem)
+TikTok:
+Mecânico embaixo do carro, cliente esperando resposta no WhatsApp. 🔧
+
+A Thays, atendente de IA da CH Automações, entende o problema, pergunta o modelo e o ano do carro, sugere a avaliação, passa o valor só quando o cliente pergunta e deixa o horário marcado.
+
+Coloque a Thays no WhatsApp da sua oficina: link no perfil.
+
+Conversa ilustrativa. Nomes e valores de exemplo.
+
+Siga a CH no Instagram: @chautomacoes
+
+#oficinamecanica #autocenter #whatsapp #atendimento #brasilia
+
+YouTube (Short):
+Título: Barulho no freio? Oficina mecânica marca a avaliação pelo WhatsApp
+Descrição:
+O mecânico está embaixo do carro e o cliente manda mensagem no WhatsApp. Nesta conversa ilustrativa, a Thays, atendente de IA da CH Automações, entende o problema, pergunta o modelo e o ano do carro, sugere a avaliação, passa o valor quando o cliente pergunta e deixa o horário marcado. Nomes e valores de exemplo.
+
+Quer esse atendimento na sua oficina? Link do canal ou chautomacoes.com.br
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #oficinamecanica #whatsapp #atendimento

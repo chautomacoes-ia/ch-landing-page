@@ -81,3 +81,15 @@ A partir de 25/11/2026 (pedido do Caio) os stories não usam mais “Mande PALAV
 | 18/12 | 18h | 2026-12/stories_2026-12-14/sex2.jpg | Oferta | Comece 2027 do tamanho do seu negócio (só sistema, só Thays ou os dois) + demonstração | Demonstração grátis · link na bio |
 | 19/12 | 11h | 2026-12/stories_2026-12-14/sab1.jpg | CH Intelligence | Seu negócio é você? CRM Solo (e o que entra no Solo Pro) | Quer ver o sistema por dentro? Manda um oi aqui |
 | 20/12 | 18h | 2026-12/stories_2026-12-14/dom1.jpg | Dica de domingo | Antes do fim do ano, fale com quem não voltou (mensagem pessoal, ação manual) | Salve este story para fazer hoje |
+| 21/12 | 10h | 2026-12/stories_2026-12-21/seg1.jpg | Bastidores | De janeiro a 2027, em três linhas (linha do tempo da CH) | NÃO PUBLICADO sem ok do Caio (5 rodadas, sem nota 10) · Em 2027, o que você quer ver mais por aqui? Responda este story |
+| 21/12 | 18h | 2026-12/stories_2026-12-21/seg2.jpg | Sua vez | Você já usa IA no seu negócio? (Uso com frequência / Só testei / Ainda não / Não sei se já usei) | enquete manual (Caio) |
+| 22/12 | 10h | 2026-12/stories_2026-12-21/ter1.jpg | Dica rápida | Boas festas por lista de transmissão, sem criar grupo | aguarda ok do Caio · Já mandou as suas? Conte como fez |
+| 22/12 | 18h05 | 2026-12/stories_2026-12-21/ter2.jpg | Mito ou verdade | “Quem chama no WhatsApp já decidiu comprar” (mito) | aguarda ok do Caio · O que o seu cliente pergunta antes de decidir? Responda este story |
+| 23/12 | 10h | 2026-12/stories_2026-12-21/qua1.jpg | Antes e depois | “Vocês atendem pelo meu convênio?” | Teste na sua clínica · link na bio (nota 10, automático) |
+| 23/12 | 18h05 | 2026-12/stories_2026-12-21/qua2.jpg | Por dentro do sistema | Avaliação física no módulo de academia | aguarda ok do Caio · Qual é a sua modalidade? Conte para a gente |
+| 24/12 | 11h | 2026-12/stories_2026-12-21/qui1.jpg | Faz a conta | 1 em 180 conversas: você acharia a cliente de março? (exemplo) | aguarda ok do Caio · Onde você procuraria? Responda aqui |
+| 24/12 | 18h | 2026-12/stories_2026-12-21/qui2.jpg | Pergunta (Natal) | Antes da ceia, um brinde ao seu 2026 (foto de Natal da Thays) | aguarda ok do Caio · Responda com a sua conquista |
+| 25/12 | 10h | 2026-12/stories_2026-12-21/sex1.jpg | Atendimento na prática | Conversa ilustrativa confeitaria, bolo de Ano Novo (só Thays) | Quer testar a Thays com as perguntas da sua clientela? O site está na bio (nota 10, automático) |
+| 25/12 | 18h | 2026-12/stories_2026-12-21/sex2.jpg | Indique e Ganhe | Amigo secreto já foi: indique um amigo de verdade + regras | aguarda ok do Caio · Encaminhe este story para essa pessoa |
+| 26/12 | 11h | 2026-12/stories_2026-12-21/sab1.jpg | Sites | Seu negócio, com um site só dele | aguarda ok do Caio · Peça o seu orçamento · link na bio |
+| 27/12 | 18h | 2026-12/stories_2026-12-21/dom1.jpg | Dica de domingo | Faxina de fim de ano no WhatsApp Business | aguarda ok do Caio · Qual item você faz primeiro? Responda aqui |
