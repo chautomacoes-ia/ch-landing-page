@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Semana 21 a 27/12/2026: visual novo "virada de ano" (barra ciano lateral, anel de luz, data no topo, números grandes, rodapé com @) -->
+<style>
+  :root { --bg:#05010f; --roxo:#7c3aed; --roxo2:#9d4edd; --ciano:#00d4ff; --fg:#ffffff; --mut:#c3b8e3; --linha:#2f2057; --verde:#34d399; --verm:#ff7a93; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1920px; background: var(--bg); font-family: 'Inter', 'Noto Color Emoji', sans-serif; color: var(--fg); overflow: hidden; }
+  .story { position: relative; width: 1080px; height: 1920px; padding: 250px 96px 360px 118px; display: flex; flex-direction: column; gap: 40px; overflow: hidden;
+    background: linear-gradient(180deg, #070214 0%, #05010f 55%, #0a0420 100%); }
+  .anel { position: absolute; width: 1300px; height: 1300px; right: -620px; bottom: -420px; border-radius: 50%;
+    background: radial-gradient(circle, transparent 52%, rgba(0,212,255,.30) 58%, rgba(124,58,237,.35) 64%, transparent 72%); filter: blur(8px); }
+  .anel2 { position: absolute; width: 900px; height: 900px; left: -520px; top: -380px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(124,58,237,.38), transparent 65%); }
+  .barra { position: absolute; left: 0; top: 250px; width: 14px; height: 1350px; background: linear-gradient(180deg, var(--ciano), var(--roxo) 70%, transparent); border-radius: 0 10px 10px 0; }
+  .top { position: relative; display: flex; justify-content: space-between; align-items: flex-start; }
+  .tag { display: flex; flex-direction: column; gap: 10px; }
+  .tag .serie { font-family: 'Poppins'; font-weight: 700; font-size: 30px; letter-spacing: 4px; text-transform: uppercase; color: var(--ciano); }
+  .tag .dia { font-family: 'Poppins'; font-weight: 500; font-size: 28px; color: var(--mut); letter-spacing: 1px; }
+  .logo { width: 84px; height: 84px; border-radius: 24px; display: grid; place-items: center; background: linear-gradient(140deg, var(--roxo), #2a0b5e); box-shadow: 0 0 0 2px rgba(0,212,255,.6), 0 0 40px rgba(0,212,255,.25); font-family: 'Poppins'; font-weight: 800; font-size: 34px; color: var(--ciano); }
+  .meio { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 34px; }
+  h1 { font-family: 'Poppins'; font-weight: 800; font-size: 92px; line-height: 1.02; letter-spacing: -2px; }
+  h2 { font-family: 'Poppins'; font-weight: 800; font-size: 74px; line-height: 1.08; letter-spacing: -1.5px; }
+  h1 em, h2 em { font-style: normal; color: var(--ciano); }
+  .sub { font-size: 40px; line-height: 1.42; color: var(--mut); }
+  .sub b { color: var(--fg); font-weight: 600; }
+  .itens { display: flex; flex-direction: column; gap: 26px; }
+  .item { display: grid; grid-template-columns: 110px 1fr; align-items: baseline; padding: 6px 0 26px; border-bottom: 2px solid var(--linha); }
+  .item:last-child { border-bottom: 0; padding-bottom: 0; }
+  .item .n { font-family: 'Poppins'; font-weight: 800; font-size: 64px; line-height: 1; color: transparent; -webkit-text-stroke: 2px var(--ciano); }
+  .item .t { font-size: 40px; line-height: 1.35; }
+  .item .t b { font-family: 'Poppins'; font-weight: 700; display: block; font-size: 42px; margin-bottom: 4px; }
+  .item .t span { color: var(--mut); }
+  .vidro { background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 2px solid rgba(255,255,255,.10); border-left: 8px solid var(--ciano); border-radius: 28px; padding: 36px 40px; display: flex; flex-direction: column; gap: 18px; }
+  .vidro.roxo { border-left-color: var(--roxo2); }
+  .vidro .rot { font-family: 'Poppins'; font-weight: 700; font-size: 30px; letter-spacing: 3px; text-transform: uppercase; color: var(--ciano); }
+  .vidro.roxo .rot { color: #c9a7ff; }
+  .vidro p { font-size: 40px; line-height: 1.4; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .lado { border-radius: 28px; padding: 32px 30px; display: flex; flex-direction: column; gap: 16px; font-size: 36px; line-height: 1.35; }
+  .lado .rot { font-family: 'Poppins'; font-weight: 800; font-size: 30px; letter-spacing: 3px; text-transform: uppercase; }
+  .antes { background: rgba(255,122,147,.07); border: 2px solid rgba(255,122,147,.35); }
+  .antes .rot { color: var(--verm); }
+  .agora { background: rgba(0,212,255,.08); border: 2px solid rgba(0,212,255,.5); }
+  .agora .rot { color: var(--ciano); }
+  .chamada { align-self: flex-start; display: flex; align-items: center; gap: 18px; padding: 28px 44px; border-radius: 22px; background: var(--fg); color: #12062b; font-family: 'Poppins'; font-weight: 700; font-size: 38px; }
+  .chamada i { font-style: normal; color: var(--roxo); font-size: 40px; }
+  .nota { font-size: 29px; color: #9a8fc0; line-height: 1.4; }
+  .conta { display: flex; flex-direction: column; gap: 10px; }
+  .conta .l { display: flex; justify-content: space-between; align-items: baseline; font-size: 40px; padding: 16px 0; border-bottom: 2px solid var(--linha); }
+  .conta .l b { font-family: 'Poppins'; font-weight: 700; font-size: 46px; }
+  .conta .r { display: flex; justify-content: space-between; align-items: baseline; padding-top: 18px; }
+  .conta .r span { font-size: 36px; color: var(--mut); }
+  .conta .r b { font-family: 'Poppins'; font-weight: 800; font-size: 120px; line-height: 1; color: var(--ciano); letter-spacing: -3px; }
+  .rodape { position: absolute; left: 118px; right: 96px; top: 1568px; display: flex; justify-content: space-between; font-size: 26px; color: #8f84b5; font-family: 'Poppins'; font-weight: 500; }
+  /* conversa */
+  .zap { display: flex; flex-direction: column; gap: 18px; background: #0b141a; border-radius: 34px; padding: 34px 30px; border: 2px solid #1f2c34; }
+  .zap .cab { display: flex; align-items: center; gap: 20px; padding-bottom: 20px; border-bottom: 2px solid #1f2c34; font-size: 36px; font-weight: 600; }
+  .zap .cab .av { width: 70px; height: 70px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(140deg, #f5b86b, #c2702a); font-weight: 800; }
+  .zap .cab small { display: block; font-size: 26px; color: #8696a0; font-weight: 400; }
+  .b { max-width: 88%; padding: 20px 28px 14px; border-radius: 28px; font-size: 35px; line-height: 1.36; }
+  .b small { display: block; text-align: right; font-size: 25px; opacity: .6; margin-top: 4px; }
+  .bc { align-self: flex-end; background: #005c4b; border-top-right-radius: 8px; }
+  .bt { align-self: flex-start; background: #202c33; border-top-left-radius: 8px; }
+  /* tela do sistema */
+  .tela { background: #0e0920; border: 2px solid var(--linha); border-radius: 30px; padding: 30px 32px; display: flex; flex-direction: column; gap: 16px; }
+  .tela .cab { display: flex; justify-content: space-between; align-items: center; font-family: 'Poppins'; font-weight: 700; font-size: 32px; color: var(--mut); padding-bottom: 12px; border-bottom: 2px solid var(--linha); }
+  .turma { display: grid; grid-template-columns: 130px 1fr 120px; align-items: center; gap: 22px; font-size: 36px; }
+  .turma b { font-family: 'Poppins'; font-weight: 700; }
+  .bar { height: 26px; border-radius: 13px; background: rgba(255,255,255,.08); overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: 13px; background: linear-gradient(90deg, var(--roxo2), var(--ciano)); }
+  .turma .v { text-align: right; color: var(--mut); font-size: 32px; }
+  .pres { display: flex; gap: 14px; flex-wrap: wrap; font-size: 30px; }
+  .pres span { padding: 10px 18px; border-radius: 14px; background: rgba(52,211,153,.12); color: var(--verde); }
+  .pres span.f { background: rgba(255,122,147,.12); color: var(--verm); }
+  /* foto */
+  .foto { position: absolute; right: 0; top: 0; width: 1080px; height: 1920px; background-size: cover; background-position: 70% 0%; }
+  .foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,1,15,.0) 0%, rgba(5,1,15,.0) 38%, rgba(5,1,15,.85) 55%, #05010f 66%); }
+
+  .anel { opacity: .55; bottom: -720px; }
+  .linhat { position: relative; display: flex; flex-direction: column; gap: 34px; padding-left: 54px; }
+  .linhat::before { content: ''; position: absolute; left: 14px; top: 18px; bottom: 18px; width: 4px; background: linear-gradient(180deg, var(--ciano), var(--roxo2)); border-radius: 2px; }
+  .marco { position: relative; display: flex; flex-direction: column; gap: 6px; }
+  .marco::before { content: ''; position: absolute; left: -54px; top: 10px; width: 32px; height: 32px; border-radius: 50%; background: var(--bg); border: 5px solid var(--ciano); }
+  .marco.ult::before { background: var(--ciano); box-shadow: 0 0 30px rgba(0,212,255,.8); }
+  .marco .q { font-family: 'Poppins'; font-weight: 700; font-size: 30px; letter-spacing: 3px; text-transform: uppercase; color: var(--ciano); }
+  .marco .o { font-size: 42px; line-height: 1.3; }
+  .carimbo { align-self: flex-start; font-family: 'Poppins'; font-weight: 800; font-size: 64px; letter-spacing: 8px; color: var(--verm); border: 6px solid var(--verm); border-radius: 18px; padding: 6px 30px; transform: rotate(-6deg); }
+  .check { display: flex; flex-direction: column; gap: 22px; }
+  .check div { display: flex; gap: 26px; align-items: flex-start; font-size: 40px; line-height: 1.35; padding: 26px 30px; border-radius: 24px; background: rgba(255,255,255,.05); border: 2px dashed rgba(0,212,255,.35); }
+  .check div::before { content: ''; flex: none; width: 46px; height: 46px; margin-top: 2px; border-radius: 12px; border: 4px solid var(--ciano); }
+  .mais { display: flex; flex-direction: column; gap: 22px; }
+  .mais div { display: grid; grid-template-columns: 70px 1fr; align-items: baseline; font-size: 38px; line-height: 1.35; color: var(--mut); }
+  .mais div i { font-style: normal; font-family: 'Poppins'; font-weight: 800; font-size: 56px; color: var(--ciano); line-height: 1; }
+  .mais div b { display: block; color: var(--fg); font-family: 'Poppins'; font-weight: 700; font-size: 46px; }
+  .fotonatal { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #05010f url('thays_natal.jpg') center top / 1080px auto no-repeat; }
+  .fotonatal::after { content: ''; position: absolute; inset: 0; background: radial-gradient(700px 420px at 0% 0%, rgba(5,1,15,.85), transparent 70%), linear-gradient(180deg, rgba(5,1,15,.55) 0%, rgba(5,1,15,0) 20%, rgba(5,1,15,0) 45%, rgba(5,1,15,.92) 62%, #05010f 74%); }
+  .topo2 { position: relative; display: flex; align-items: center; gap: 24px; }
+  .topo2 .tag { background: rgba(5,1,15,.72); padding: 10px 18px; border-radius: 14px; }
+</style></head>
+<body>
+<div id="raiz"></div>
+<script>
+const id = new URLSearchParams(location.search).get('id') || 'seg1';
+const topo = (serie, dia) => `<div class="top"><div class="tag"><div class="serie">${serie}</div><div class="dia">${dia}</div></div><div class="logo">CH</div></div>`;
+const pe = (dir) => `<div class="rodape"><span>@chautomacoes</span><span>${dir || ''}</span></div>`;
+const S = {
+  // SEGUNDA 21/12
+  seg1: `${topo('Bastidores', 'Segunda · 21/12')}<div class="meio">
+    <h1>De janeiro a 2027, <em>em três linhas.</em></h1>
+    <div class="linhat">
+      <div class="marco"><div class="q">Janeiro</div><div class="o">Nasce a CH, em Brasília</div></div>
+      <div class="marco"><div class="q">Hoje</div><div class="o">A Thays pronta para atender e marcar na agenda; o sistema com módulos da clínica ao corretor de seguros</div></div>
+      <div class="marco ult"><div class="q">2027</div><div class="o">Levar o automático a qualquer negócio</div></div>
+    </div>
+    <p class="sub">A automação já é o presente, <b>do autônomo no CPF à grande empresa.</b></p>
+    <p class="sub"><b>Em 2027, o que você quer ver mais por aqui: a Thays, o sistema ou os bastidores? Responda este story.</b></p></div>${pe('Caio · fundador')}`,
+  seg2: `${topo('Sua vez', 'Segunda · 21/12')}<div class="meio" style="justify-content:flex-start;padding-top:90px">
+    <h2>Você já usa IA <em>no seu negócio?</em></h2>
+    <p class="sub">Vote na enquete aqui embaixo.</p>
+    <div style="height:560px"></div></div>`,
+  // TERÇA 22/12
+  ter1: `${topo('Dica rápida', 'Terça · 22/12')}<div class="meio">
+    <h2>Boas festas para a sua lista de clientes, <em>sem criar grupo.</em></h2>
+    <p class="sub">Use uma <b>lista de transmissão</b> do WhatsApp:</p>
+    <div class="itens">
+      <div class="item"><div class="n">01</div><div class="t">Crie uma nova lista de transmissão (não confunda com “Listas”, que só organizam as conversas)</div></div>
+      <div class="item"><div class="n">02</div><div class="t">Escolha os clientes que vão receber</div></div>
+      <div class="item"><div class="n">03</div><div class="t">Escreva e envie: cada um recebe no privado, sem ver os outros</div></div>
+    </div>
+    <p class="nota">Só chega para quem salvou o seu número. No WhatsApp Business, a transmissão pode ter limite e cobrança: confira no app antes de enviar.</p>
+    <p class="sub"><b>Já mandou as suas? Conte como fez.</b></p></div>${pe()}`,
+  ter2: `${topo('Mito ou verdade', 'Terça · 22/12')}<div class="meio">
+    <h1>“Quem chama no WhatsApp <em>já decidiu comprar.</em>”</h1>
+    <div class="carimbo">MITO</div>
+    <div class="vidro roxo"><div class="rot">Por quê</div>
+      <p>Muita gente ainda está comparando: pergunta horário, como funciona, se é para ela.</p>
+      <p>A Thays responde a essas dúvidas com o que você cadastrou <b>e avisa você quando o cliente está pronto para fechar.</b></p></div>
+    <p class="sub"><b>O que o seu cliente pergunta antes de decidir? Responda este story.</b></p></div>${pe()}`,
+  // QUARTA 23/12
+  qua1: `${topo('Antes e depois', 'Quarta · 23/12')}<div class="meio">
+    <h2>“Vocês atendem <em>pelo meu convênio?</em>”</h2>
+    <div class="duas">
+      <div class="lado antes"><div class="rot">Antes</div>A pergunta espera você sair do atendimento.<br><br>A resposta sai horas depois.</div>
+      <div class="lado agora"><div class="rot">Com a Thays</div>Responde na hora com os convênios que você cadastrou.<br><br>E já mostra os horários livres.</div>
+    </div>
+    <p class="sub">Enquanto você atende, <b>a dúvida do próximo paciente não fica esperando.</b></p>
+    <div class="chamada"><i>→</i>Teste na sua clínica · link na bio</div>
+    <p class="nota">Situação ilustrativa.</p></div>${pe()}`,
+  qua2: `${topo('Por dentro do sistema', 'Quarta · 23/12')}<div class="meio" style="gap:30px">
+    <h2>A evolução do aluno, <em>avaliação por avaliação.</em></h2>
+    <div class="tela"><div class="cab"><span>Avaliação física · Ana</span><span style="color:var(--ciano)">set → dez</span></div>
+      <div class="turma" style="grid-template-columns:1fr 150px 150px"><b style="color:var(--mut);font-weight:600">Medida</b><span class="v" style="text-align:right">10/09</span><span class="v" style="text-align:right;color:var(--ciano)">10/12</span></div>
+      <div class="turma" style="grid-template-columns:1fr 150px 150px"><b>Peso</b><span class="v" style="text-align:right">68 kg</span><b style="text-align:right">65 kg</b></div>
+      <div class="turma" style="grid-template-columns:1fr 150px 150px"><b>Cintura</b><span class="v" style="text-align:right">82 cm</span><b style="text-align:right">78 cm</b></div>
+      <div class="turma" style="grid-template-columns:1fr 150px 150px"><b>Quadril</b><span class="v" style="text-align:right">98 cm</span><b style="text-align:right">95 cm</b></div></div>
+    <p class="sub">No módulo de academia do CH Intelligence: <b>avaliações físicas e lista de presença.</b></p>
+    <p class="sub"><b>Qual é a sua modalidade: funcional, pilates ou personal? Conte para a gente.</b></p>
+    <p class="nota">Tela ilustrativa. Nomes e valores de exemplo. Módulo por nicho no plano Solo Pro.</p></div>${pe()}`,
+  // QUINTA 24/12
+  qui1: `${topo('Faz a conta', 'Quinta · 24/12')}<div class="meio" style="gap:24px">
+    <h2 style="font-size:66px">15 clientes novos por mês. <em>Em dezembro, você acharia o que a cliente de março pediu?</em></h2>
+    <div class="vidro" style="align-items:center;gap:8px"><div style="font-family:Poppins;font-weight:800;font-size:150px;letter-spacing:-3px;line-height:1.05"><span style="color:var(--ciano)">1</span> em 180</div>
+      <div style="font-size:32px;color:var(--mut);text-align:center">15 clientes novos por mês × 12 meses = 180 conversas</div></div>
+    <p class="sub">Com a Thays, toda conversa fica registrada no CRM: <b>quem chamou, o que perguntou e em que ponto parou.</b></p>
+    <p class="sub"><b>Onde você procuraria: no celular, no caderno ou na memória? Responda aqui.</b></p>
+    <p class="nota">Números de exemplo.</p></div>${pe()}`,
+  qui2: `<div class="fotonatal"></div><div class="topo2"><div class="logo">CH</div><div class="tag"><div class="serie">Feliz Natal</div><div class="dia">Quinta · 24/12</div></div></div><div class="meio" style="justify-content:flex-end;gap:28px">
+    <h1 style="font-size:84px">Antes da ceia, um brinde <em>ao seu 2026.</em></h1>
+    <p class="sub" style="color:#e6defa"><b>Qual foi a melhor conquista do seu negócio este ano?</b></p>
+    <div class="chamada"><i>→</i>Responda com a sua conquista</div>
+    <p class="nota">Thays: personagem virtual criada com IA.</p></div>`,
+  // SEXTA 25/12
+  sex1: `${topo('Atendimento na prática', 'Sexta · 25/12')}<div class="meio" style="gap:20px;padding-top:0">
+    <div class="zap" style="gap:14px;padding:28px 26px"><div class="cab"><div class="av">L</div><div>Doces da Lu Confeitaria<small>online</small></div></div>
+      <div class="b bc">Oi! Vocês fazem bolo para o Ano Novo?<small>10:20</small></div>
+      <div class="b bt">Oi! Fazemos, sim. 😊 As encomendas para o dia 31 vão até o dia 29. Para quantas pessoas seria?<small>10:20</small></div>
+      <div class="b bc">Umas 15. Quanto fica?<small>10:21</small></div>
+      <div class="b bt">O bolo de 15 fatias sai por R$ 120. Posso chamar a Lu para confirmar a sua encomenda?<small>10:21</small></div></div>
+    <p class="sub" style="font-size:34px"><b>Quer testar a Thays com as perguntas da sua clientela? O site está na bio.</b></p>
+    <p class="nota">Quem responde é a Thays, atendente de IA da CH. Conversa ilustrativa. Nomes e valores de exemplo.</p></div>${pe()}`,
+  sex2: `${topo('Indique e Ganhe', 'Sexta · 25/12')}<div class="meio">
+    <h2>Amigo secreto já foi. <em>Agora indique um amigo de verdade.</em></h2>
+    <p class="sub">Indique a CH para quem vive prometendo organizar o WhatsApp. Se a pessoa contratar, você recebe no Pix:</p>
+    <div class="mais">
+      <div><i>•</i><span><b>R$ 50</b>se contratar só o sistema (CRM Solo ou CRM Solo Pro)</span></div>
+      <div style="padding-left:70px;font-family:Poppins;font-weight:700;color:var(--ciano);font-size:32px">ou</div>
+      <div><i>•</i><span><b>10% da implantação</b>se contratar a Thays ou um combo</span></div>
+    </div>
+    <p class="nota">Pagamento em até 3 dias úteis depois que o indicado pagar a implantação. Quando ela chamar a CH, é só dizer que foi indicação sua.</p>
+    <div class="chamada" style="font-size:34px"><i>→</i>Encaminhe este story para essa pessoa</div></div>${pe()}`,
+  // SÁBADO 26/12
+  sab1: `${topo('Sites', 'Sábado · 26/12')}<div class="meio">
+    <h1>Seu negócio, com <em>um site só dele.</em></h1>
+    <div class="vidro"><div class="rot">Um link que trabalha por você</div>
+      <p>Tudo o que o cliente quer saber, num link que você manda em qualquer conversa, põe na bio e no Google.</p></div>
+    <p class="sub">Personal trainer, escritório ou loja de bairro: <b>a CH faz o site de cada um.</b></p>
+    <div class="chamada"><i>→</i>Peça o seu orçamento · link na bio</div></div>${pe()}`,
+  // DOMINGO 27/12
+  dom1: `${topo('Dica de domingo', 'Domingo · 27/12')}<div class="meio">
+    <h1>Faxina de fim de ano <em>no WhatsApp Business.</em></h1>
+    <div class="check">
+      <div>Arquive as conversas resolvidas e desligue “Manter conversas arquivadas”</div>
+      <div>Libere espaço em Configurações › Armazenamento e dados</div>
+      <div>Atualize a mensagem de saudação para o novo ano</div>
+    </div>
+    <p class="sub"><b>Qual item você faz primeiro? Responda aqui.</b></p></div>${pe()}`,
+};
+document.getElementById('raiz').innerHTML = `<section class="story"><div class="anel2"></div><div class="anel"></div><div class="barra"></div>${S[id]}</section>`;
+</script>
+</body></html>
