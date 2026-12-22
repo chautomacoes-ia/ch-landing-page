@@ -5,7 +5,7 @@ Sábado, 20h15. A barbearia fechou, mas o celular em cima do balcão continua ac
 
 Se a resposta só sair na segunda, o cliente já pode ter marcado em outro lugar. A Thays, atendente de IA da CH, responde na hora, tira as dúvidas com o que você cadastrou e marca o horário. Você descansa de verdade.
 
-Que horas chega a última mensagem de cliente no seu celular? Conte aqui.
+A que horas chega a última mensagem de cliente no seu celular? Conte aqui.
 
 Teste grátis por 15 dias: link na bio.
 
