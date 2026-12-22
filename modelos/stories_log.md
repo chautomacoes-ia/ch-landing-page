@@ -98,5 +98,5 @@ A partir de 25/11/2026 (pedido do Caio) os stories não usam mais “Mande PALAV
 ## 22/12/2026: peças refeitas e aprovadas pelo Caio (substituem as artes de 21/12)
 Regra de criação: uma ideia e um objeto por peça, sem repetir o molde "fundo preto, título à esquerda, Thays à direita".
 - ter 18h05 "Quanto custa? É um talvez" · qua 10h senha A47 · qua 18h05 fita métrica, 4 cm · qui 11h 180 conversas, ache a cliente de março · qui 18h quem pegar o celular lava a louça · sex 10h 25/12 9h40 (Doces da Lu) · sex 18h amigo secreto, Indique e Ganhe · sáb 11h neon aberto 24 horas · dom 18h mande "oi" para o seu negócio, 04:37
-- Feed: Natal "a melhor notificação é a campainha" (24/12 10h). Ano Novo com o Caio de meio corpo aguarda o ok dele; a versão antiga segue na fila.
+- Feed: Natal "a melhor notificação é a campainha" (24/12 10h). Ano Novo com o Caio de meio corpo (31/12 10h, ok dele em 22/12).
 - Arquivos: 2026-12/nivel2/. Legendas: modelos/legendas_nivel2_2026-12-22.md
