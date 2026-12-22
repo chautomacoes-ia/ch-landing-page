@@ -46,17 +46,19 @@ Caio Henrique, fundador da CH
 
 #natal #feliznatal #empreendedorismo #pequenosnegocios #brasilia
 
-## Post qui 31/12 10h (ano.jpg, foto real do Caio)
+## Post qui 31/12 10h (ano.jpg)
 2027 é automático. E é para todos.
 
 Prazer de novo: sou o Caio, fundador da CH Automações, aqui de Brasília. Abri a CH em janeiro com uma ideia fixa: a tecnologia que responde ao cliente na hora, organiza a agenda e mostra os números não pode ser só para empresa grande.
 
 Tem que servir para a psicóloga que atende sozinha, para o MEI, para a barbearia de três cadeiras e para a empresa com equipe.
 
-É isso que levo para 2027, com a Thays no WhatsApp e o CH Intelligence na gestão. Do tamanho do seu negócio.
+É isso que levo para 2027: a Thays no WhatsApp, o CH Intelligence na gestão, ou os dois juntos. Do tamanho do seu negócio.
 
 Qual tarefa você quer deixar em 2026? Escreva aqui. Eu vou ler uma por uma.
 
 Feliz Ano Novo! 💜
+
+Imagem feita com IA a partir de uma foto minha.
 
 #2027 #anonovo #empreendedorismo #inteligenciaartificial #brasilia

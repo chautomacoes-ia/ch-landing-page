@@ -97,12 +97,14 @@ natal(){return `<div class="img" style="inset:0;background-image:url(cena_presen
  <div class="a" style="inset:0;background:linear-gradient(180deg,#05010f 4%,rgba(5,1,15,.72) 28%,transparent 46%,transparent 82%,rgba(5,1,15,.85))"></div>
  ${T(70,72,940,104,'A melhor<br>notificação<br>de hoje é<br>a campainha.','text-align:center;line-height:1.12')}
  ${L(84,1218)}<div class="a" style="left:182px;top:1226px;font:700 36px/1.2 Poppins">Feliz Natal!<div style="font:400 24px Inter;color:#d3c9ea">@chautomacoes · imagem criada com IA</div></div>`},
-ano(){return `<div class="a" style="inset:0;background:radial-gradient(760px 700px at 50% 42%,#3b1390,#12062e 62%,#05010f)"></div>
- <div class="a h" style="left:-60px;top:36px;width:1170px;text-align:center;font-size:470px;letter-spacing:-.07em;line-height:1;color:transparent;background:linear-gradient(180deg,#fff,#b88cff 75%);-webkit-background-clip:text">2027</div>
- <div class="a" style="left:0;top:0;width:1080px;height:1350px;filter:drop-shadow(0 0 26px #1a0a45) drop-shadow(0 0 60px #1a0a45)"><img class="a" src="caio_recorte.png" style="left:180px;top:322px;width:720px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 88%,transparent)"></div>
- <div class="a" style="left:0;right:0;bottom:0;height:430px;background:linear-gradient(0deg,#05010f 58%,rgba(5,1,15,.8) 74%,transparent)"></div>
- ${T(70,1012,940,96,'é automático.<br><span class="c">E é para todos.</span>','text-align:center;line-height:1.06')}
- ${L(84,1240)}<div class="a" style="left:182px;top:1244px;font:700 32px/1.2 Poppins">Caio Henrique<div style="font:400 25px Inter;color:#b7abd9">fundador da CH Automações · Brasília</div></div>`}
+ano(){const im=`left:-64px;top:-6px;width:1199px`;const n=(f,w,c,ex)=>`<svg class="a" style="left:0;top:0;overflow:visible;${ex}" width="1080" height="700"><text x="540" y="452" text-anchor="middle" textLength="975" lengthAdjust="spacing" font-family="Poppins" font-weight="800" font-size="452" fill="${f}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round">2027</text></svg>`;
+ return `<img class="a" src="cena_caio_terraco.jpg" style="${im}">
+ <div class="a" style="inset:0;background:radial-gradient(820px 520px at 50% 25%,rgba(124,58,237,.62),transparent 72%)"></div>
+ ${n('none',26,'#7c3aed','filter:blur(34px)')}${n('#1b0a45',16,'#a45cff','filter:drop-shadow(0 0 10px #9d4edd)')}${n('none',6,'#f7efff','')}
+ <img class="a" src="caio_terraco_recorte.png" style="${im};filter:drop-shadow(0 0 16px rgba(10,3,30,.9))">
+ <div class="a" style="left:0;right:0;bottom:0;height:520px;background:linear-gradient(0deg,#05010f 22%,rgba(5,1,15,.82) 52%,transparent)"></div>
+ ${T(70,1050,940,92,'é automático.<br><span class="c">E é para todos.</span>','text-align:center;line-height:1.06')}
+ <div class="a" style="left:0;width:1080px;top:1256px;text-align:center;font:600 28px Inter;color:#e6dcff">Caio Henrique, fundador da CH Automações<div style="font:400 20px Inter;color:#a99cc9;margin-top:4px">Imagem feita com IA a partir de foto real</div></div>`}
 };
 const id=new URLSearchParams(location.search).get('id');const F=id=='natal'||id=='ano';
 r.innerHTML=`<section class="k ${F?'f':''}">${S[id]()}</section>`;
