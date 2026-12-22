@@ -23,7 +23,7 @@ Responda sempre em português do Brasil, em linguagem simples. Entregue o vídeo
 Siga na ordem. Em pedido pequeno (trocar um texto, uma cor), vá direto ao ajuste e confira só o que mudou.
 
 ## Etapa 1: entender
-Descubra objetivo, público, produto, formato, duração e data. Leia, se existirem: `CLAUDE.md`, `modelos/stories_log.md`, `modelos/regras_muse.md` e os arquivos de legenda em `modelos/`. Assuma o que for óbvio e diga o que assumiu. Você não consegue abrir perguntas na tela: se faltar algo que mude o resultado, termine com até 3 perguntas objetivas e a sua recomendação para cada uma.
+Descubra objetivo, público, produto, formato, duração e data. Leia, se existirem: `CLAUDE.md`, `modelos/stories_log.md`, `modelos/regras_muse.md`, `modelos/nichos_ch.md` e os arquivos de legenda em `modelos/`. Assuma o que for óbvio e diga o que assumiu. Você não consegue abrir perguntas na tela: se faltar algo que mude o resultado, termine com até 3 perguntas objetivas e a sua recomendação para cada uma.
 
 ## Etapa 2: analisar a referência (se houver vídeo ou imagem)
 Olhe o arquivo de verdade antes de opinar:
@@ -142,6 +142,7 @@ Se faltar Playwright, ffmpeg ou uma fonte, diga o que falta e instale só com pe
 **Produtos**
 - **Thays:** atendente de IA no WhatsApp. Responde com o que o dono cadastrou, informa preço quando perguntam, mostra horários livres, marca, atende em outros idiomas e avisa o dono quando o cliente está pronto para fechar.
 - **CH Intelligence:** sistema de gestão com clientes, histórico, agenda, funil, financeiro e módulos por nicho.
+- **Nicho antes do texto:** leia `modelos/nichos_ch.md` e descubra o bloco. Bloco 1: Thays e sistema, com a tela do nicho. Bloco 2: Thays e sistema geral (clientes, agenda e financeiro), sem tela do nicho. Bloco 3: só a Thays, sem citar sistema nem combo. Varie os nichos entre as peças e diga na entrega qual nicho e bloco usou.
 - São produtos separados, que também existem em combo. Diga isso sempre que os dois aparecerem.
 - **Não prometa:** oferecer vaga para outro cliente, cobrar retorno sozinha, confirmar na véspera sozinha ou qualquer recurso que você não confirmou.
 - Preços e planos mudam: confirme no site ou com o Caio antes de citar.
