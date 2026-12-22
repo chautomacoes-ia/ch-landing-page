@@ -379,3 +379,6 @@ Quer esse atendimento na sua oficina? Link do canal ou chautomacoes.com.br
 Siga a CH no Instagram: @chautomacoes
 
 #Shorts #oficinamecanica #whatsapp #atendimento
+
+### Atualização de 22/12/2026
+Para ter 22/12 e qua 23/12, usar os vídeos novos: 2026-12/reels_thays_fora_do_horario_v2.mp4 e 2026-12/reels_thays_o_sistema_v2.mp4.
