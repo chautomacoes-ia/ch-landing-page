@@ -5,6 +5,8 @@ Sábado, 20h15. A barbearia fechou, mas o celular em cima do balcão continua ac
 
 Se a resposta só sair na segunda, o cliente já pode ter marcado em outro lugar. A Thays, atendente de IA da CH, responde na hora, tira as dúvidas com o que você cadastrou e marca o horário. Você descansa de verdade.
 
+Dá para contratar só a Thays ou o combo com o sistema de gestão CH Intelligence.
+
 A que horas chega a última mensagem de cliente no seu celular? Conte aqui.
 
 Teste grátis por 15 dias: link na bio.
@@ -18,7 +20,7 @@ Olhe para o seu balcão agora. Quantos pedaços do seu negócio estão espalhado
 
 O horário no caderno. O cliente no WhatsApp. O dinheiro na planilha. E você no meio, tentando lembrar de tudo.
 
-O CH Intelligence, sistema de gestão da CH, reúne clientes, histórico, agenda e financeiro, com módulos para barbearia, clínica, advocacia, imobiliária e outros negócios. Para quem trabalha sozinho e para quem tem equipe.
+O CH Intelligence, sistema de gestão da CH, reúne clientes, histórico, agenda e financeiro, com módulos para barbearia, clínica, advocacia, imobiliária e outros negócios. Você contrata só o sistema ou combina com a Thays no WhatsApp.
 
 Marque aqui aquele amigo que ainda perde anotação de cliente. 😅
 
