@@ -9,6 +9,6 @@ node render_simples.js "$HTML" "$TMP/mudo.mp4" "$DUR"
 node render_simples.js "$HTML" "$TMP/capa" 0 "$CAPA"; cp "$TMP/capa/00.jpg" "${SAIDA}_capa.jpg"
 I=$(ffmpeg -hide_banner -i "$SOM" -af ebur128 -f null - 2>&1 | awk '/^ +I:/{v=$2} END{print v}')
 G=$(python3 -c "print(-14-($I))")
-ffmpeg -v error -y -i "$TMP/mudo.mp4" -i "$SOM" -filter_complex "[1:a]aformat=channel_layouts=stereo,volume=${G}dB,aresample=48000,alimiter=limit=0.74:level=false[o]" -map 0:v -map "[o]" -c:v libx264 -preset medium -crf 18 -profile:v high -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -t "$DUR" "$SAIDA.mp4"
+ffmpeg -v error -y -i "$TMP/mudo.mp4" -i "$SOM" -filter_complex "[1:a]aformat=channel_layouts=stereo,volume=${G}dB,aresample=48000,alimiter=limit=0.60:level=false[o]" -map 0:v -map "[o]" -c:v libx264 -preset medium -crf 18 -profile:v high -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -t "$DUR" "$SAIDA.mp4"
 ffprobe -v error -show_entries stream=codec_name,width,height,duration -of csv=p=0 "$SAIDA.mp4"
 ffmpeg -hide_banner -i "$SAIDA.mp4" -af ebur128=peak=true -f null - 2>&1 | grep -E '^ +(I|Peak):'
