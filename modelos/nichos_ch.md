@@ -1,5 +1,5 @@
 # Nichos da CH: o que cada peça pode prometer
-Lista enviada pelo Caio em 22/12/2026. Vale mais do que qualquer lista antiga. Escolha o nicho aqui ANTES de escrever.
+Lista enviada pelo Caio em 22/12/2026. Vale mais do que qualquer lista antiga. Escolha o nicho aqui ANTES de escrever. **Atualizada em 25/12/2026: se algum texto ainda disser que o Bloco 2 tem "sistema geral", vale este arquivo: Bloco 2 é só a Thays.**
 
 ## Bloco 1: Thays + sistema com módulo próprio (pode mostrar a tela do nicho)
 | Nicho | Quem é | O que o sistema tem |
