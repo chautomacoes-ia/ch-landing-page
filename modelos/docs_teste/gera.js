@@ -1,0 +1,17 @@
+// Documentos FICTÍCIOS para testar o Agente de Documentos. Banco 999 e empresas inventadas.
+const {chromium}=require('playwright');
+const m10=s=>{let t=0,p=2;for(const c of [...s].reverse()){let x=+c*p;if(x>9)x-=9;t+=x;p=p===2?1:2}return (10-t%10)%10};
+const fator=d=>1000+Math.round((Date.parse(d)-Date.parse('2025-02-22'))/864e5);
+function linha(v,venc){const banco='999',livre='1234567890123456789012345';const fv=String(fator(venc)).padStart(4,'0')+String(Math.round(v*100)).padStart(10,'0');
+ const sem=banco+'9'+fv+livre;let t=0,p=2;for(const c of [...sem].reverse()){t+=+c*p;p=p===9?2:p+1}let dv=11-t%11;if([0,10,11].includes(dv))dv=1;
+ const a=banco+'9'+livre.slice(0,5),b=livre.slice(5,15),c=livre.slice(15,25);const f=(x)=>{const y=x+m10(x);return y.slice(0,5)+'.'+y.slice(5)};
+ return `${f(a)} ${f(b)} ${f(c)} ${dv} ${fv}`}
+const css='<style>body{font:14px Arial;margin:36px;color:#111}h1{font-size:20px}table{width:100%;border-collapse:collapse}td{border:1px solid #444;padding:8px;vertical-align:top}small{display:block;color:#555;font-size:10px}.f{color:#b00;font-weight:bold}</style>';
+const td=(a,b,c=1)=>`<td colspan=${c}><small>${a}</small>${b}</td>`;
+const docs={
+ 'boleto_papelaria.pdf':`<h1>Banco Exemplo 999-0 &nbsp; ${linha(486.9,'2027-01-08')}</h1><table><tr>${td('Local de pagamento','Pagável em qualquer banco até o vencimento',3)}${td('Vencimento','08/01/2027')}</tr><tr>${td('Beneficiário','Papelaria Modelo do Cerrado Ltda · CNPJ 11.222.333/0001-81',3)}${td('Nosso número','000123-4')}</tr><tr>${td('Data do documento','18/12/2026')}${td('Nº do documento','PM-4471')}${td('Espécie','DM')}${td('Valor do documento','R$ 486,90')}</tr><tr>${td('Pagador','Oficina Exemplo ME · CNPJ 44.555.666/0001-00',4)}</tr></table><p class=f>DOCUMENTO FICTÍCIO PARA TESTE. SEM VALOR.</p>`,
+ 'nota_servico_limpeza.pdf':`<h1>NOTA FISCAL DE SERVIÇOS ELETRÔNICA (NFS-e)</h1><table><tr>${td('Número da nota','2026/000318')}${td('Data de emissão','15/12/2026')}${td('Código de verificação','A1B2-C3D4')}</tr><tr>${td('Prestador','Limpeza Brilho Exemplo Eireli · CNPJ 77.888.999/0001-55',3)}</tr><tr>${td('Tomador','Oficina Exemplo ME · CNPJ 44.555.666/0001-00',3)}</tr><tr>${td('Discriminação','Serviço de limpeza predial, dezembro de 2026',2)}${td('Valor dos serviços','R$ 1.250,00')}</tr><tr>${td('ISS (5%)','R$ 62,50')}${td('Retenções','R$ 0,00')}${td('Valor líquido','R$ 1.250,00')}</tr></table><p class=f>DOCUMENTO FICTÍCIO PARA TESTE. SEM VALOR.</p>`,
+ 'propaganda_curso.pdf':`<h1>Curso de vendas com 40% de desconto!</h1><p>Inscreva-se até 31/12 por apenas R$ 297,00. Vagas limitadas.</p><p>Escola Exemplo · fictício</p>`,
+ 'foto_recibo.jpg':`<div style="transform:rotate(-4deg);background:#fdf8e6;padding:40px;border:1px solid #bbb;width:560px;margin:60px"><h1>RECIBO Nº 057</h1><p style="font:22px 'Comic Sans MS',cursive;line-height:1.7">Recebi de Oficina Exemplo ME a quantia de R$ 320,00 (trezentos e vinte reais) referente ao conserto do portão.<br>Brasília, 19 de dezembro de 2026.<br><br>João Exemplo, serralheiro</p><p class=f>FICTÍCIO</p></div>`};
+(async()=>{const b=await chromium.launch();for(const [n,h] of Object.entries(docs)){const p=await b.newPage({viewport:{width:760,height:620}});await p.setContent(css+h);n.endsWith('pdf')?await p.pdf({path:n,format:'A4'}):await p.screenshot({path:n,type:'jpeg',quality:55})}
+console.log(linha(486.9,'2027-01-08'));await b.close()})();
