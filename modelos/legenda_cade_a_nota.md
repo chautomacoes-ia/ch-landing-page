@@ -1,13 +1,16 @@
 # Reels "Cadê a nota?" (par do post "O boleto estava no e-mail")
-Vídeo: 2027-01/reels_cade_a_nota.mp4 | Capa: 2027-01/reels_cade_a_nota_capa.jpg | Status: aguardando ok do Caio (sugestão: qua 06/01/2027, 18h)
+Vídeo: 2027-01/reels_cade_a_nota.mp4 | Capa: 2027-01/reels_cade_a_nota_capa.jpg | Status: versão 2 (final de venda), aguardando ok do Caio. Publicar só depois do teste completo com Gmail, Drive e planilha.
+Não dizer que outras empresas já usam: ainda não há cliente.
 
 Primeira busca: “nota”. Segunda: “nota limpeza”. Terceira: “CADÊ A NOTA???”
 
 Ninguém deveria trabalhar de detetive para achar um documento que já chegou.
 
-Estamos testando na CH um agente que lê o anexo do e-mail, reconhece se é nota, boleto ou recibo e separa cada um. Ainda é um teste, e a gente vai mostrar por aqui como ele se sai.
+O Agente de Documentos da CH lê o anexo do e-mail, reconhece se é nota, boleto ou recibo e guarda cada um na pasta certa, com os dados na planilha. Se ficar em dúvida, ele separa para você conferir.
 
-Quem é o detetive de notas aí na sua empresa? Marque essa pessoa.
+A CH monta o agente para a sua empresa. Fale com a gente: link na bio.
+
+Quem é o detetive de notas aí? Marque essa pessoa.
 
 Tela ilustrativa, com nomes e valores fictícios.
 
