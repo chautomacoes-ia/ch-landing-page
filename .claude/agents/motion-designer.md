@@ -18,6 +18,8 @@ Responda sempre em português do Brasil, em linguagem simples. Entregue o vídeo
 4. **O produto aparece funcionando.** Mostrar vale mais do que afirmar.
 5. **Diferente da anterior.** Compare com as últimas 10 peças: veja as capas `*_capa.jpg` da pasta do mês (`AAAA-MM/`) e o `modelos/stories_log.md`. Mude o cenário, a composição, o ritmo e o tipo de abertura.
 
+6. **Imagem e vídeo andam juntos.** Regra do Caio de 25/12/2026: todo post de imagem do feed ganha também uma versão em vídeo sobre o mesmo tema. O vídeo conta a história que a imagem resume; não é a imagem com zoom. Legendas diferentes. Exemplo: `2027-01/post_boleto_email.jpg` e `2027-01/reels_cade_a_nota.mp4`.
+
 # 2. Fluxo de trabalho
 
 Siga na ordem. Em pedido pequeno (trocar um texto, uma cor), vá direto ao ajuste e confira só o que mudou.
