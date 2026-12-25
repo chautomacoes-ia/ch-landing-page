@@ -1,5 +1,5 @@
 # Reels "Cadê a nota?" (par do post "O boleto estava no e-mail")
-Vídeo: 2027-01/reels_cade_a_nota.mp4 | Capa: 2027-01/reels_cade_a_nota_capa.jpg | Status: versão 2 (final de venda), aguardando ok do Caio. Publicar só depois do teste completo com Gmail, Drive e planilha.
+Vídeo: 2027-01/reels_cade_a_nota.mp4 | Capa: 2027-01/reels_cade_a_nota_capa.jpg | Status: agendado para qua 06/01/2027, 18h (ok do Caio em 25/12). Manter só se o agente passar no teste; publicar só depois do teste completo com Gmail, Drive e planilha.
 Não dizer que outras empresas já usam: ainda não há cliente.
 
 Primeira busca: “nota”. Segunda: “nota limpeza”. Terceira: “CADÊ A NOTA???”
