@@ -16,7 +16,8 @@ Lista enviada pelo Caio em 22/12/2026. Vale mais do que qualquer lista antiga. E
 | Oficina e assistência | oficina mecânica, funilaria, auto elétrica, assistência de celular, notebook ou eletrodoméstico | ordens de serviço e orçamentos |
 | Fotografia, escolas e agências | fotógrafo, escola, curso, idiomas, reforço, aulas de música, agência | agenda, orçamentos e mensalidades |
 
-## Bloco 2: Thays + sistema geral (só clientes, agenda e financeiro; NÃO mostrar tela do nicho)
+## Bloco 2: só a Thays, com agendamento (NÃO oferecer sistema nem combo)
+Regra nova do Caio em 25/12/2026: o sistema só é oferecido em nicho que ele atende 100%, com módulo próprio (Bloco 1).
 - Veterinária e pet shop: clínica veterinária, pet shop, banho e tosa, hotel e creche para pets, adestramento. Nunca prometer vacinas ou prontuário do pet.
 - Tatuagem e piercing.
 - Coach e mentoria: coach, mentor(a), consultor(a), terapeuta holístico, numerólogo.
@@ -34,6 +35,6 @@ Lista enviada pelo Caio em 22/12/2026. Vale mais do que qualquer lista antiga. E
 1. Varie: não repita o mesmo nicho em menos de 2 semanas e alterne os blocos ao longo da semana.
 2. Use uma dor típica daquele nicho, com as palavras de quem trabalha nele.
 3. Registre o nicho e o bloco de cada peça no `stories_log.md`.
-4. Nos blocos 1 e 2, Thays e sistema continuam sendo produtos separados, que também existem em combo.
+4. No bloco 1, Thays e sistema continuam sendo produtos separados, que também existem em combo.
 5. Em nicho de saúde, a Thays não dá diagnóstico nem orientação médica. Em advocacia, não dá parecer.
 6. Nicho fora da lista: tratar como bloco 3 e confirmar com o Caio.
