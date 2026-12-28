@@ -7,17 +7,17 @@ body{width:1080px;height:1920px;background:#05010f;font-family:Inter,sans-serif;
 .top{position:absolute;left:70px;right:70px;top:130px}
 .logo{display:flex;align-items:center;gap:18px;font:600 30px P;color:#cbd5e1}
 .logo b{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#7c3aed,#2a0b5e);display:grid;place-items:center;color:#00d4ff;font:800 26px P}
-h1{font:800 76px/1.04 P;margin-top:34px;letter-spacing:-1px}
+h1{font:800 76px/1.04 P;margin-top:22px;letter-spacing:-1px}
 h1 span{color:#00d4ff}
 .sub{font-size:31px;color:#cbd5e1;margin-top:16px;line-height:1.35}
-.grid{position:absolute;left:56px;right:56px;top:520px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid{position:absolute;left:56px;right:56px;top:610px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .col{background:linear-gradient(180deg,#140a2e,#0b0520);border:2px solid #2a1857;border-radius:30px;padding:26px 26px 18px}
 .col.wide{grid-column:span 2}
 .col.wide .items{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}
 .hd{display:flex;align-items:center;justify-content:space-between;font:800 24px P;letter-spacing:3px;margin-bottom:16px}
 .hd i{font-style:normal;color:#00d4ff;margin-right:12px}
 .dot{width:16px;height:16px;border-radius:50%;background:#22c55e;box-shadow:0 0 14px #22c55e}
-.it{display:flex;gap:16px;align-items:flex-start;padding:9px 0}
+.it{display:flex;gap:16px;align-items:center;padding:11px 0}
 .av{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:800 22px P;background:linear-gradient(135deg,#00d4ff,#7c3aed);position:relative}
 .av.s{background:#1e1440;color:#00d4ff;border:2px solid #3b2a6e}
 .av:after{content:"";position:absolute;right:-1px;bottom:-1px;width:15px;height:15px;border-radius:50%;background:#22c55e;border:3px solid #0b0520}
@@ -29,36 +29,44 @@ h1 span{color:#00d4ff}
 .foot .q{font:800 34px/1.2 P}.foot .q span{color:#00d4ff}
 .btn{background:#7c3aed;border-radius:40px;padding:18px 30px;font:800 26px P;white-space:nowrap}
 .aviso{position:absolute;left:70px;top:1790px;font-size:20px;color:#7c7699}
+.live{display:inline-flex;align-items:center;gap:12px;margin-top:34px;background:#ff3b5c22;border:2px solid #ff3b5c88;color:#ff8aa0;font:800 22px P;letter-spacing:3px;border-radius:30px;padding:8px 20px}
+.live:before{content:"";width:14px;height:14px;border-radius:50%;background:#ff3b5c;box-shadow:0 0 14px #ff3b5c}
+.st{display:inline-block;margin-top:6px;font:600 17px Inter;color:#22c55e;background:#22c55e1a;border-radius:8px;padding:2px 9px}
+.st.b{color:#00d4ff;background:#00d4ff1a}
+.foot .q{font:800 40px/1.2 P}
+.ds{display:none}
+.st{font-size:20px;margin-top:8px}
 </style></head><body><div class="bg"></div>
 <div class="top">
  <div class="logo"><b>CH</b>CH Automações · Brasília</div>
- <h1>O time de IA<br>que faz a CH <span>andar.</span></h1>
- <div class="sub">Cada área com IA trabalhando 24 horas.<br>Eu cuido da estratégia e das pessoas.</div>
+ <div class="live">AO VIVO · EXPEDIENTE ABERTO</div>
+ <h1>Ponto batido.<br>O time já está <span>on.</span></h1>
+ <div class="sub">Um bom dia direto de dentro da CH: cada área<br>com um agente de IA no expediente.</div>
 </div>
 <div class="grid">
  <div class="col"><div class="hd"><span><i>01</i>VENDAS</span><span class="dot"></span></div>
-  <div class="it"><div class="av">DC</div><div><div class="nm">Diretor Comercial<span class="tg">IA</span></div><div class="ds">Mostra quem está perto de fechar</div></div></div>
-  <div class="it"><div class="av">S</div><div><div class="nm">Stefanny<span class="tg">IA</span></div><div class="ds">SDR de IA no WhatsApp</div></div></div>
-  <div class="it"><div class="av s">Q</div><div><div class="nm">Lead quente<span class="tg a">AUTO</span></div><div class="ds">Avisa quando alguém mostra interesse</div></div></div>
+  <div class="it"><div class="av">DC</div><div><div class="nm">Diretor Comercial<span class="tg">IA</span></div><div class="ds">Mostra quem está perto de fechar</div><div class="st">analisando o funil</div></div></div>
+  <div class="it"><div class="av">S</div><div><div class="nm">Stefanny<span class="tg">IA</span></div><div class="ds">SDR de IA no WhatsApp</div><div class="st">prospectando</div></div></div>
+  <div class="it"><div class="av s">Q</div><div><div class="nm">Lead quente<span class="tg a">AUTO</span></div><div class="ds">Avisa quando alguém mostra interesse</div><div class="st b">de olho nas conversas</div></div></div>
  </div>
  <div class="col"><div class="hd"><span><i>02</i>ATENDIMENTO</span><span class="dot"></span></div>
-  <div class="it"><div class="av">T</div><div><div class="nm">Thays<span class="tg">IA</span></div><div class="ds">Atendente de IA que responde em segundos</div></div></div>
-  <div class="it"><div class="av s">A</div><div><div class="nm">Agenda e CRM<span class="tg a">AUTO</span></div><div class="ds">Marca reuniões e registra tudo no sistema</div></div></div>
+  <div class="it"><div class="av">T</div><div><div class="nm">Thays<span class="tg">IA</span></div><div class="ds">Atendente de IA que responde em segundos</div><div class="st">no ar, 24 horas</div></div></div>
+  <div class="it"><div class="av s">A</div><div><div class="nm">Agenda e CRM<span class="tg a">AUTO</span></div><div class="ds">Marca reuniões e registra tudo no sistema</div><div class="st b">agenda aberta</div></div></div>
  </div>
  <div class="col"><div class="hd"><span><i>03</i>MARKETING</span><span class="dot"></span></div>
-  <div class="it"><div class="av">DM</div><div><div class="nm">Diretor de Marketing<span class="tg">IA</span></div><div class="ds">Planeja a semana e revisa cada peça</div></div></div>
-  <div class="it"><div class="av">SM</div><div><div class="nm">Social Media<span class="tg">IA</span></div><div class="ds">Cria posts, stories e vídeos em motion</div></div></div>
+  <div class="it"><div class="av">DM</div><div><div class="nm">Diretor de Marketing<span class="tg">IA</span></div><div class="ds">Planeja a semana e revisa cada peça</div><div class="st">semana planejada</div></div></div>
+  <div class="it"><div class="av">SM</div><div><div class="nm">Social Media<span class="tg">IA</span></div><div class="ds">Cria posts, stories e vídeos em motion</div><div class="st">produzindo</div></div></div>
  </div>
- <div class="col"><div class="hd"><span><i>04</i>PRODUTOS</span><span class="dot"></span></div>
-  <div class="it"><div class="av s">CI</div><div><div class="nm">CH Intelligence</div><div class="ds">Clientes, agenda, funil e financeiro</div></div></div>
-  <div class="it"><div class="av s">TC</div><div><div class="nm">Thays Copilot<span class="tg">IA</span></div><div class="ds">Assistente de IA dentro do sistema</div></div></div>
-  <div class="it"><div class="av s">W</div><div><div class="nm">Sites</div><div class="ds">Páginas que levam a visita à conversa</div></div></div>
+ <div class="col"><div class="hd"><span><i>04</i>SISTEMAS</span><span class="dot"></span></div>
+  <div class="it"><div class="av s">CI</div><div><div class="nm">CH Intelligence</div><div class="ds">Clientes, agenda, funil e financeiro</div><div class="st b">no ar</div></div></div>
+  <div class="it"><div class="av s">TC</div><div><div class="nm">Thays Copilot<span class="tg">IA</span></div><div class="ds">Assistente de IA dentro do sistema</div><div class="st">pronta para ajudar</div></div></div>
+  <div class="it"><div class="av s">W</div><div><div class="nm">Sites</div><div class="ds">Páginas que levam a visita à conversa</div><div class="st b">no ar</div></div></div>
  </div>
  <div class="col wide"><div class="hd"><span><i>05</i>OPERAÇÕES</span><span class="dot"></span></div><div class="items">
-  <div class="it"><div class="av">OR</div><div><div class="nm">Organização<span class="tg">IA</span></div><div class="ds">Cuida de tarefas e prazos</div></div></div>
-  <div class="it"><div class="av s">M</div><div><div class="nm">Monitor 24h<span class="tg a">AUTO</span></div><div class="ds">Confere tudo e avisa se algo cair</div></div></div>
+  <div class="it"><div class="av">OR</div><div><div class="nm">Organização<span class="tg">IA</span></div><div class="ds">Cuida de tarefas e prazos</div><div class="st">lista do dia pronta</div></div></div>
+  <div class="it"><div class="av s">M</div><div><div class="nm">Monitor 24h<span class="tg a">AUTO</span></div><div class="ds">Confere tudo e avisa se algo cair</div><div class="st b">vigiando a cada 5 min</div></div></div>
  </div></div>
 </div>
-<div class="foot"><div class="q">Quer um time assim<br>no <span>seu negócio?</span></div><div class="btn">Fale comigo</div></div>
+<div class="foot"><div class="q">Todo mundo online.<br>Bom trabalho para <span>nós.</span> 💜</div></div>
 <div class="aviso">Agentes de IA criados e mantidos pela CH Automações.</div>
 </body></html>
