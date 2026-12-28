@@ -355,7 +355,7 @@ Siga a CH no Instagram: @chautomacoes
 
 #Shorts #gestao #crm #empreendedorismo
 
-### Sáb 26/12 19h · thays_oficina_freio.mp4 (Instagram em 19/11; conversa ilustrativa de oficina, nicho sem módulo no sistema: só o atendimento da Thays; a Thays não aparece em imagem)
+### Sáb 26/12 19h · thays_oficina_freio.mp4 (Instagram em 19/11; conversa ilustrativa de oficina, vídeo só do atendimento da Thays (pela lista de 25/12, oficina é bloco 1); a Thays não aparece em imagem)
 TikTok:
 Mecânico embaixo do carro, cliente esperando resposta no WhatsApp. 🔧
 
@@ -382,3 +382,33 @@ Siga a CH no Instagram: @chautomacoes
 
 ### Atualização de 22/12/2026
 Para ter 22/12 e qua 23/12, usar os vídeos novos: 2026-12/reels_thays_fora_do_horario_v2.mp4 e 2026-12/reels_thays_o_sistema_v2.mp4.
+
+## Semana de 28/12/2026
+Só 1 vídeo nesta semana: não há outro reels recente forte que ainda não tenha ido para essas redes. O "três idiomas" (Instagram 30/12) ficou de fora porque repete o tema do vídeo do turista de 11/12 e o formato do vídeo falado de 22/12; pode entrar depois de 08/01. thays_dois_procedimentos promete confirmação na véspera e reels_thays_apresenta repete a apresentação já postada. Regra do Caio de 23/12: não completar número com peça fraca.
+
+### Seg 28/12 20h · reels_thays_eu_nao_existo.mp4 (o mesmo reels do Instagram das 18h; a Thays fala no vídeo: marcar IA)
+TikTok:
+Ela não toma café, não tira férias e responde no WhatsApp do seu negócio.
+
+A Thays é uma inteligência artificial, e ela mesma conta isso logo no começo do vídeo. No WhatsApp do seu negócio, ela responde com o que você cadastrou: serviços, preços e horários. Quando o cliente está pronto para fechar, ela avisa você. A parte humana continua sendo sua.
+
+Quer ver a Thays respondendo com os dados do seu negócio? Teste grátis por 15 dias: link no perfil.
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#inteligenciaartificial #pequenosnegocios #whatsapp #atendimento #brasilia
+
+YouTube (Short):
+Título: “Vou ser sincera: eu não existo.” Atendente de IA para WhatsApp
+Descrição:
+“Vou ser sincera: eu não existo.” A Thays é a atendente de inteligência artificial da CH Automações. No WhatsApp do seu negócio, ela responde com o que você cadastrou: serviços, preços e horários. A parte humana continua com você. E, quando o cliente está pronto para fechar, a Thays avisa.
+
+Quer ver a Thays no seu WhatsApp? Teste grátis por 15 dias: link do canal ou chautomacoes.com.br
+
+A Thays é uma personagem virtual criada com IA.
+
+Siga a CH no Instagram: @chautomacoes
+
+#Shorts #inteligenciaartificial #whatsapp #atendimento

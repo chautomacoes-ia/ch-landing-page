@@ -1,0 +1,207 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Stories da semana 28/12/2026 a 03/01/2027. Mesmo esquema do nivel2: ?id=ter1|qua1|qui1e|sex1|sab1|dom1e ; 1080x1920.
+     Regra: um objeto por peça, construído em HTML/CSS/SVG (sem imagem gerada por IA). Textos marcados com class "t" são medidos pelo renderizador (área segura). -->
+<style>
+@font-face{font-family:Poppins;font-weight:600;src:url(file:///root/.fonts/Poppins-600.woff)}
+@font-face{font-family:Poppins;font-weight:800;src:url(file:///root/.fonts/Poppins-800.woff)}
+@font-face{font-family:Poppins;font-weight:900;src:url(file:///root/.fonts/Poppins-900.woff)}
+:root{--n:#05010f;--r:#7c3aed;--r2:#9d4edd;--c:#00d4ff;--a:#94a3b8;--l:#f4f0fc;--ink:#1a1326}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--n);color:#fff;font-family:Inter,sans-serif;overflow:hidden}
+.k{position:relative;width:1080px;height:1920px;overflow:hidden}
+.a{position:absolute}
+.h{font-family:Poppins;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.logo{position:absolute;width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(140deg,var(--r),#2a0b5e);box-shadow:0 0 0 2px rgba(0,212,255,.55);font:800 26px Poppins;color:var(--c)}
+.tab{font-variant-numeric:tabular-nums}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute">
+ <filter id="grao" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 -.3"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <filter id="tinta"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.2"/><feGaussianBlur stdDeviation=".35"/></filter>
+</svg>
+<div id="r"></div><script>
+const L=(x,y,ex='')=>`<div class="logo" style="left:${x}px;top:${y}px;${ex}">CH</div>`;
+const T=(x,y,w,sz,t,ex='')=>`<div class="a h t" style="left:${x}px;top:${y}px;width:${w}px;font-size:${sz}px;${ex}">${t}</div>`;
+const P=(x,y,w,sz,t,ex='')=>`<div class="a t" style="left:${x}px;top:${y}px;width:${w}px;font-size:${sz}px;line-height:1.36;${ex}">${t}</div>`;
+const Q=(x,y,w,sz,t,ex='')=>`<div class="a t" style="left:${x}px;top:${y}px;width:${w}px;font:700 ${sz}px/1.25 Poppins;${ex}">${t}</div>`;
+
+/* trança: desenha uma trança vertical de 3 mechas como gomos alternados */
+function trança(x,y0,y1,w,cor,luz,fio=true){
+ /* box braid: coluna reta de três mechas; divisões em V alternadas dentro de um contorno contínuo */
+ const st=w*.62;let s=`<rect x="${x-w/2}" y="${y0}" width="${w}" height="${y1-y0}" rx="${w*.42}" fill="${cor}"/>`;let i=0;
+ for(let y=y0+st*.3;y<y1-st*.4;y+=st/2,i++){const d=i%2?1:-1;const xa=x+d*w*.5,xb=x-d*w*.04;
+  s+=`<path d="M${xa} ${y} Q${x+d*w*.2} ${y+st*.12} ${xb} ${y+st*.52}" stroke="#120804" stroke-width="${Math.max(1,w*.07)}" fill="none" stroke-linecap="round"/>`;
+  s+=`<path d="M${x+d*w*.36} ${y+st*.2} Q${x+d*w*.2} ${y+st*.3} ${x+d*w*.1} ${y+st*.46}" stroke="${luz}" stroke-width="${Math.max(1,w*.06)}" fill="none" stroke-linecap="round" opacity=".9"/>`;}
+ if(fio)s+=`<path d="M${x} ${y1-4} q${w*.05} ${w*.5} ${-w*.02} ${w*.9}" stroke="${cor}" stroke-width="${w*.34}" fill="none" stroke-linecap="round"/>`;
+ return s}
+function torcida(x,y0,y1,w,cor,luz){let s='';const st=w*.7;for(let y=y0;y<y1;y+=st){s+=`<path d="M${x-w*.45} ${y} C${x-w*.2} ${y-st*.6} ${x+w*.45} ${y+st*.1} ${x+w*.45} ${y+st*.55} C${x+w*.2} ${y+st*1.0} ${x-w*.45} ${y+st*.3} ${x-w*.45} ${y}Z" fill="${cor}"/><path d="M${x-w*.25} ${y+st*.05} Q${x+w*.1} ${y-st*.1} ${x+w*.3} ${y+st*.4}" stroke="${luz}" stroke-width="${Math.max(1.2,w*.06)}" fill="none" opacity=".8"/>`}return s}
+
+const S={
+/* 1) TER 29/12 10h · Dica rápida · ar-condicionado (Bloco 3) · objeto: etiqueta técnica fotografada */
+ter1(){
+ const row=(k,v,ex='')=>`<div style="display:grid;grid-template-columns:330px 1fr;padding:11px 0;border-bottom:2px solid #1a132633;font:500 27px/1.25 Inter;${ex}"><span style="color:#3a3446">${k}</span><b style="font-weight:700">${v}</b></div>`;
+ let slats='';for(let i=0;i<9;i++)slats+=`<div class="a" style="left:0;top:${i*26}px;width:1080px;height:12px;background:linear-gradient(180deg,#e4dcf7,#f7f4fd)"></div>`;
+ const cant=(x,y,r)=>`<div class="a" style="left:${x}px;top:${y}px;width:70px;height:70px;border:${r}"></div>`;
+ return `<div class="a" style="inset:0;background:linear-gradient(180deg,#f4f0fc,#e9e2fb)"></div>
+ <div class="a" style="inset:0;background:radial-gradient(900px 700px at 50% 45%,rgba(255,255,255,.7),transparent 70%)"></div>${slats}
+ <div class="a" style="left:0;top:228px;width:1080px;height:3px;background:#d3c6f0"></div>
+ ${T(84,300,912,84,'Antes do orçamento,<br>peça <span style="color:#6d28d9">esta foto.</span>','color:var(--ink);text-align:center')}
+ <div class="a" style="left:150px;top:560px;width:780px;height:560px;transform:rotate(-2.2deg) scale(1.06)">
+  <div class="a" style="inset:0;border-radius:16px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(160deg,#f2f4f6,#d4d9df 55%,#e9ecef);box-shadow:0 2px 0 #fff inset,0 30px 50px rgba(30,30,50,.28),0 4px 10px rgba(30,30,50,.2);color:var(--ink);padding:26px 38px">
+   <div style="display:flex;justify-content:space-between;align-items:center;background:#1a1326;color:#f2f4f6;margin:-26px -38px 14px;padding:18px 38px;border-radius:16px 16px 0 0;font:700 27px Poppins;letter-spacing:.06em">AR-CONDICIONADO SPLIT<span style="font:600 22px Inter;letter-spacing:.1em;opacity:.8">UNID. INTERNA</span></div>
+   ${row('Modelo','HX-12FR','position:relative')}
+   ${row('Capacidade de refrigeração','<span style="font:800 44px/1 Poppins;letter-spacing:-.02em">12.000 BTU/h</span>','align-items:center;padding:16px 0')}
+   ${row('Tensão / Frequência','220 V ~ 60 Hz')}
+   ${row('Corrente nominal','5,2 A')}
+   ${row('Potência elétrica','1.090 W')}
+   ${row('Fluido refrigerante','R-32')}
+   <div style="display:flex;justify-content:space-between;margin-top:18px;font:500 22px Inter;color:#4a4456"><span>Nº de série 0000-EXEMPLO</span><span style="letter-spacing:3px">▌▍▌▌▍▍▌▍▌▌</span></div>
+  </div>
+  <div class="a" style="left:0;top:0;width:100%;height:100%;border-radius:16px;filter:url(#grao);opacity:.25;background:#888;mix-blend-mode:multiply"></div>
+  <svg class="a" style="left:360px;top:142px;overflow:visible" width="400" height="120"><ellipse cx="190" cy="58" rx="215" ry="54" fill="none" stroke="#00b4e0" stroke-width="7" stroke-linecap="round" stroke-dasharray="1300 60" transform="rotate(-3 190 58)"/></svg>
+  <svg class="a" style="left:340px;top:112px;overflow:visible" width="240" height="40"><path d="M10 30 Q100 22 190 26" stroke="#00b4e0" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+ </div>
+ ${cant(96,500,'0;border-left:7px solid #7c3aed;border-top:7px solid #7c3aed')}${cant(914,500,'0;border-right:7px solid #7c3aed;border-top:7px solid #7c3aed')}
+ ${cant(96,1110,'0;border-left:7px solid #7c3aed;border-bottom:7px solid #7c3aed')}${cant(914,1110,'0;border-right:7px solid #7c3aed;border-bottom:7px solid #7c3aed')}
+ ${P(84,1200,912,34,'<b>Modelo</b> e <b>BTU/h</b> estão na etiqueta.<br>A Thays, atendente de IA da CH,<br>pode pedir essa foto já na primeira resposta.','color:#3a3448;text-align:center')}
+ ${P(84,1352,912,35,'Você chega à visita sabendo o que vai encontrar.','color:#1a1326;text-align:center;font-weight:700;letter-spacing:-.01em')}
+ ${Q(84,1432,912,40,'Qual foto você sempre precisa pedir?<br>Responda este story.','color:#6d28d9;text-align:center')}
+ ${P(84,1556,700,26,'Etiqueta ilustrativa. Modelo de exemplo.','color:#5d5870')}${L(932,1542,'width:56px;height:56px;border-radius:15px;font-size:22px')}`},
+
+/* 2) QUA 30/12 10h · Por dentro do sistema · trancistas (Bloco 1) · objeto: página do link com fotos dos modelos */
+qua1(){
+ const capa=(w,h)=>{let s=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e9dcf7"/><stop offset="1" stop-color="#c9b2ec"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#fb)"/>`;
+  const cs=['#2a1a12','#3b2418','#24150e','#33201a'],ls=['#7a5640','#8c6449','#6b4a36','#80583f'];
+  const n=11,dx=(w-60)/n;s+=`<rect width="${w}" height="74" fill="#8a6a58"/>`;
+  for(let r=0;r<2;r++)for(let i=0;i<n;i++){const x=30+dx/2+i*dx;s+=`<rect x="${x-dx/2+4}" y="${r*37+4}" width="${dx-8}" height="30" rx="7" fill="${cs[(i+r)%4]}"/>`}
+  s+=`<rect x="0" y="0" width="30" height="74" fill="#8a6a58"/><rect x="${w-30}" y="0" width="30" height="74" fill="#8a6a58"/>`;
+  for(let i=0;i<n;i++){const x=30+dx/2+i*dx;s+=trança(x,66,h-30+((i*37)%40)-20,dx*.62,cs[i%4],ls[i%4])}
+  return s+`</svg>`};
+ const mini=(tipo)=>{let s=`<svg width="190" height="150" viewBox="0 0 190 150"><rect width="190" height="150" fill="#ece3f8"/>`;
+  if(tipo=='nago'){s+=`<rect width="190" height="150" fill="#8a6a58"/>`;for(let i=0;i<6;i++){s+=`<g transform="translate(-10 ${14+i*25}) rotate(-90)">${trança(0,0,220,20,'#2a1a12','#7a5640',false)}</g>`}}
+  if(tipo=='twist'){for(let i=0;i<7;i++){s+=torcida(16+i*26,-8,160,22,i%2?'#33201a':'#2a1a12','#80583f')}}
+  if(tipo=='fulani'){for(let i=0;i<3;i++){s+=trança(22+i*24,-10,160,16,'#33201a','#80583f',false);s+=trança(168-i*24,-10,160,16,'#33201a','#80583f',false)}s+=trança(95,-10,150,24,'#2a1a12','#7a5640',false);s+=`<circle cx="95" cy="112" r="7" fill="#e4c15a"/><circle cx="22" cy="128" r="5" fill="#e4c15a"/><circle cx="168" cy="128" r="5" fill="#e4c15a"/>`}
+  return s+`</svg>`};
+ const th=(t,n)=>`<div style="display:flex;flex-direction:column"><div style="border-radius:14px;overflow:hidden;height:150px">${mini(t)}</div><div style="font:600 25px/32px Inter;height:32px;margin-top:8px;color:#1a1326">${n}</div></div>`;
+ const chip=(t,on)=>`<span style="padding:10px 24px;border-radius:99px;font:600 26px Inter;${on?'background:#7c3aed;color:#fff':'background:#f1eaf9;color:#4a4458'}">${t}</span>`;
+ return `<div class="a" style="inset:0;background:linear-gradient(165deg,#8b46ff,#5b1fd1 55%,#3a0f94)"></div>
+ <div class="a" style="inset:0;background:radial-gradient(700px 600px at 50% 32%,rgba(255,255,255,.14),transparent 70%)"></div>
+ <div class="a" style="left:170px;top:262px;width:740px;height:768px;border-radius:40px;background:#fbf9fe;color:var(--ink);box-shadow:0 60px 120px rgba(20,0,60,.55);overflow:hidden">
+  <div style="display:flex;align-items:center;gap:14px;padding:20px 34px;background:#f1eaf9"><span style="width:16px;height:16px;border-radius:50%;background:#7c3aed"></span><b style="font:700 28px Poppins;color:#1a1326">Escolha o seu modelo</b></div>
+  <div style="height:500px;background:url(cena_box_braids.jpg) center 12%/cover"></div>
+  <div style="padding:24px 36px 0">
+   <div style="display:flex;align-items:baseline;gap:14px;font:800 46px/1.08 Poppins;letter-spacing:-.02em;white-space:nowrap">Box braids <span style="font:600 34px Inter;color:#4a4458;letter-spacing:0">·</span> <span style="font:700 36px Inter;color:#6d28d9;letter-spacing:0">Sinal R$ 50,00</span></div>
+   <div style="display:flex;gap:14px;margin-top:20px">${chip('Box braids',1)}${chip('Nagô')}${chip('Fulani')}</div>
+  </div>
+ </div>
+ ${L(940,262)}
+ ${T(84,1070,912,64,'Box braids, nagô<br>ou fulani? A cliente<br>escolhe antes de chegar.','color:#fff;text-align:center')}
+ ${P(84,1312,912,31,'No módulo de tranças do CH Intelligence, você cadastra os modelos, define o sinal e envia um link com as fotos.','color:#ece4ff;text-align:center')}
+ ${Q(84,1414,912,36,'Agende uma demonstração do módulo<br>de tranças · link na bio','color:#fff;text-align:center')}
+ ${P(84,1520,912,26,'Tela ilustrativa. Valores de exemplo. Imagem criada com IA. Módulo de nicho no plano Solo Pro.','color:#d9ccff;text-align:center')}`},
+
+/* 3) QUI 31/12 11h · ENQUETE manual · geral · objeto: calendário de parede virando de dezembro para janeiro */
+qui1e(){
+ const dias=['D','S','T','Q','Q','S','S'];let g='';
+ dias.forEach((d,i)=>g+=`<div style="font:700 22px/40px Poppins;color:${i==0?'#9d4edd':'#5d5672'};text-align:center">${d}</div>`);
+ for(let i=0;i<5;i++)g+=`<div></div>`;
+ for(let d=1;d<=31;d++){const dow=(d+4)%7;const f=d==1;g+=`<div class="tab" style="text-align:center;font:${f?800:600} 29px/45px Poppins;color:${f?'#fff':(dow==0?'#9d4edd':'#1a1326')};${f?'background:#7c3aed;border-radius:12px':''}">${d}</div>`}
+ const furos=Array.from({length:13},(_,i)=>`<div class="a" style="left:${38+i*47}px;top:-20px;width:14px;height:40px;border-radius:7px;border:4px solid #3b3550;border-bottom-color:transparent"></div>`).join('');
+ return `<div class="a" style="inset:0;background:linear-gradient(170deg,#3fe1ff,#00c2ea 60%,#00a8d4)"></div>
+ <div class="a" style="inset:0;background:radial-gradient(600px 420px at 50% 28%,rgba(255,255,255,.35),transparent 70%)"></div>
+ <svg class="a" style="left:30px;top:0" width="1080" height="420"><defs><linearGradient id="vs" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#c9c0dc"/><stop offset=".55" stop-color="#efeaf7"/><stop offset="1" stop-color="#fbf9ff"/></linearGradient></defs>
+  <path d="M222 374 L190 268 Q540 238 890 268 L858 374 Z" fill="url(#vs)" stroke="#b9afcf" stroke-width="2"/>
+  <path d="M206 320 Q540 300 874 320" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/></svg>
+ <div class="a" style="left:250px;top:372px;width:640px;height:420px;perspective:1400px">
+  <div class="a" style="inset:0;border-radius:10px;background:#fff;box-shadow:0 40px 80px rgba(0,60,90,.35);color:var(--ink);padding:26px 36px 0">
+   <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:800 46px Poppins;letter-spacing:-.02em;color:#6d28d9">Janeiro</span><span style="font:700 36px Poppins;color:#1a1326">2027</span></div>
+   <div style="display:grid;grid-template-columns:repeat(7,1fr);row-gap:0;margin-top:4px">${g}</div>
+  </div>
+  ${furos}
+ </div>
+ ${L(84,262)}
+ ${T(84,824,912,78,'Quando o seu negócio<br>volta em 2027&#8202;?','color:var(--n);text-align:center;letter-spacing:0')}
+ ${P(84,1006,912,38,'Vote na enquete aqui embaixo.','color:#06303d;text-align:center;font-weight:600')}`},
+
+/* 4) SEX 01/01 18h · Atendimento na prática · tatuagem (Bloco 2) · objeto: conversa decalcada em papel stencil de tatuagem */
+sex1(){
+ const ink='#3a14b8';
+ const b=(lado,t,nome='')=>`<div style="display:flex;flex-direction:column;align-items:${lado=='c'?'flex-start':'flex-end'};margin:0 0 22px">${nome?`<div style="font:500 26px Inter;color:${ink};margin:0 8px 6px 0;opacity:.85">${nome}</div>`:''}<div style="max-width:${lado=='c'?700:760}px;border:4.5px solid ${ink};border-radius:${lado=='c'?'8px 40px 40px 40px':'40px 8px 40px 40px'};padding:18px 30px 20px;font:500 40px/1.28 Inter;${lado=='t'?'background:#b99bff;color:#160a40;text-shadow:none':'color:'+ink}">${t}</div></div>`;
+ /* flor em traço fino, como um desenho de stencil */
+ const flor=()=>{let p='';for(let i=0;i<6;i++){const a=i*60;p+=`<path transform="rotate(${a} 0 0)" d="M0 -8 C 30 -40, 34 -92, 0 -118 C -34 -92, -30 -40, 0 -8Z" fill="none" stroke="${ink}" stroke-width="3"/><path transform="rotate(${a} 0 0)" d="M0 -22 C 10 -50, 10 -78, 0 -96" fill="none" stroke="${ink}" stroke-width="2"/>`}
+  return `<svg class="a" style="left:780px;top:1340px;overflow:visible" width="240" height="240"><g transform="translate(120 110) scale(.68)">${p}<circle r="16" fill="none" stroke="${ink}" stroke-width="3"/><circle r="5" fill="${ink}"/><path d="M8 15 C 40 70, 30 120, 70 170" fill="none" stroke="${ink}" stroke-width="3"/><path d="M36 92 C 70 70, 96 86, 108 66 C 76 56, 50 66, 36 92Z" fill="none" stroke="${ink}" stroke-width="3"/></g></svg>`};
+ return `<div class="a" style="inset:0;background:#221d2b"></div>
+ <div class="a" style="left:-40px;top:140px;width:1190px;height:1660px;background:linear-gradient(135deg,#6b3df0,#3d1fa6);transform:rotate(-2.4deg);box-shadow:0 40px 90px rgba(0,0,0,.6)"></div>
+ <div class="a" style="left:-70px;top:120px;width:1110px;height:1650px;transform:rotate(1deg);background:linear-gradient(160deg,rgba(240,232,255,.93),rgba(222,208,252,.9) 60%,rgba(214,198,250,.9));box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 0 120px rgba(124,58,237,.12)">
+  <div class="a" style="inset:0;filter:url(#grao);opacity:.12;background:#777"></div>
+ </div>
+ <div class="a" style="left:0;top:0;width:1080px;height:1920px;filter:url(#tinta);text-shadow:0 0 1.4px rgba(70,30,220,.55)">
+  <div class="a t" style="left:100px;top:262px;white-space:nowrap;padding:6px 16px;border:3.5px solid ${ink};border-radius:8px;transform:rotate(-2deg);font:700 26px Poppins;letter-spacing:.08em;color:${ink}">ESTÚDIO DE TATUAGEM</div>
+  ${T(100,342,840,72,'Tatuagem grande<br>começa na avaliação.',`color:${ink}`)}
+  <div class="a t" style="left:100px;top:530px;width:880px">
+   ${b('c','Oi! Quero fechar o braço. Como marco a avaliação?')}
+   ${b('t','Tenho quarta, dia 6, às 14h ou às 17h. Qual prefere?','Thays · atendente de IA')}
+   ${b('c','14h!')}
+   <div style="font:600 34px Inter;color:${ink};margin-top:6px">Avaliação marcada: qua, 6/1, 14h</div>
+  </div>
+  ${P(100,1130,880,32,'Quem respondeu foi a Thays, atendente de IA da CH, com o que o Estúdio Nanquim Lunar cadastrou.',`color:${ink}`)}
+  ${Q(100,1240,640,42,'Qual pergunta mais chega ao seu estúdio? Conte aqui.',`color:${ink}`)}
+  ${flor()}
+ </div>
+ ${P(100,1540,640,28,'Conversa ilustrativa. Nomes de exemplo.','color:#2e1a7a')}${L(924,262,'width:56px;height:56px;border-radius:15px;font-size:22px')}`},
+
+/* 5) SÁB 02/01 11h · Produto CH: a Thays · energia solar (Bloco 3) · objeto: painel solar com as dúvidas de sempre nas células */
+sab1(){
+ const Qs={0:'Funciona em dia nublado?',4:'Quanto tempo leva a instalação?',7:'Meu telhado aguenta?'};
+ let cel='';for(let i=0;i<12;i++){const t=Qs[i];
+  cel+=`<div style="position:relative;border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#13336e,#0a1f4a 55%,#071634);box-shadow:inset 0 0 0 2px rgba(190,205,230,.35)">
+   <div class="a" style="inset:0;background:repeating-linear-gradient(90deg,transparent 0 68px,rgba(200,212,235,.32) 68px 71px),repeating-linear-gradient(0deg,transparent 0 44px,rgba(120,150,200,.12) 44px 46px)"></div>
+   <div class="a" style="inset:0;background:linear-gradient(125deg,rgba(255,255,255,.14),transparent 38%,transparent 70%,rgba(255,190,110,${i<3?'.10':'.04'}))"></div>
+   ${t?`<div class="a t" style="inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:700 34px/1.18 Inter;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)">${t}</div>`:''}</div>`}
+ return `<div class="a" style="inset:0;background:#05010f"></div>
+ <div class="a" style="right:-260px;top:280px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.55),rgba(255,150,60,.18) 35%,transparent 68%)"></div>
+ <div class="a" style="right:40px;top:440px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#fff6dc,#ffc46e 55%,rgba(255,170,70,0) 72%)"></div>
+ ${L(932,262)}
+ ${T(84,262,912,62,'O sol já está no telhado.<br>As dúvidas chegam<br>no WhatsApp.','text-align:center;color:#fff')}
+ <div class="a" style="left:90px;top:500px;width:900px;height:740px;perspective:1800px">
+  <div style="width:900px;height:740px;transform:rotateX(10deg) rotateZ(-2deg);transform-origin:50% 100%;padding:18px;border-radius:14px;background:linear-gradient(135deg,#e9edf3,#9aa3b2 40%,#dfe4ec 60%,#8c95a5);box-shadow:0 60px 110px rgba(0,0,0,.8),0 0 0 2px rgba(255,255,255,.2) inset">
+   <div style="display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:10px;height:100%;background:#c7cdd7;padding:10px;border-radius:6px">${cel}</div>
+  </div>
+ </div>
+ ${P(70,1280,940,32,'A Thays, atendente de IA da CH, responde com o que<br>você cadastrou e avisa você quando o cliente<br>está pronto para fechar.','color:#cbd5e1;text-align:center;letter-spacing:-.01em')}
+ ${Q(84,1434,912,38,'Teste a Thays com as dúvidas<br>dos seus clientes · <span style="color:var(--c)">link na bio</span>','text-align:center;color:#fff')}
+ ${P(84,1552,912,26,'Perguntas de exemplo.','color:#9d94bd;text-align:center')}`},
+
+/* 6) DOM 03/01 18h · ENQUETE manual · dica prática · objeto: carimbo de preço gasto + impressões repetidas; figurinha no meio */
+dom1e(){
+ const imp=(x,y,r,op,f)=>`<text x="${x}" y="${y}" transform="rotate(${r} ${x} ${y})" font-family="Poppins" font-weight="800" font-size="64" fill="#5b21b6" opacity="${op}" filter="url(#${f})">R$ 45,00</text><rect x="${x-18}" y="${y-62}" width="330" height="86" rx="10" transform="rotate(${r} ${x} ${y})" fill="none" stroke="#5b21b6" stroke-width="5" opacity="${op}" filter="url(#${f})"/>`;
+ return `<div class="a" style="inset:0;background:linear-gradient(180deg,#2a0b5e,#05010f)"></div>
+ ${T(110,262,860,74,'Quantas vezes por<br>dia você repete<br>o mesmo preço?','color:#fff;text-align:center')}
+ ${P(84,518,912,40,'Vote na enquete aqui embaixo.','color:#cbbdf0;font-weight:600;text-align:center')}
+ <div class="a" style="left:-40px;top:640px;width:1160px;height:1400px;transform:rotate(-2deg);background:#f4f0fc;box-shadow:0 -20px 60px rgba(0,0,0,.45)"><div class="a" style="inset:0;filter:url(#grao);opacity:.12;background:#777"></div></div>
+ <svg class="a" style="left:0;top:0" width="1080" height="1920">
+  <defs>
+   <filter id="f1"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.6"/><feComposite in="SourceGraphic" operator="in"/></filter>
+   <filter id="f2"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.2 1.7"/><feComposite in="SourceGraphic" operator="in"/></filter>
+   <filter id="f3"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4.5 1.9"/><feComposite in="SourceGraphic" operator="in"/></filter>
+   <linearGradient id="mad" x1="0" x2="1"><stop stop-color="#7a4a2a"/><stop offset=".5" stop-color="#a8703f"/><stop offset="1" stop-color="#6a3e22"/></linearGradient>
+   <radialGradient id="bola" cx=".35" cy=".3"><stop stop-color="#c58a55"/><stop offset="1" stop-color="#5e3418"/></radialGradient>
+  </defs>
+  <g transform="translate(10 1278) scale(.62) translate(0 -1290)">${imp(100,1300,-6,.9,'f1')}${imp(140,1400,-3,.75,'f2')}${imp(96,1494,-7,.55,'f3')}</g>
+  <g transform="translate(850 1332) rotate(-18) scale(.46)">
+   <ellipse cx="0" cy="168" rx="190" ry="26" fill="rgba(20,0,40,.28)"/>
+   <rect x="-160" y="40" width="320" height="120" rx="10" fill="#2b1028"/>
+   <rect x="-150" y="48" width="300" height="104" rx="8" fill="#4a1d42"/>
+   <text x="0" y="122" text-anchor="middle" transform="scale(-1 1)" font-family="Poppins" font-weight="800" font-size="58" fill="#6d3aa8" opacity=".9" filter="url(#f1)">R$ 45,00</text>
+   <rect x="-170" y="-20" width="340" height="62" rx="8" fill="url(#mad)"/>
+   <rect x="-170" y="-20" width="340" height="10" rx="5" fill="#c9905c" opacity=".6"/>
+   <rect x="-34" y="-150" width="68" height="134" rx="14" fill="url(#mad)"/>
+   <circle cx="0" cy="-176" r="66" fill="url(#bola)"/>
+   <ellipse cx="-20" cy="-198" rx="22" ry="12" fill="#e2b07e" opacity=".5"/>
+  </g>
+ </svg>
+  ${P(84,1444,840,38,'<b style="color:#7c3aed;font-family:Poppins;font-weight:800">Dica:</b> salve a sua tabela de preços como resposta rápida.','color:#2a0b5e;line-height:1.3;font-weight:500')}
+ ${P(84,1554,600,26,'Valor de exemplo.','color:#5b4a86')}${L(940,1536,'width:56px;height:56px;border-radius:15px;font-size:22px')}`}
+};
+const id=new URLSearchParams(location.search).get('id');
+r.innerHTML=`<section class="k">${S[id]()}</section>`;
+</script></body></html>

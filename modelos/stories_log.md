@@ -100,3 +100,15 @@ Regra de criação: uma ideia e um objeto por peça, sem repetir o molde "fundo 
 - ter 18h05 "Quanto custa? É um talvez" · qua 10h senha A47 · qua 18h05 fita métrica, 4 cm · qui 11h 180 conversas, ache a cliente de março · qui 18h quem pegar o celular lava a louça · sex 10h 25/12 9h40 (Doces da Lu) · sex 18h amigo secreto, Indique e Ganhe · sáb 11h neon aberto 24 horas · dom 18h mande "oi" para o seu negócio, 04:37
 - Feed: Natal "a melhor notificação é a campainha" (24/12 10h). Ano Novo com o Caio de meio corpo (31/12 10h, ok dele em 22/12).
 - Arquivos: 2026-12/nivel2/. Legendas: modelos/legendas_nivel2_2026-12-22.md
+
+## Semana de 28/12/2026 a 03/01/2027 (2026-12/stories_2026-12-28/; HTML modelos/stories_2026-12-28.html)
+Regra F do Caio: 6 stories, no máximo 1 por dia, 2 enquetes. Segunda sem story (reels "Eu não existo" às 18h).
+| Data | Hora | Arquivo | Série | Nicho e bloco | Tema | Chamada / status |
+|---|---|---|---|---|---|---|
+| 29/12 | 10h | 2026-12/stories_2026-12-28/ter1.jpg | Dica rápida | Ar-condicionado · bloco 3 | Antes do orçamento, peça a foto da etiqueta (12.000 BTU/h) | Qual foto você sempre precisa pedir? Responda este story · nota 10, automático |
+| 30/12 | 10h | 2026-12/stories_2026-12-28/qua1.jpg | Por dentro do sistema | Trancistas · bloco 1 (só sistema) | Box braids, nagô ou fulani? Link com fotos e sinal | Agende uma demonstração do módulo de tranças · link na bio · aguarda ok do Caio (5 rodadas, menor nota 9) |
+| 31/12 | 11h | 2026-12/stories_2026-12-28/qui1e.jpg | Sua vez (virada) | Geral | Quando o seu negócio volta em 2027? (Dia 2 ou 4 / Entre os dias 5 e 10 / Depois do dia 10 / Nem parei) | enquete manual (Caio) · nota 10 |
+| 01/01 | 18h | 2026-12/stories_2026-12-28/sex1.jpg | Atendimento na prática | Tatuagem · bloco 2 | Tatuagem grande começa na avaliação (Estúdio Nanquim Lunar, fictício) | Qual pergunta mais chega ao seu estúdio? Conte aqui · aguarda ok do Caio (menor nota 9) |
+| 02/01 | 11h | 2026-12/stories_2026-12-28/sab1.jpg | Thays | Energia solar · bloco 3 | O sol já está no telhado. As dúvidas chegam no WhatsApp (painel com dúvidas) | Teste a Thays com as dúvidas dos seus clientes · link na bio · aguarda ok do Caio (menor nota 9) |
+| 03/01 | 18h | 2026-12/stories_2026-12-28/dom1e.jpg | Dica de domingo + enquete | Geral | Quantas vezes por dia você repete o mesmo preço? (Nenhuma / De 1 a 5 / De 6 a 20 / Perdi a conta) + dica de resposta rápida | enquete manual (Caio) · aguarda ok do Caio (menor nota 9) |
+Motivos usados nesta semana (não repetir por 4 semanas): etiqueta técnica com valor circulado, calendário de parede, conversa em papel stencil com balões, painel solar com perguntas, carimbo de preço.
