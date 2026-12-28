@@ -22,12 +22,12 @@ Fim de ano tem turista, tem gente de fora e tem mensagem em outra língua chegan
 
 A Thays, atendente de IA da CH, responde no idioma do cliente, tira dúvidas com o que você cadastrou e marca o horário.
 
-Dá para contratar só a Thays ou o combo com o sistema de gestão CH Intelligence.
-
 Já chegou cliente falando outro idioma aí? Conte qual.
 
 Teste grátis por 15 dias: link na bio.
 
 Conversa ilustrativa. A Thays é uma personagem virtual criada com IA.
 
-#whatsapp #turismo #inteligenciaartificial #pequenosnegocios #brasilia
+#whatsapp #idiomas #inteligenciaartificial #pequenosnegocios #brasilia
+
+(28/12/2026: linha do combo e #turismo retiradas da legenda de 30/12 pela regra de nichos de 25/12.)
