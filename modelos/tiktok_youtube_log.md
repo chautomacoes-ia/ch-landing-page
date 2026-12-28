@@ -386,7 +386,7 @@ Para ter 22/12 e qua 23/12, usar os vídeos novos: 2026-12/reels_thays_fora_do_h
 ## Semana de 28/12/2026
 Só 1 vídeo nesta semana: não há outro reels recente forte que ainda não tenha ido para essas redes. O "três idiomas" (Instagram 30/12) ficou de fora porque repete o tema do vídeo do turista de 11/12 e o formato do vídeo falado de 22/12; pode entrar depois de 08/01. thays_dois_procedimentos promete confirmação na véspera e reels_thays_apresenta repete a apresentação já postada. Regra do Caio de 23/12: não completar número com peça fraca.
 
-### Seg 28/12 20h · reels_thays_eu_nao_existo.mp4 (o mesmo reels do Instagram das 18h; a Thays fala no vídeo: marcar IA)
+### Seg 28/12 20h · reels_thays_eu_nao_existo.mp4 (ok do Caio em 28/12, nota 9; lembrete 19h40; o mesmo reels do Instagram das 18h; a Thays fala no vídeo: marcar IA)
 TikTok:
 Ela não toma café, não tira férias e responde no WhatsApp do seu negócio.
 

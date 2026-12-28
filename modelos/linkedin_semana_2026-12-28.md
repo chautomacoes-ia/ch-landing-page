@@ -1,4 +1,5 @@
 # LinkedIn do Caio — semana 28/12/2026 a 03/01/2027 (terça e quinta às 8h30)
+Status: os dois agendados no n8n com o ok do Caio em 28/12 (notas 9 e 8 após 5 rodadas).
 
 ## Ter 29/12 8h30 · chave 2026-12-29-sistema-so-com-modulo · estrutura: opinião
 Tema: Por que o sistema da CH só é oferecido onde tem módulo próprio
