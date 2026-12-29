@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chautomacoes.com.br/sitemap.xml
