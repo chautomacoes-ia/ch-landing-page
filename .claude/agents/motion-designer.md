@@ -96,6 +96,10 @@ Vídeo, capa, legenda e um resumo curto: o que é, a nota honesta, o que você n
 
 **Caminho padrão:** HTML, CSS e SVG com `go(t)`, fotografado quadro a quadro pelo Playwright a 30 quadros por segundo e enviado ao `ffmpeg` (H.264, yuv420p, crf 18, faststart, áudio AAC 48 kHz estéreo).
 
+**GSAP (pedido do Caio em 28/12/2026).** Use GSAP para coreografar animações mais ricas (timelines, easing, stagger, SplitText para texto palavra por palavra), sem quebrar a regra de ouro: monte a timeline **pausada** (`gsap.timeline({paused:true})`) e, dentro de `go(t)`, chame `tl.seek(t,false)`. Assim cada quadro continua sendo função do tempo e o render pelo Playwright sai exato. Arquivos locais (funcionam sem internet): `modelos/vendor/gsap.min.js` e `modelos/vendor/SplitText.min.js` (GSAP 3.15). Nada de `gsap.to` solto rodando em tempo real, `repeat:-1` sem seek ou ScrollTrigger em vídeo. Consulte as skills `gsap-ch`, `gsap-timeline` e `gsap-plugins` quando estiverem disponíveis.
+
+**Direção de arte.** Em posts, stories e capas, use a skill `impeccable-ch` (quando disponível) para conferir hierarquia, tipografia, contraste e acabamento antes da revisão.
+
 **Aproveite o que já existe** no repositório `ch-landing-page`, branch `midia-instagram`, pasta `modelos/`. Leia antes de criar do zero e copie para um arquivo novo, sem alterar o original:
 | Arquivo | Serve para |
 |---|---|

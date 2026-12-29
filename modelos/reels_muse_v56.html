@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="edl_2026-12-28.js"></script><style>
+/* Vídeos 5 (sussurro) e 6 (ano organizado) da Thays. Cópia adaptada de reels_muse.html. go(t) puro. */
+*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;background:#05010f;color:#fff;overflow:hidden;font-family:Inter}
+.a{position:absolute}.p{font-family:Poppins;font-weight:800;letter-spacing:-.03em}
+#w{left:0;top:0;width:1080px;height:1920px;transform-origin:540px 300px}#w>*{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#cap{left:130px;width:820px;top:1236px;text-align:center;line-height:1.1;text-shadow:0 4px 26px rgba(0,0,0,.75)}
+#cap b{display:inline-block;font:inherit;margin:0 .13em;position:relative}
+#logo{left:80px;top:170px;padding:13px 26px;border-radius:99px;background:rgba(9,2,26,.9);box-shadow:0 0 0 2px rgba(139,92,246,.7);font:700 32px Poppins}#logo i{font-style:normal;color:#00d4ff}
+#ia{left:0;width:1080px;top:1500px;text-align:center;font-size:30px;color:#efe8ff}#ia span{background:rgba(5,1,15,.6);padding:7px 16px;border-radius:13px}
+.bub{font:500 38px/1.25 Inter;padding:22px 30px;border-radius:34px;box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.chip{font:700 36px Poppins;padding:16px 28px;border-radius:99px;white-space:nowrap}
+</style></head><body><div class="a" id="w"><img id="f"><div id="tint"></div></div>
+<div class="a" id="sweep" style="inset:0"></div><div class="a" id="grad" style="inset:0"></div><div class="a" id="vig" style="inset:0"></div>
+<div id="x"></div><div class="a p" id="cap"></div><div class="a" id="logo"><i>CH</i> Automações</div><div class="a" id="ia"></div><div class="a" id="fl" style="inset:0;background:#fff;opacity:0"></div><script>
+const Q=new URLSearchParams(location.search),V=+Q.get('v'),SP=Q.get('sp'),D=EDL[V],CAPA=Q.get('capa');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,b)=>cl((t-a)/(b-a)),e=x=>1-Math.pow(1-x,3),mix=(a,b,k)=>a+(b-a)*k;
+const pop=(t,a)=>{const k=cl((t-a)/.34);return t<a?0:1-Math.exp(-7*k)*Math.cos(9*k)};
+const out=(t,a,d=.2)=>1-e(p(t,a,a+d)); // saída mais rápida que a entrada
+const M=r=>{for(let i=0;i<D.seg.length;i++)if(r>=D.seg[i][0]-1e-6&&r<=D.seg[i][1]+1e-6)return D.off[i]+r-D.seg[i][0];throw 'fora '+r};
+const Z=V==5?[1.0,1.04,1.08,1.14,1.06,1.02,1.09]:[1.03,1.12,1.05,1.0,1.08,1.12,1.04];
+// ícone de alto-falante mudo (SVG, sem depender de emoji)
+const MUTE=`<svg width="34" height="34" viewBox="0 0 24 24" style="vertical-align:-7px;margin-right:10px"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#cfd8ff"/><path d="M16 9l5 6M21 9l-5 6" stroke="#ff6b8a" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+const CHK=`<svg width="30" height="30" viewBox="0 0 24 24" style="vertical-align:-5px"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function cal(x,y,s,big,top,bot,extra=''){return `<div class="a" style="left:${x}px;top:${y}px;width:230px;height:250px;border-radius:30px;background:#fff;color:#12062b;box-shadow:0 26px 60px rgba(0,0,0,.45);overflow:hidden;transform-origin:50% 0;transform:${s}">
+ <div style="height:62px;background:linear-gradient(120deg,#7c3aed,#9d4edd);color:#fff;font:700 28px/62px Poppins;text-align:center;letter-spacing:.06em">${top}</div>
+ <div class="p" style="font-size:118px;line-height:128px;text-align:center">${big}</div><div style="font:700 25px Poppins;text-align:center;color:#7c3aed;letter-spacing:.08em">${bot}</div>${extra}</div>`}
+window.go=async t=>{
+ let s=0;while(s<D.seg.length-1&&t>=D.off[s+1]-.0005)s++;const st=D.seg[s][0]+t-D.off[s],n=String(cl(Math.floor(st*24+.02)+1,1,720)).padStart(4,'0');
+ f.src=`file://${SP}/m${V}/${n}.jpg`;await f.decode();
+ const k=(t-D.off[s])/(D.seg[s][1]-D.seg[s][0]);w.style.transform=`scale(${Z[s]+.03*k})`;
+ let h='',av='Personagem virtual criada com IA',ilu=0;f.style.filter='';tint.style.cssText='';vig.style.background='';sweep.style.background='';fl.style.opacity=0;
+ grad.style.background='linear-gradient(180deg,rgba(5,1,15,.45),transparent 17%,transparent 50%,rgba(5,1,15,.8) 66%,#05010f 86%)';
+ let whisper=false;
+ if(V==5){
+  const T=D.turn,g=1-e(p(t,T,T+.45)); // 1 = modo documentário, 0 = aberto
+  whisper=t<T;
+  if(g>0){f.style.filter=`brightness(${mix(1,.66,g)}) saturate(${mix(1,.55,g)}) contrast(${mix(1,1.06,g)})`;
+   tint.style.cssText=`background:rgba(40,80,190,${.30*g});mix-blend-mode:soft-light`;
+   vig.style.background=`radial-gradient(ellipse 75% 55% at 50% 38%,transparent 45%,rgba(2,4,20,${.7*g}) 100%)`}
+  fl.style.opacity=.28*(1-e(p(t,T,T+.25)))*(t>=T?1:0);
+  // selo
+  if(t<T+.25&&!CAPA){const q=e(p(t,.1,.45))*out(t,T,.25);h+=`<div class="a" style="right:150px;top:1142px;padding:12px 22px;border-radius:99px;background:rgba(6,10,30,.78);border:2px solid rgba(160,180,255,.45);font:600 28px Inter;color:#dfe6ff;opacity:${q};transform:translateY(${(1-q)*14}px)">${MUTE}modo documentário <span style="display:inline-block;width:13px;height:13px;border-radius:9px;background:#ff4d6d;margin-left:10px;vertical-align:2px;opacity:${Math.floor(t*1.6)%2?0.25:1}"></span></div>`}
+  // bolha da cliente: digitando... -> pergunta
+  const b0=M(3.94),bq=M(8.28),bo=M(13.04);
+  if(t>=b0-.1&&t<bo+.25){ilu=1;const q=pop(t,b0-.1)*out(t,bo,.22),asked=t>=bq;
+   const dots=[0,1,2].map(i=>`<span style="display:inline-block;width:16px;height:16px;border-radius:9px;background:#8a7fa8;margin:0 5px;transform:translateY(${-7*Math.max(0,Math.sin(t*9-i*1.1))}px)"></span>`).join('');
+   const body=asked?`<span style="display:inline-block;transform:scale(${.85+.15*pop(t,bq)})">Quanto custa a escova?</span>`:`<span style="display:inline-block;padding:6px 0">${dots}</span>`;
+   h+=`<div class="a bub" style="left:90px;top:960px;background:#fff;color:#12062b;border-bottom-left-radius:8px;transform:scale(${q});transform-origin:0 100%">${body}</div>`}
+  // resposta da Thays (voz aberta)
+  const r0=M(10.60);
+  if(t>=r0&&t<bo+.25){const q=pop(t,r0)*out(t,bo,.22);h+=`<div class="a bub" style="right:170px;top:1078px;max-width:600px;background:linear-gradient(120deg,#7c3aed,#9d4edd);color:#fff;border-bottom-right-radius:8px;transform:scale(${q});transform-origin:100% 100%">A escova é R$ 60. Tenho 14h ou 16h amanhã.</div>`}
+  // horário marcado
+  const m0=M(13.58),m1=M(15.05)-.02;
+  if(t>=m0-.05&&t<m1){ilu=1;const q=pop(t,m0-.05)*out(t,m1-.2,.2);h+=`<div class="a chip" style="left:540px;top:1040px;background:#00d4ff;color:#05010f;box-shadow:0 0 60px rgba(0,212,255,.55);transform:translateX(-50%) scale(${q})">${CHK} Horário marcado</div>`}
+ }else{
+  grad.style.background='linear-gradient(180deg,rgba(5,1,15,.38),transparent 16%,transparent 52%,rgba(20,6,50,.72) 66%,#0b0320 86%)';
+  // varredura de luz quente nas emendas (esconde o corte)
+  for(const c of D.off.slice(1)){const u=p(t,c-.06,c+.3);if(u>0&&u<1){const a=Math.sin(Math.PI*cl(u*1.6))*(u<.625?1:0)+(u>=.625?0:0),g2=(u<.3?u/.3:1-(u-.3)/.7);sweep.style.background=`radial-gradient(ellipse 78% 62% at 50% 34%,transparent 70%,rgba(255,240,215,${.28*g2}) 90%,rgba(255,246,230,${.45*g2}) 100%)`}}
+  // calendário: segunda, 4 de janeiro
+  const k0=M(0.40)-.15,k1=M(5.40)-.02;
+  if(t>=k0&&t<k1){const q=e(p(t,k0,k0+.38)),o=out(t,k1-.22,.2);h+=cal(90,955,`perspective(900px) rotateX(${(1-q)*-95+(1-o)*90}deg) scale(${.9+.1*q})`,'4','JANEIRO','SEGUNDA')}
+  // todo mundo chamou: mensagens chegando juntas
+  const n0=M(6.68),n1=M(8.60)-.02;
+  const MS=[['Bom dia! Voltaram?',86,950],['Tem horário hoje?',470,935],['Quanto fica?',600,1050],['Oi!!',95,1065],['Ainda dá para marcar?',300,1128],['Alô? 👀',760,1128]];
+  if(t>=n0-.05&&t<n1){ilu=2;MS.forEach(([m,x,y],i)=>{const a=n0-.05+i*.16;if(t>=a){const oo=out(t,n1-.2,.2);if(oo<.2)return;const q=pop(t,a)*(.6+.4*oo),sh=Math.sin(t*31+i*2)*2.5*(t<n1-.3?1:0);
+   h+=`<div class="a" style="left:${Math.min(x,930-12*m.length-120)}px;top:${y}px;white-space:nowrap;font:600 31px Inter;padding:14px 22px 14px 18px;border-radius:26px;background:#fff;color:#12062b;box-shadow:0 16px 36px rgba(0,0,0,.35);opacity:${cl((oo-.2)/.5)};transform:translate(${sh}px,0) scale(${q});transform-origin:0 100%"><span style="display:inline-block;width:14px;height:14px;border-radius:8px;background:#25d366;margin-right:12px"></span>${m.replace('👀','<span style="font-family:\'Noto Color Emoji\'">👀</span>')}</div>`}})}
+  // CH Intelligence: clientes, agenda e financeiro em um só lugar
+  const i0=M(10.58)-.05,i1=M(14.86)-.02;
+  if(t>=i0&&t<i1){const q=pop(t,i0),o=out(t,i1-.22,.2),done=e(p(t,M(14.04),M(14.04)+.3));
+   const items=[['Clientes',11.79],['Agenda',12.50],['Financeiro',13.08]].map(([w,r],i)=>{const a=M(r)-.05,u=pop(t,a);return `<div class="chip" style="display:inline-block;font-size:31px;padding:12px 22px;margin:0 7px;background:${done>.5?'#00d4ff':'rgba(124,58,237,.35)'};color:${done>.5?'#05010f':'#fff'};border:2px solid ${done>.5?'#00d4ff':'#9d4edd'};opacity:${u>0?1:0};transform:translateY(${(1-u)*40}px) scale(${.6+.4*u})">${w}</div>`}).join('');
+   h+=`<div class="a" style="left:540px;top:935px;width:740px;padding:24px 0 22px;border-radius:40px;background:rgba(12,4,32,.9);border:3px solid ${done>0?`rgba(0,212,255,${.4+.6*done})`:'#7c3aed'};box-shadow:0 0 ${70*done}px rgba(0,212,255,.45),0 26px 60px rgba(0,0,0,.5);text-align:center;transform:translateX(-50%) scale(${q*o})">
+    <div class="p" style="font-size:44px;margin-bottom:20px"><span style="color:#00d4ff">CH</span> Intelligence ${done>0?`<span style="display:inline-block;color:#00d4ff;transform:scale(${pop(t,M(14.04))})">${CHK}</span>`:''}</div><div style="white-space:nowrap">${items}</div><div style="font:500 26px/1.3 Inter;color:#d6ccff;margin-top:16px;opacity:${e(p(t,i0+.2,i0+.5))}">Para salões, clínicas, academias<br>e outros nichos com módulo</div></div>`}
+  // contrate só o sistema, ou combine comigo
+  const o0=M(15.80)-.05,o2=M(16.60)-.05,o1=M(18.15)-.02;
+  if(t>=o0&&t<o1){const q=pop(t,o0),o=out(t,o1-.2,.18),q2=pop(t,o2);
+   h+=`<div class="a chip" style="left:${q2>0?296:540}px;top:1010px;background:rgba(18,6,43,.9);border:3px solid #8b5cf6;transform:translateX(-50%) scale(${q*o})">Só o sistema</div>`;
+   if(t>=o2)h+=`<div class="a" style="left:512px;top:1032px;font:700 34px Poppins;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);transform:translateX(-50%);opacity:${q2*o}">ou</div><div class="a chip" style="left:742px;top:1010px;background:linear-gradient(120deg,#7c3aed,#9d4edd);border:3px solid #d6bcff;box-shadow:0 0 50px rgba(157,78,221,.6);transform:translateX(-50%) scale(${q2*o})">Sistema + Thays</div>`}
+  // comece o ano organizado: o calendário volta, agora em ordem
+  const g0=M(20.70)-.1,g1=M(22.60)-.02;
+  if(t>=g0&&t<g1){const q=e(p(t,g0,g0+.38)),o=out(t,g1-.22,.2),ck=pop(t,M(21.55));
+   h+=cal(90,955,`perspective(900px) rotateX(${(1-q)*-95+(1-o)*90}deg) scale(${.9+.1*q})`,'2027','JANEIRO',`<span style="display:inline-block;color:#00b8de;transform:scale(${ck})">${CHK.replace('width="30" height="30"','width="24" height="24"')}</span> EM ORDEM`).replace('font-size:118px;line-height:128px','font-size:66px;line-height:128px')}
+ }
+ let av2='';if(ilu==1)av2='Conversa ilustrativa. Valores de exemplo.';if(ilu==2)av2='Mensagens ilustrativas.';
+ // legenda palavra por palavra
+ let C='';const c0=D.card[0];
+ if(!CAPA&&t<c0-.05)for(let i=0;i<D.caps.length;i++){const q=D.caps[i],a=q[0][0][1]-.08,lastEnd=q[q.length-1].slice(-1)[0][2];
+  const z=Math.min(i<D.caps.length-1?D.caps[i+1][0][0][1]-.08:c0-.05,...(V==5&&q[0][0][0]=='Mesmo'?[]:D.off.filter(o=>o>a+.05&&o>=lastEnd-.05)),V==5&&q[0][0][0]=='Mesmo'?99:lastEnd+.9);
+  if(t>=a&&t<z){const len=Math.max(...q.map(l=>l.map(w=>w[0]).join(' ').length));const wz=V==5&&q[0][0][1]<D.turn;
+   cap.style.fontSize=(wz?Math.min(76,1150/len):Math.min(92,1275/len))+'px';cap.style.fontWeight=wz?500:800;cap.style.fontStyle=wz?'italic':'normal';cap.style.letterSpacing=wz?'.01em':'-.03em';
+   C=q.map(l=>`<div>${l.map(([w,b,,hl])=>{const u=e(p(t,b-.07,b+.12));const col=wz?(hl?'#9fe9ff':'#d9d2f5'):(hl?'#00d4ff':'#fff');
+    const ul=(V==6&&hl)?`<i style="position:absolute;left:0;bottom:-.06em;height:.09em;border-radius:9px;background:#00d4ff;width:${100*e(p(t,b+.05,b+.32))}%"></i>`:'';
+    return `<b style="color:${col};opacity:${u};transform:translateY(${(1-u)*22}px) scale(${.92+.08*u})">${w}${ul}</b>`}).join('')}</div>`).join('')}}
+ cap.innerHTML=C;
+ // cartão final: linha 1 em "Teste grátis", linha 2 em "O link está na bio"; depois fica parado
+ if(!CAPA&&t>=c0-.05){const q1=pop(t,c0-.05),q2=pop(t,D.card[1]-.05),hh=e(p(t,D.card[1]-.05,D.card[1]+.2));
+  if(V==5)h+=`<div class="a" style="left:540px;top:1196px;width:700px;padding:30px 34px 30px 64px;border-radius:26px;background:#ffffff;color:#12062b;box-shadow:0 28px 70px rgba(0,0,0,.55);transform:translateX(-50%) scale(${q1});overflow:visible">
+   <div class="a" style="left:0;top:0;bottom:0;width:26px;border-radius:26px 0 0 26px;background:linear-gradient(180deg,#00d4ff,#7c3aed)"></div>
+   <div class="p" style="font-size:54px;line-height:1.08;letter-spacing:-.025em">Teste grátis<br>por <span style="color:#7c3aed">15 dias</span></div>
+   <div style="height:${84*hh}px;overflow:visible"><div style="display:inline-block;margin-top:20px;font:700 34px Poppins;padding:10px 22px;border-radius:12px;background:#00d4ff;color:#05010f;transform:rotate(-3deg) scale(${q2});transform-origin:0 50%;opacity:${q2>0?1:0}">O link está na bio ↑</div></div></div>`;
+  else{const mv=e(p(t,c0-.05,c0+.3));
+   h+=`<div class="a p" style="left:540px;top:${mix(1236,975,mv)}px;width:900px;text-align:center;font-size:${mix(85,66,mv)}px;line-height:1.1;letter-spacing:-.03em;text-shadow:0 4px 26px rgba(0,0,0,.75);transform:translateX(-50%)"><div>Comece o</div><div>ano <span style="color:#00d4ff;position:relative">organizado.<i style="position:absolute;left:0;bottom:-.06em;height:.09em;width:100%;border-radius:9px;background:#00d4ff"></i></span></div></div>`;
+   h+=`<div class="a" style="left:540px;top:1168px;width:760px;padding:22px 30px 0;border-radius:44px;background:#f4f0fc;color:#12062b;box-shadow:0 30px 80px rgba(0,0,0,.45);text-align:center;transform:translateX(-50%) scale(${pop(t,c0+.22)})">
+   <div class="p" style="font-size:64px;line-height:1.05;letter-spacing:-.025em">Teste grátis<br>por <span style="color:#7c3aed">15 dias</span></div>
+   <div style="overflow:hidden;height:${(22+124*hh)}px"><div class="p" style="display:inline-block;margin-top:18px;font-size:40px;padding:16px 36px;border-radius:99px;background:linear-gradient(120deg,#7c3aed,#9d4edd);color:#fff;letter-spacing:-.02em;opacity:${q2>0?1:0};transform:scale(${q2})">O link está na bio <span style="color:#00d4ff">↑</span></div></div></div>`}}
+ if(CAPA){cap.style.fontStyle='normal';cap.style.fontWeight=800;cap.style.letterSpacing='-.03em';cap.style.fontSize='84px';cap.style.top='1120px';cap.style.left='60px';cap.style.width='960px';cap.style.whiteSpace='nowrap';if(V==6){h='';av='Personagem virtual criada com IA'}
+  cap.innerHTML=V==5?'Shhh… tem cliente<br><span style="color:#00d4ff">digitando.</span>':'Todo mundo voltou<br><span style="color:#00d4ff">ao mesmo tempo.</span>';logo.style.display='none'}
+ x.innerHTML=h;ia.style.top=av2?'1462px':'1500px';ia.style.lineHeight=av2?'1.62':'normal';ia.innerHTML=`<span>${av}</span>`+(av2?`<br><span>${av2}</span>`:'')};
+</script></body></html>
