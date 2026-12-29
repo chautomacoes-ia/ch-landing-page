@@ -34,10 +34,10 @@ if V=='5': # 88 bpm, Lá menor -> Dó: piano elétrico em confidência, sem bumb
             for h in (0,.5):y=T(.05);add(mu,t+h*bt,filt(rng.normal(size=len(y)),lo=6500)*np.exp(-y*75),.035)
             if b%2:y=T(.12);add(mu,t,filt(rng.normal(size=len(y)),lo=1200,hi=5000)*np.exp(-y*38),.06)
             y=T(bt*1.4);add(mu,t,np.sin(2*np.pi*hz(c[0]-12-(12 if c[0]>55 else 0))*y)*np.minimum(1,y/.01)*np.exp(-y*2),.11)
-    pop(M(11.25),520);pop(M(12.94),760);pop(M(15.03),520);whoosh(M(16.86)-.2,.05);chime(M(16.86),[76,81,88],.10)
+    pop(M(11.25),520);pop(M(12.94),760);pop(M(15.03),520);whoosh(M(20.5)-.2,.05);chime(M(20.5),[76,81,88],.10)
     pop(M(26.62),600);pop(M(27.55),820,.11);chime(M(27.6),[84,88],.05)
-else: # 112 bpm, Mi maior: marimba curta e palmas; abre quando entra o CH Intelligence
-    bt=60/112;ch=[[52,56,59,64],[49,52,56,61],[45,52,57,61],[47,54,59,63]];t1=D['off'][4]
+else: # 92 bpm, Mi maior: marimba curta e palmas; abre quando entra o CH Intelligence
+    bt=60/92;ch=[[52,56,59,64],[49,52,56,61],[45,52,57,61],[47,54,59,63]];t1=D['off'][2]
     for b in range(int(D['dur']/bt)+2):
         t=b*bt;c=ch[(b//4)%4]
         for h,k in ((0,0),(.5,2),(.75,3)) if b%2==0 else ((.25,1),(.5,3)):
@@ -47,7 +47,7 @@ else: # 112 bpm, Mi maior: marimba curta e palmas; abre quando entra o CH Intell
             if b%2:y=T(.16);add(mu,t,filt(rng.normal(size=len(y)),lo=900,hi=4000)*np.exp(-y*32),.08)
             y=T(bt*.8);add(mu,t+bt/2,np.tanh(1.6*np.sin(2*np.pi*hz(c[0]-12)*y))*np.exp(-y*3)*np.minimum(1,y/.01),.08)
     for i in range(5):pop(M(13.2)+i*.22,560+90*i,.07)
-    whoosh(D['off'][7]-.25,.09);whoosh(M(21.65),.05,.4,5000);pop(M(23.45),480,.08);chime(M(25.05),[83,88],.07)
+    whoosh(D['off'][3]-.25,.09);whoosh(M(21.6)+.4,.04,.9,4000);pop(M(23.45),480,.08);chime(M(25.1),[83,88],.07)
 whoosh(E-.15,.10,.5);pop(E+.65,640,.10);chime(E+.7,[84,88,91] if V=='5' else [83,88,92],.05)
 e=np.abs(o);k=int(.12*R);e=np.convolve(e,np.ones(k)/k,'same');duck=1-.55*np.clip(e/.05,0,1)
 y=o[:N]+fx[:N]+mu[:N]*duck[:N]*.5;f=int(.6*R);y[-f:]*=np.linspace(1,0,f);y=y/np.abs(y).max()*.9

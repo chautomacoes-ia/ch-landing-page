@@ -13,26 +13,26 @@
 #end{inset:0;display:none;text-align:center}
 </style></head><body><div class="a" id="w"><img id="f"></div><div class="a" id="grad" style="inset:0"></div><iframe id="fun"></iframe>
 <div id="x"></div><div class="a p" id="cap"></div><div class="a" id="logo"><i>CH</i> Automações</div><div class="a" id="ia"></div><div class="a" id="end"></div><script>
-const Q=new URLSearchParams(location.search),V=+Q.get('v'),SP=Q.get('sp'),D=EDL[V],CAPA=Q.get('capa');if(V==6)fun.src='funil_demo.html';
+const Q=new URLSearchParams(location.search),V=+Q.get('v'),SP=Q.get('sp'),D=EDL[V],CAPA=Q.get('capa');if(V==6)fun.src='funil_demo.html?calmo=1';
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,b)=>cl((t-a)/(b-a)),e=x=>1-Math.pow(1-x,3),mix=(a,b,k)=>a+(b-a)*k;
 const pop=(t,a)=>{const k=cl((t-a)/.34);return t<a?0:1-Math.exp(-7*k)*Math.cos(9*k)},out=(t,a,d=.18)=>1-e(p(t,a,a+d));
 const M=r=>{for(let i=0;i<D.seg.length;i++)if(r>=D.seg[i][0]-.06&&r<=D.seg[i][1]+.001)return D.off[i]+Math.max(r,D.seg[i][0])-D.seg[i][0];throw 'fora '+r};
-const Z=V==5?[1.02,1.1,1.03,1.0,1.08,1.16,1.03,1.09]:[1.1,1.0,1.08,1.16,1.0,1.06,1.12,1];
+const Z=V==5?[1.02,1.1,1.03,1.0,1.08,1.14,1.03]:[1.04,1.1,1.02,1,1,1,1];
 const BELL=`<svg width="44" height="44" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z" fill="#fff"/><path d="M10 20a2 2 0 004 0" stroke="#fff" stroke-width="2" fill="none"/></svg>`;
 // linha do tempo do funil: [tempo da fala, tempo da animação]
-const FT=V==6?[[20.36,.45],[21.6,1.65],[22.15,5.2],[23.45,5.75],[24.3,6.3],[25.1,7.45],[28.12,9.9]].map(([a,b])=>[M(a),b]):[];
+const FT=V==6?[[M(20.2),.35],[M(21.6),1.7],[M(22.85),5.2],[M(23.5),5.45],[M(25.2),7.4],[D.voz,9.9]]:[];
 window.go=async t=>{
  const fim=t>=D.voz,tv=Math.min(t,D.voz-.001);
- let s=0;while(s<D.seg.length-1&&tv>=D.off[s+1]-.0005)s++;const st=D.seg[s][0]+tv-D.off[s],n=String(cl(Math.floor(st*24+.02)+1,1,720)).padStart(4,'0');
+ let s=0;while(s<D.seg.length-1&&tv>=D.off[s+1]-.0005)s++;const st=Math.min(D.seg[s][1]-.001,D.seg[s][0]+tv-D.off[s]),n=String(cl(Math.floor(st*24+.02)+1,1,720)).padStart(4,'0');
  f.src=`file://${SP}/m${V}/${n}.jpg`;await f.decode();
  w.style.transform=`scale(${Z[s]+.03*(tv-D.off[s])/(D.seg[s][1]-D.seg[s][0])})`;
  grad.style.background='linear-gradient(180deg,rgba(5,1,15,.4),transparent 16%,transparent 48%,rgba(5,1,15,.8) 66%,#05010f 86%)';
- let h='',av='Personagem virtual criada com IA',av2='',ct=1236;const F=V==6&&s==7;
+ let h='',av='Personagem virtual criada com IA',av2='',ct=1236;const F=V==6&&s>=3;
  fun.style.display=F?'block':'none';
  if(F){let i=0;while(i<FT.length-2&&t>=FT[i+1][0])i++;const[a,b]=FT[i],[c,d]=FT[i+1];fun.contentDocument.getElementById('av').style.display='none';fun.contentWindow.go(mix(b,d,p(t,a,c)));ct=1285;av='Voz e personagem criadas com IA';av2='Tela recriada com clientes fictícios';
   grad.style.background='none'}
- if(V==5){const z=M(17.53)-.02,zn=M(22.4);
-  const a1=M(11.25),a2=M(12.94),a3=M(15.03),a4=M(16.86);
+ if(V==5){const zn=M(22.55);
+  const a1=M(11.25),a2=M(12.94),a3=M(15.03),a4=M(20.5);
   if(t>=a1&&t<zn){av2='Conversa ilustrativa';const o=out(t,a4-.05,.15);
    if(o>0){const up=e(p(t,a3,a3+.25))*85,b=(c,side,y,q,m)=>h+=`<div class="a bub ${c}" style="${side};top:${y-up}px;opacity:${o};transform:scale(${q*o})">${m}</div>`;
     if(t<a3+.12)b('cl','left:90px',930+ (up),pop(t,a1)*out(t,a3,.12),'Oi! Como funciona?');
@@ -42,7 +42,7 @@ window.go=async t=>{
   const c1=M(26.62),c2=M(27.55);
   if(t>=c1&&!fim){const q=pop(t,c1),q2=pop(t,c2);h+=`<div class="a chip" style="left:310px;top:1050px;font-size:40px;padding:20px 38px;background:linear-gradient(120deg,#7c3aed,#9d4edd);transform:translateX(-50%) scale(${q})">Thays prepara</div><div class="a chip" style="left:770px;top:1050px;font-size:40px;padding:20px 38px;background:#00d4ff;color:#05010f;box-shadow:0 0 60px rgba(0,212,255,.5);transform:translateX(-50%) scale(${q2})">Você fecha</div>`}
  }else{
-  const a=M(13.2),z=M(18.08)-.02,E=['Novo','Em atendimento','Qualificado','Reunião agendada','Proposta enviada'],P=[[230,940],[610,940],[290,1032],[720,1032],[540,1124]],k=M(16.8);
+  const a=M(13.2),z=M(18.4)-.02,E=['Novo','Em atendimento','Qualificado','Reunião agendada','Proposta enviada'],P=[[230,940],[610,940],[290,1032],[720,1032],[540,1124]],k=M(16.8);
   if(t>=a&&t<z)E.forEach((m,i)=>{const q=pop(t,a+i*.22);if(!q)return;const on=t>=k&&Math.floor((t-k)/.2)%5==i||t>k+1;h+=`<div class="a chip" style="left:${P[i][0]}px;top:${P[i][1]}px;background:${on?'#00d4ff':'rgba(18,8,46,.94)'};color:${on?'#05010f':'#fff'};border:3px solid ${on?'#00d4ff':'#8b5cf6'};box-shadow:0 14px 36px rgba(0,0,0,.45);transform:translateX(-50%) scale(${q*out(t,z-.15,.15)})">${m}</div>`});
  }
  let C='';if(!CAPA&&!fim)for(let i=0;i<D.caps.length;i++){const q=D.caps[i],a=q[0][0][1]-.06,z=i<D.caps.length-1?D.caps[i+1][0][0][1]-.06:D.voz;

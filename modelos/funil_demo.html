@@ -20,8 +20,9 @@ tr.innerHTML=D.map((c,i)=>`<div class=c id=c${i}><div class=t><i style="backgrou
 const P=672,card=document.querySelector('#c3 .k'),T=gsap.timeline({paused:true}),E='power3.inOut';card.style.zIndex=9;c3.style.zIndex=9;c3.style.position='relative';
 T.from('#app',{y:120,opacity:0,duration:.5,ease:'power3.out'},0).from('#av',{opacity:0,duration:.4},.3)
 .from('#c0 .k',{y:60,opacity:0,duration:.45,stagger:.12,ease:'power3.out'},.35)
-.to(tr,{x:-P,duration:.8,ease:E},1.7).to(tr,{x:-2*P,duration:.8,ease:E},3.1).to(tr,{x:-3*P,duration:.8,ease:E},4.4)
-.set(toque,{x:300,y:510},5.3).to(toque,{opacity:1,duration:.2},5.4)
+
+;if(location.search.includes('calmo'))T.to(tr,{x:-3*P,duration:3.5,ease:'sine.inOut'},1.7);else T.to(tr,{x:-P,duration:.8,ease:E},1.7).to(tr,{x:-2*P,duration:.8,ease:E},3.1).to(tr,{x:-3*P,duration:.8,ease:E},4.4);
+T.set(toque,{x:300,y:510},5.3).to(toque,{opacity:1,duration:.2},5.4)
 .to(card,{scale:1.04,rotation:-2,borderColor:'#a855f7',boxShadow:'0 24px 60px #000c',duration:.25},5.7).to(drop,{opacity:1,duration:.25},5.9)
 .to(tr,{x:-4*P+180,duration:1.1,ease:E},6).to(card,{x:P,y:220,duration:1.1,ease:E},6)
 .to(toque,{x:480,y:730,duration:1.1,ease:E},6)
