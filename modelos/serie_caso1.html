@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Série "O dono, segundo os robôs" · Caso 1: Só mais uma mensagem. go(t) puro. */
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#120a2c;color:#fff;font-family:Poppins;--ceu:#120a2c;--g1:#1f4a45;--g2:#163632;--g3:#102a27;--c1:#6a5aa6;--c2:#7a69ba;--j1:#24305f;--j2:#3d5ea8;--luz:.13}
+.a{position:absolute}svg.f{position:absolute;inset:0;width:1080px;height:1920px}
+.b{position:absolute;background:#fff;color:#1a1033;border-radius:36px;padding:26px 38px 30px;font-size:52px;line-height:1.2;font-weight:600;width:max-content;max-width:860px;text-align:center;box-shadow:0 24px 60px #0008}
+.b small{display:block;font-size:32px;color:#6d28d9;font-weight:700;margin-bottom:4px}
+.b i{position:absolute;bottom:-26px;width:0;border:28px solid transparent;border-top-color:#fff;border-bottom:0;margin-left:-28px}
+#rel{left:0;width:1080px;top:215px;text-align:center;font-weight:700;font-size:150px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;}#rel span{display:inline-block;background:#05010fee;border-radius:44px;padding:16px 46px 20px;min-width:560px}
+#selo{left:0;width:1080px;top:1525px;text-align:center;font:500 28px Inter;color:#d9cffb}
+#caso{left:70px;top:150px;font-size:34px;font-weight:700;background:#00d4ff;color:#05010f;border-radius:14px;padding:8px 22px}
+#tt{left:70px;width:940px;top:225px;font-weight:800;font-size:96px;line-height:1.04;letter-spacing:-.035em}
+</style></head><body>
+<div class="a" id="esc" style="inset:0"><svg class="f"><g id="cam"></g></svg><div class="a" id="cor" style="inset:0"></div><svg class="f" id="conf"></svg></div>
+<div class="a" id="casa" style="inset:0"><svg class="f" id="sala" viewBox="0 0 1080 1920"></svg></div>
+<div id="bal"></div><div class="a" id="rel"></div><div class="a" id="caso">CASO 1</div><div class="a" id="tt"></div><div class="a" id="selo"><span style="background:#05010fcc;border-radius:99px;padding:10px 24px">Humor · O dono, segundo os robôs</span></div>
+<script src="escritorio_ch.js"></script><script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,b)=>cl((t-a)/(b-a)),mix=(a,b,k)=>a+(b-a)*k;
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eo=x=>1-Math.pow(1-x,3),pop=(t,a)=>{const k=cl((t-a)/.36);return t<a?0:1-Math.exp(-7*k)*Math.cos(9*k)};
+$('cam').innerHTML=PREDIO;const Q=i=>equipe.find(q=>q.id===i);
+// xícaras: 1 por mesa às 22:10, 3 por mesa às 23:40
+const xic=(x,y,z)=>{const[a,b]=iso(x,y,z);return `<g transform="translate(${a} ${b}) scale(1.55)"><path d="M-6-11H6L4.5 0H-4.5Z" fill="#fff"/><path d="M6-9q6 3 0 6" stroke="#fff" stroke-width="2" fill="none"/><ellipse cy="-11" rx="6" ry="2" fill="#6b3b22"/></g>`};
+equipe.forEach(a=>[0,1,2,3].forEach(k=>{$('m-'+a.id).insertAdjacentHTML('beforeend',`<g class="xc" data-k="${k}">${xic(a.x-.62+[0,1.25,.95,.22][k],a.y+[.98,.62,1.02,1.05][k],.65)}</g>`)}));
+// dono desenhado, no sofá
+const dono=(luz,olho)=>`<rect width="1080" height="1920" fill="${luz?'#2b1c5c':'#0c0720'}"/>
+<g opacity="${luz?1:.35}"><rect x="650" y="640" width="290" height="330" rx="16" fill="#1a1140" stroke="#5b4a9c" stroke-width="14"/><circle cx="845" cy="740" r="44" fill="#ffe9b0"/><path d="M795 640V970M650 805H940" stroke="#5b4a9c" stroke-width="10"/>
+<path d="M205 1500V850" stroke="#8577bd" stroke-width="16"/><path d="M110 850L150 690H260L300 850Z" fill="${luz?'#ffd98a':'#4b3d78'}"/></g>
+${luz?'<path d="M110 850H300L470 1560H-60Z" fill="#ffd98a" opacity=".13"/>':''}
+<rect x="80" y="1560" width="920" height="400" fill="${luz?'#1f1446':'#090518'}"/>
+<g><rect x="170" y="1010" width="740" height="420" rx="80" fill="${luz?'#6d4fd8':'#251a55'}"/><rect x="110" y="1190" width="170" height="370" rx="70" fill="${luz?'#7d61e0':'#2c2063'}"/><rect x="800" y="1190" width="170" height="370" rx="70" fill="${luz?'#7d61e0':'#2c2063'}"/><rect x="230" y="1330" width="620" height="230" rx="40" fill="${luz?'#5b3fc4':'#1f1549'}"/></g>
+<g transform="translate(540 1410) scale(9.4)"><path d="M-14-1H14L21 15H8L4 5H-4L-8 15H-21Z" fill="#2a3a6e"/><path d="M-20 14H-9V31H-18ZM20 14H9V31H18Z" fill="#23315f"/><path d="M-20 31H-8V35H-23ZM20 31H8V35H23Z" fill="#f2edff"/>
+<path d="M-15 2V-22C-17-36-9-40 0-40S17-36 15-22V2Z" fill="#17131f"/><path d="M-5-40L0-32 5-40Z" fill="#7a4a30"/>
+<g transform="translate(0 -52) rotate(${olho*2})"><g fill="#140c12">${[[-10,-4,6],[10,-4,6],[-7,-11,7],[7,-11,7],[0,-14,8],[-12,1,4],[12,1,4]].map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}"/>`).join('')}</g><path d="M-4 8H4V15H-4Z" fill="#683f29"/><circle r="11.5" fill="#8a5637"/><path d="M-11.4 0C-12 15 12 15 11.4 0 10 5 8.5 8 5 9.4 2 10.4-2 10.4-5 9.4-8.5 8-10 5-11.4 0Z" fill="#140c12"/><path d="M-4 5.6Q0 3.6 4 5.6 2 6.2 0 5.8-2 6.2-4 5.6Z" fill="#140c12"/><path d="M-10-4C-9-12 9-12 10-4 5-8-5-8-10-4Z" fill="#140c12"/>
+<ellipse cx="-4.4" cy="${.6+olho*.6}" rx="1.5" ry="${olho<0?.25:1.5}" fill="#1a1033"/><ellipse cx="4.4" cy="${.6+olho*.6}" rx="1.5" ry="${olho<0?.25:1.5}" fill="#1a1033"/><path d="M-8.4-2.4H-1V3.6H-8.4ZM1-2.4H8.4V3.6H1ZM-1 .4H1" stroke="#e6c98a" stroke-width=".6" fill="none"/><path d="M-2.4 7.6Q0 9 2.4 7.6" stroke="#140c12" stroke-width="1" fill="none" stroke-linecap="round"/></g>
+<path d="M0-26L-24-52H24Z" fill="#7fe9ff" opacity="${olho<0?0:luz?.1:.22}"/>
+<path d="M-14-26Q-21-10-7-12M14-26Q21-10 7-12" stroke="#221b2e" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="-6" cy="-12.5" r="3.4" fill="#8a5637"/><circle cx="6" cy="-12.5" r="3.4" fill="#8a5637"/><rect x="-5.5" y="-23" width="11" height="17" rx="2" fill="#05010f"/><rect x="-1.4" y="-21.6" width="2.8" height="1" rx=".5" fill="#554a80"/>
+</g>`;
+// câmera: [t, x, y, z(altura), escala]
+const at=(i,dy=0)=>{const a=Q(i),[x,y]=iso(a.x,a.y);return[x,y-40+dy]};
+const K=[[2.7,...[195,280],.95],[3.5,...at('vigia'),3.1],[5.2,...at('vigia'),3.3],[5.9,...at('org'),3.1],[7.7,...at('org'),3.3],[8.4,...at('marketing'),3],[10.4,...at('marketing'),3.2],[11.1,...at('comercial'),3],[13.1,...at('comercial'),3.2],[13.8,195,260,1.0],[17.3,195,260,1.08],[18.0,...at('geral'),3.2],[20.4,...at('geral'),3.5]];
+const H=[[2.7,21,0],[7.7,21,2],[8.4,22,10],[10.4,22,12],[11.1,23,40],[13.1,23,41],[13.8,24,15],[17.3,24,16],[20.4,24,17]];
+const B=[['vigia','Ele falou “só mais uma”.',3.4,5.25],['org','Calma. Faltam 2 minutos.',5.85,7.75],['marketing','Faltam 2 minutos.',8.35,10.45],['comercial','Alguém traz mais café?',11.05,13.15],['geral','Gente…<br>ele lembrou de uma coisa.',18.0,20.4]];
+const FIM=22.2,ALARME=t=>t>2.7&&t<5.3||t>19.4&&t<20.4;
+const FALAS=[[0,'“Só mais uma mensagem e eu paro.”']];
+window.go=t=>{
+ const casa=t<2.7||t>=20.4||(t>=14.0&&t<15.2)||(t>=16.6&&t<17.6);
+ $('casa').style.display=casa?'':'none';$('esc').style.display=casa?'none':'';$('bal').innerHTML='';$('conf').innerHTML='';
+ let tt='',mostraRel=!casa;
+ if(casa){
+  let luz=true,olho=Math.sin(t*3)*.4+.5;
+  if(t<2.7)tt='“Só mais uma<br>mensagem<br>e eu paro.”';
+  if(t>=14.0&&t<15.2){luz=t<14.45;if(!luz)olho=-1;tt=luz?'':'Apagou<br>a luz.'}
+  if(t>=16.6&&t<17.6){luz=t>16.95;olho=luz?.8:-1;tt=luz?'Opa.':''}
+  if(t>=20.4)tt='“Só mais uma…”';
+  $('sala').innerHTML=dono(luz,olho);const z=t<2.7?1+.05*t/2.7:t>=20.4?1.05-.05*p(t,20.4,FIM):1.04;$('casa').style.transform=`scale(${z})`;
+ }else{
+  let i=0;while(i<K.length-2&&t>=K[i+1][0])i++;const a=K[i],b=K[i+1],k=io(p(t,a[0],b[0])),cx=mix(a[1],b[1],k),cy=mix(a[2],b[2],k),s=Math.exp(mix(Math.log(a[3]),Math.log(b[3]),k)),
+   sh=ALARME(t)?Math.sin(t*55)*3:0,OY=1010;
+  $('cam').setAttribute('transform',`translate(${540-cx*s+sh} ${OY-cy*s}) scale(${s})`);
+  const festa=t>=15.2&&t<16.6;
+  equipe.forEach((q,n)=>{const g=$('p-'+q.id),susto=ALARME(t);const y=festa?-Math.abs(Math.sin(t*9+n))*16:0;g.style.transform=`translateY(${y}px)`;
+   g.querySelectorAll('.braco').forEach((e,j)=>e.style.transform=festa?`translateY(-9px) scale(1,-.8) translateY(38px)`:`translateY(${Math.sin(t*(susto?26:13)+j*2+n)*1.6}px)`);
+   g.querySelector('.cabeca').style.transform=`translate(${Math.sin(t*1.7+n*2)*1.4}px,0)`});
+  document.querySelectorAll('.xc').forEach(e=>e.style.display=(t>8&&e.dataset.k<1||t>10.9&&e.dataset.k<4)?'':'none');
+  $('cor').style.background=ALARME(t)?`rgba(255,40,70,${.12+.2*(.5+.5*Math.sin(t*12))})`:'';
+  if(festa){let c='';for(let n=0;n<90;n++){const r=Math.sin(n*91.7)*.5+.5,r2=Math.sin(n*37.3)*.5+.5,u=t-15.2;c+=`<rect x="${r*1080+Math.sin(t*4+n)*24}" y="${-500*r2+300+u*(900+500*r2)}" width="20" height="30" rx="5" fill="${['#00d4ff','#ffc72e','#f277b4','#9d6bff','#34e0a1'][n%5]}" transform="rotate(${t*220+n*40} ${r*1080} ${-500*r2+300+u*(900+500*r2)})"/>`}$('conf').innerHTML=c}
+  for(const[id,tx,b0,b1]of B)if(t>=b0&&t<b1){const q=Q(id),[x,y]=iso(q.x,q.y),X=(x-cx)*s+540,Y=(y-88-cy)*s+OY,z=pop(t,b0)*(1-eo(p(t,b1-.15,b1))),el=document.createElement('div');el.className='b';el.innerHTML=`<small>${q.nome}</small>${tx}<i></i>`;$('bal').append(el);const w=el.offsetWidth,h=el.offsetHeight,L=cl(X-w/2,60,1020-w);el.style.left=L+'px';el.style.top=Y-h-20+'px';el.querySelector('i').style.left=cl(X-L,60,w-60)+'px';el.style.transformOrigin=(X-L)+'px 100%';el.style.transform=`scale(${z})`}
+  if(festa)tt=`<div style="margin-top:210px;text-align:center;transform:scale(${pop(t,15.25)});color:#ffc72e;font-size:130px;text-shadow:0 8px 40px #000">Ele parou!</div>`;
+  let j=0;while(j<H.length-2&&t>=H[j+1][0])j++;const m=Math.round(mix(H[j][1]*60+H[j][2],H[j+1][1]*60+H[j+1][2],p(t,H[j][0],H[j+1][0])));
+  $('rel').innerHTML='<span>'+String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0')+'</span>';$('rel').style.color=ALARME(t)?'#ff8fa0':'#fff';
+ }
+ $('rel').style.display=mostraRel?'':'none';$('caso').style.display=t<2.7?'':'none';$('tt').innerHTML=tt;
+};
+</script></body></html>
