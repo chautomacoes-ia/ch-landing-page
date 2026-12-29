@@ -311,8 +311,9 @@
     .depos-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-top: 4rem; }
     @media (max-width: 800px) { .depos-grid { grid-template-columns: 1fr; } }
     .depo { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1.25rem; }
-    .depo-stars { color: #fbbf24; font-size: 14px; letter-spacing: 2px; }
-    .depo blockquote { font-size: .95rem; color: var(--text); line-height: 1.75; font-style: italic; flex: 1; }
+    .caso-tag { align-self: flex-start; font-size: 13px; font-weight: 600; padding: .3rem .8rem; border-radius: 999px; color: #cbd5e1; border: 1px solid #475569; }
+    .caso-real { color: #05010f; background: var(--cyan); border-color: var(--cyan); }
+    .caso-txt { font-size: 1rem; color: var(--text); line-height: 1.7; flex: 1; }
     .depo-author { display: flex; align-items: center; gap: .75rem; }
     .depo-av { width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0; background: linear-gradient(135deg, var(--purple), var(--cyan)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; color: #fff; }
     .depo-name { font-size: .9rem; font-weight: 600; color: var(--white); }
@@ -511,8 +512,7 @@
         <a href="#como-funciona" class="btn-g">Ver como funciona</a>
       </div>
       <div class="hero-trust">
-        <span class="stars">★★★★★</span>
-        Negócios reais em Brasília já usam · Sem burocracia para começar
+        Feito em Brasília para pequenos negócios · Sem burocracia para começar
       </div>
     </div>
     <!-- WhatsApp Mock -->
@@ -1044,26 +1044,26 @@
   </div>
 </section>
 
-<!-- DEPOIMENTOS -->
+<!-- NA PRÁTICA: 1 cliente real + 2 exemplos ilustrativos. Só entra aspas, nome e estrela com depoimento real e autorizado. -->
 <section id="depoimentos">
   <div class="container">
-    <p class="s-lbl">Depoimentos</p>
-    <h2 class="s-title">Quem já usa, não volta<br>para a planilha.</h2>
+    <p class="s-lbl">Na prática</p>
+    <h2 class="s-title">Como fica o dia a dia<br>de quem se organiza.</h2>
     <div class="depos-grid">
       <div class="depo">
-        <div class="depo-stars">★★★★★</div>
-        <blockquote>"Antes eu perdia cliente por não conseguir responder rápido. Com o CH Intelligence vejo todos os meus leads no pipeline, sei quem precisa de atenção e nunca deixo ninguém sem retorno."</blockquote>
-        <div class="depo-author"><div class="depo-av">LA</div><div><div class="depo-name">Leonardo Alencar</div><div class="depo-role">Barbearia · CH Intelligence CRM · Gama, DF</div></div></div>
+        <span class="caso-tag caso-real">Cliente da CH</span>
+        <p class="caso-txt">A Barbearia Leonardo usa o CH Intelligence na rotina. O cliente agenda sozinho pelo link, e a barbearia recebe um aviso a cada novo horário marcado.</p>
+        <div class="depo-author"><div class="depo-av">BL</div><div><div class="depo-name">Barbearia Leonardo</div><div class="depo-role">Sistema CH Intelligence · Gama, DF</div></div></div>
       </div>
       <div class="depo">
-        <div class="depo-stars">★★★★★</div>
-        <blockquote>"O módulo jurídico transformou a gestão do meu escritório. Tenho controle total de processos, prazos e honorários em um único lugar. Não perco mais prazo algum."</blockquote>
-        <div class="depo-author"><div class="depo-av">RL</div><div><div class="depo-name">Rômulo Lopes</div><div class="depo-role">Advogado · Módulo Jurídico · Brasília, DF</div></div></div>
+        <span class="caso-tag">Exemplo ilustrativo</span>
+        <p class="caso-txt">Alguém procura um escritório de advocacia pelo WhatsApp às 20h40. A Thays responde na hora, entende o assunto, oferece os horários livres e marca a consulta, sem dar orientação jurídica.</p>
+        <div class="depo-author"><div class="depo-av">EA</div><div><div class="depo-name">Escritório de advocacia</div><div class="depo-role">Atendente Thays I.A no WhatsApp</div></div></div>
       </div>
       <div class="depo">
-        <div class="depo-stars">★★★★★</div>
-        <blockquote>"Não uso mais planilha para controlar apólices. O sistema me avisa 30 dias antes do vencimento e renovo com 1 clique. Economizei horas por semana."</blockquote>
-        <div class="depo-author"><div class="depo-av">CM</div><div><div class="depo-name">Carlos Maia</div><div class="depo-role">Corretor de Seguros · Módulo Seguros · Brasília, DF</div></div></div>
+        <span class="caso-tag">Exemplo ilustrativo</span>
+        <p class="caso-txt">A apólice de um cliente vence no mês que vem. O sistema avisa o corretor 30 dias antes, com o histórico do cliente à mão, e ele entra em contato a tempo de renovar.</p>
+        <div class="depo-author"><div class="depo-av">CS</div><div><div class="depo-name">Corretora de seguros</div><div class="depo-role">Sistema CH Intelligence</div></div></div>
       </div>
     </div>
   </div>
@@ -1083,7 +1083,7 @@
       </div>
       <div class="sobre-stats">
         <div class="sobre-stat"><div class="sobre-stat-num">5+</div><div class="sobre-stat-label">Nichos atendidos com módulos especializados: barbearia, clínica, advocacia, corretor e academia</div></div>
-        <div class="sobre-stat"><div class="sobre-stat-num">24h</div><div class="sobre-stat-label">A Thays I.A atende os clientes dos nossos parceiros enquanto eles dormem</div></div>
+        <div class="sobre-stat"><div class="sobre-stat-num">24h</div><div class="sobre-stat-label">A Thays I.A responde no WhatsApp a qualquer hora, inclusive à noite e no fim de semana</div></div>
         <div class="sobre-stat"><div class="sobre-stat-num">DF</div><div class="sobre-stat-label">Baseados em Brasília: suporte próximo, equipe local, entendemos o mercado do DF</div></div>
         <div class="sobre-stat"><div class="sobre-stat-num">7d</div><div class="sobre-stat-label">Garantia de implantação ou devolvemos 100% da taxa. Sem exceção.</div></div>
       </div>
@@ -1122,7 +1122,7 @@
     <h2>Organize. Automatize.<br>Decida melhor.</h2>
     <p>15 dias grátis, sem burocracia para começar. Configure em minutos e experimente a diferença no seu dia a dia.</p>
     <a href="#comecar" class="btn-p" style="display:inline-flex;font-size:16px">Agendar demonstração gratuita →</a>
-    <p class="cta-sub">Ou fale direto no WhatsApp: <a href="https://wa.me/5561998036626">(61) 9803-6626</a></p>
+    <p class="cta-sub">Ou fale direto no WhatsApp: <a href="https://wa.me/5561998036626">(61) 99803-6626</a></p>
   </div>
 </section>
 
